@@ -1,0 +1,81 @@
+schema_version: '1.0'
+id: DESIGN-PLAUSIBILITY-000001
+library: design
+version: 1.0.2
+status: accepted
+title: 让陌生规则以熟悉生活后果落地
+purpose:
+  problem: 虚构变化只在设定说明中成立，人物身体关系与资源生活对它没有反应
+  expected_effect: 读者可以相信“不存在但可能如此”的生活，而非只接受设定声明
+applicability:
+  stages:
+  - world_design
+  - scene_design
+  - plausibility_review
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 设计高概念世界、重大反转或超出现实经验的事件
+  exclude_when:
+  - 抽象寓言明确不模拟日常因果
+  - 陌生规则尚未进入人物可感知范围
+actions:
+  positive:
+  - 为核心虚构分别记录现实锚点、世界内规则、人物相信理由、反证条件和生活后果；正文先让后果作用于具体人物，再逐层扩展解释
+  forbidden:
+  - 用现实常识直接否决已建立虚构规则
+  - 让重大变化不产生任何生活后果
+  overuse_guard:
+  - 现实锚点不能变成现实主义唯一标准；寓言与荒诞也可用稳定内部逻辑成立
+signals:
+  positive:
+  - 变化同时符合既定规则和可见因果
+  - 人物能通过身体关系或资源结果感知
+  risk_candidates:
+  - 规则只靠旁白认证
+  - 删除生活层反应不影响情节
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 虚构可信来自既定规则和可见因果一致，并通过身体关系或资源后果连接人物经验。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 保留世界合同、人物条件与局部可信细节的衔接。旧三分钟及租位对象错误属于生成样例，不以此删除可信度方法；润色保留原稿锁定事实。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 41570C82469A6651D5804961F7557D84A7B673B81A8BCE437E2CA1106B442078
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: fail
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 41570C82469A6651D5804961F7557D84A7B673B81A8BCE437E2CA1106B442078
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

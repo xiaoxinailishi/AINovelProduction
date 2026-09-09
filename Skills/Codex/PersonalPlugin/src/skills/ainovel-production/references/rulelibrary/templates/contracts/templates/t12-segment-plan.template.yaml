@@ -1,0 +1,40 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T12_五万字文章优化项目分段合成与全文核验合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+segment_id: ''
+source_range:
+  start: 0
+  end: 0
+  sha256: ''
+semantic_boundary: ''
+global_ledger_ref:
+  id: ''
+  sha256: ''
+previous_exit:
+  id: ''
+  sha256: ''
+next_entry_preview:
+  id: ''
+  sha256: ''
+overlap:
+  left:
+    read_only: true
+    range: ''
+  right:
+    read_only: true
+    range: ''
+write_owner_range:
+  start: 0
+  end: 0
+selected_packs:
+  design: ''
+  drafting: ''
+  audit: ''
+candidate:
+  path: ''
+  sha256: ''
+change_counts:
+  semantic: 0
+  retained: 0
+  mechanical: 0
+status: ''

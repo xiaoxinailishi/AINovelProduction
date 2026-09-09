@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t15-coverage.schema.json",
+  "title": "AINovel t15-coverage",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T15_W与C及全卷组装连续性覆盖来源合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "coverage_id",
+    "objects",
+    "required_rules",
+    "evidence_refs",
+    "missing",
+    "stale",
+    "sha_mismatches",
+    "unresolved_count",
+    "result"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "coverage_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objects": {
+      "type": "array",
+      "items": {}
+    },
+    "required_rules": {
+      "type": "array",
+      "items": {}
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {}
+    },
+    "missing": {
+      "type": "array",
+      "items": {}
+    },
+    "stale": {
+      "type": "array",
+      "items": {}
+    },
+    "sha_mismatches": {
+      "type": "array",
+      "items": {}
+    },
+    "unresolved_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "blocked"
+      ]
+    }
+  }
+}

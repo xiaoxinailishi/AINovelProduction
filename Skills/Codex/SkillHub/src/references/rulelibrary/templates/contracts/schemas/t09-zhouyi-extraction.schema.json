@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/zhouyi-extraction.schema.json",
+  "title": "AINovel zhouyi-extraction",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T09_周易全文提取与三库映射合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "extraction_id",
+    "source",
+    "reading_status",
+    "concept",
+    "modern_narrative_translation",
+    "misuse_risks",
+    "counterexamples",
+    "candidate_ids",
+    "analyst"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "extraction_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "sha256",
+        "unit",
+        "location"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "reading_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "context_read",
+        "old_rule_consulted_before_extraction"
+      ],
+      "properties": {
+        "context_read": {
+          "type": "boolean"
+        },
+        "old_rule_consulted_before_extraction": {
+          "type": "boolean"
+        }
+      }
+    },
+    "concept": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original_summary",
+        "relation_or_change",
+        "precondition",
+        "limit"
+      ],
+      "properties": {
+        "original_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation_or_change": {
+          "type": "string",
+          "minLength": 1
+        },
+        "precondition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limit": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "modern_narrative_translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "design_candidate",
+        "drafting_candidate",
+        "audit_candidate"
+      ],
+      "properties": {
+        "design_candidate": {
+          "type": "string",
+          "minLength": 1
+        },
+        "drafting_candidate": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audit_candidate": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "misuse_risks": {
+      "type": "array",
+      "items": {}
+    },
+    "counterexamples": {
+      "type": "array",
+      "items": {}
+    },
+    "candidate_ids": {
+      "type": "array",
+      "items": {}
+    },
+    "analyst": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model",
+        "task_id",
+        "at"
+      ],
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "task_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "at": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

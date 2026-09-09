@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/promotion.schema.json",
+  "title": "AINovel promotion",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T10_评测晋升与发布合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "promotion_id",
+    "feature",
+    "from_status",
+    "to_status",
+    "evaluation_runs",
+    "regression_runs",
+    "decision",
+    "reviewer",
+    "rationale",
+    "decided_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "promotion_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "from_status": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "candidate",
+        "testing",
+        "accepted"
+      ]
+    },
+    "to_status": {
+      "type": "string",
+      "enum": [
+        "candidate",
+        "testing",
+        "accepted",
+        "stable"
+      ]
+    },
+    "evaluation_runs": {
+      "type": "array",
+      "items": {}
+    },
+    "regression_runs": {
+      "type": "array",
+      "items": {}
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "promote",
+        "reject",
+        "revise"
+      ]
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decided_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    }
+  }
+}

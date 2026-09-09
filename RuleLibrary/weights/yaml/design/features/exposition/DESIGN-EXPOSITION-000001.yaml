@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: DESIGN-EXPOSITION-000001
+library: design
+version: 1.1.1
+status: accepted
+title: 用生活痕迹和局部视角显露人物过去
+purpose:
+  problem: 人物过去被集中写成履历，习惯与生活痕迹没有改变当下人物的理解和选择。
+  expected_effect: 过去通过当前身体习惯与可见生活痕迹产生作用，不在场者也能影响关系；观察者的推断保留不确定性并回到当下决定。
+applicability:
+  stages:
+  - character_design
+  - scene_design
+  - information_design
+  - outline_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 过往经历已经改变人物习惯，当前环境能触发这种习惯或记忆
+  - 人物留下的生活痕迹能改变观察者的理解情绪或关系感受
+  exclude_when:
+  - 履历本身就是当前需要清楚陈列的对象
+  - 回忆与当前作品的理解情绪关系节奏均无关联且只是重复已知信息
+actions:
+  positive:
+  - 由当前小动作、物件或环境触发相关旧事，按当前理解和情感需要选择记忆范围，再自然返回现在；不要求每次回忆立即改变决定。
+  - 让生活痕迹丰富或修正表面印象，区分可见事实与观察者的推断；情绪、理解、关系距离或余韵可以构成本次作用，后续行动按作品需要承接。
+  forbidden:
+  - 无视视点和信息来源，把推断直接当作人物全部过去
+  - 无新增作用反复插入相同回忆
+  - 把来源个案专名与情节照搬成跨作品必做步骤
+  overuse_guard:
+  - 抒情、空房追忆和蒙太奇不是天然无效；只处理实际重复和节奏失衡，不按没有情节推进自动删掉。
+signals:
+  positive:
+  - 习惯照料差异独处动作和生活痕迹逐步提供证据
+  - 不同视角据此更新理解并作决定
+  risk_candidates:
+  - 过去只存在人物卡
+  - 人物不在场时完全失去作用
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 人物过去可由反复生活习惯、照料差异和不在场痕迹逐步显露，并改变他人的理解与决定。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 已保留以习惯与生活痕迹显露过去的方法，同时承认抒情、回忆和余韵的作用；不再要求回忆每次立即导致行动决定。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: B8B36AA2B824B449842E0C8507365BAF448593A0CFA2745D862AD029D69A7E3D
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 629D981195EF19172CD3C089D708B3C7385290B6406106367DABAD7B9C99E142
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

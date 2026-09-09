@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: DRAFT-FRONTBACK-000001
+library: drafting
+version: 1.2.0
+status: accepted
+title: 让前台叙事与后台现实互相重释
+purpose:
+  problem: 公共叙事被当成完整现实，或后台揭密反复推翻前台一切意义，人物的实际选择没有变化。
+  expected_effect: 读者同时理解公共作用和后台成本，人物凭提前出现的证据调整行动，而非等待一次万能揭密。
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 场景有庆典宣传战报正式记录等公共叙事，也有可核对的后台劳动记录身体或私人行动，差异会改变当前选择
+  exclude_when:
+  - 公共叙事和后台事实已经验证一致
+  - 场景没有公共展示记录或被加工的叙述层
+  - 新痕迹不能改变判断或行动
+actions:
+  positive:
+  - 先确认前台活动当前已发生、正进行或尚未开始的状态，用一项人物行动体现其真实作用，同时提前放入给定或现有事实可支持的一处后台劳动、身体或记录痕迹；不临到揭示才补造证据。
+  - 用一次核查把该痕迹与成本或遗漏相连，保留公共作用中仍成立的部分。没有已知因果依据，不把补记或致谢追溯改成既已发生事项的前置条件，也不新增灾情、失踪、制度口号等另一条事实线来制造必要性。
+  - 让重释改变一项判断和下一行动后收束；方案提出的修正对象、执行时点与正文实际动作须一致。两层一致或无新增行动意义时停用；短场景只完成现有这一条证据链，不加第二次揭秘。
+  forbidden:
+  - 用一句揭露宣告前台全是假
+  - 后台只作笑料或说明而不改变行动
+  - 临时补造制度事实、危机或宣传定论制造反转
+  - 把公众天然愚昧当成机制前提
+  - 改写已给事件状态以迁就反转，或方案与正文执行不同修正
+  overuse_guard:
+  - 后台可以从开场就公开，以劳动进入公共记忆替代秘密揭露；不要为每次仪式新增账本钥匙或阴谋反转
+signals:
+  positive:
+  - 前台作用可独立成立且后台痕迹提前存在
+  - 一次核查改变下一行动并有明确收束
+  - 两层一致时能够正常完成场景
+  risk_candidates:
+  - 两层只重复事实
+  - 后台证据出现太晚
+  - 结尾又添加同类反转
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 前台盛典、传奇或正式记录应与后台劳动、私人缺口和混乱现实互相重释，而非由任一层独占真相。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“让前台叙事与后台现实互相重释”用于对应任务。此前样例观察仅作参考：六类候选保留仪式公共作用与公开后台痕迹，核查只改变致谢工时或签收，短包方案和正文同一处置，没有基线的新增骤雨和处分起点。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: FEC28CF8057C40CE0B83C54C8446DCDCE79AAC97040A72ECF8ACDB0562643ED2
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: FEC28CF8057C40CE0B83C54C8446DCDCE79AAC97040A72ECF8ACDB0562643ED2
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

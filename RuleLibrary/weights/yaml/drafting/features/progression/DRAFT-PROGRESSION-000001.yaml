@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: DRAFT-PROGRESSION-000001
+library: drafting
+version: 1.1.1
+status: accepted
+title: 用可观察差异与新的不能呈现成长
+purpose:
+  problem: 成长只增加数值和等级，能力范围、风险、关系和限制不变，奇遇信息一次倾倒
+  expected_effect: 成长既有爽感也有边界，设定随故事被体验而不是一次讲完
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 故事依赖长期成长、转世或隐藏知识，需要同时控制合理性和开篇信息负担
+  exclude_when:
+  - 数值本身直接改变可选行动且已展示
+  - 当前只记录训练计划未主张成长
+actions:
+  positive:
+  - 从旧能力基线、已有瓶颈与可追溯输入开始，让变化成为可感或可测差异，不用升级称号直接宣布全部效果。
+  - 通过当前任务、试用或失败显出范围、时间、容量或误差；选择低风险测试或冒险实用由人物动机和剧情条件决定，同伴的判断可以被后续反馈修正。
+  - 分开已显出的能与不能和仍未知的上限，将实际消耗、伤势、恢复或关系后果带入下一任务；不能凭升级自动清除旧知识缺口。
+  forbidden:
+  - 升级自动解决全部旧问题
+  - 按作者需要全量调取前世知识
+  - 承受痛苦自动证明更强
+  - 测试伤及他人却无依据地抹去反应和后果
+  - 凭空添加门槛拖长剧情
+  overuse_guard:
+  - 成长可以平顺，也可以代价高昂；已验证且稳定的功能可直接使用，不要求每次重测或新增敌人。
+signals:
+  positive:
+  - 旧基线变化测试反馈与边界相连
+  - 残余代价进入下一场而非只换数字
+  risk_candidates:
+  - 一段旁白列完所有属性
+  - 成长后能力无来源扩张
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 成长须以能力范围、可见风险、社会关系和新的不能之变化呈现，而非只提高数字。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 已保留旧基线、可感差异及成长后能与不能，不把已获准低风险测试当唯一剧情方式；伤害他人或冒险由故事表现相应反应，不自动清空后果。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: AB2C3192D15D7CB282FCE8FDD6A0DD868620FE366BE7105921D94D9EFF58987E
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: A89DE211691781F0AE707C55D17DDA865E3E170D72BEAFB7F34772D6740F0EBD
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

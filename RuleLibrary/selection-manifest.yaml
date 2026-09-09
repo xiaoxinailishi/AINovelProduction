@@ -1,0 +1,4449 @@
+schema_version: '1.0'
+selection_id: NOVEL-PRODUCTION-SELECTION-1.0.0-DEV
+product_id: novel-production
+version: 1.0.0-dev
+built_at: '2026-09-08T12:29:05Z'
+time_policy: deterministic_source_epoch
+source_manifest_sha256: 10EB0E65AFBDE4DFDB9627D25E8A4DDF5CE27B7AE60C8BEE5D8D433CCB2847A2
+scope:
+  record_id: S06-M30-R01-20260906
+  round_id: R01
+  selected_total: 169
+  deferred_total: 364
+  note: R01 limits corpus research only; the product snapshot is not a 30 percent file subset.
+policies:
+  formal_weight_statuses:
+  - accepted
+  - stable
+  generated_read_only: true
+  private_sources_packaged: false
+  absolute_machine_paths_packaged: false
+  manual_edits: blocked; edit formal source and rebuild
+summary:
+  features: 55
+  rules: 15
+  included_assets: 270
+  excluded_assets: 141
+  contract_files: 84
+assets:
+- source_path: AINovelWeights/audit/features/padding/AUDIT-PADDING-000001.yaml
+  source_sha256: A120DB1453F9A404FDE8D2C0554DE6BA8522BC967E401CC869208ABB6C7457D8
+  bytes: 3767
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - post_draft_audit
+  output_paths:
+  - weights/yaml/audit/features/padding/AUDIT-PADDING-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/compiled/audit.jsonl
+  source_sha256: 7666B9ABE6D549B442DDF5A8DE3DBA65DA3B7A4B2B48DA97E6EBC561AB5DE2A4
+  bytes: 3976
+  decision: excluded
+  asset_type: global_compiled_derivative
+  reason: regenerated as product-scoped compiled packs
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/compiled/compiled-manifest.yaml
+  source_sha256: 884C031ACF158DFFC7EE05971C7B39F013A3F6095802CD5966C870F5F3E583A9
+  bytes: 3851
+  decision: excluded
+  asset_type: global_compiled_derivative
+  reason: regenerated as product-scoped compiled packs
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/compiled/design.jsonl
+  source_sha256: 2F08C1A6B1B26D5CA179422ABE6367CEFEB260BD7C9CBBA92637144F490B888C
+  bytes: 130818
+  decision: excluded
+  asset_type: global_compiled_derivative
+  reason: regenerated as product-scoped compiled packs
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/compiled/drafting.jsonl
+  source_sha256: BBC54353C9C4EF2121D8EEBC8C1D1359E68CBC01931175C26465714B09E44436
+  bytes: 78990
+  decision: excluded
+  asset_type: global_compiled_derivative
+  reason: regenerated as product-scoped compiled packs
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/compiled/presets.jsonl
+  source_sha256: DE902B92D01173F15D02FD9E8AFB52957D23CF12E6D6947BB9D3F7345BF44221
+  bytes: 19741
+  decision: excluded
+  asset_type: global_compiled_derivative
+  reason: regenerated as product-scoped compiled packs
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/design/features/ability/DESIGN-ABILITY-000002.yaml
+  source_sha256: 00D0AE51DDF0FF15E8DFD3E08B9AB465C987167CFF2FD726A6A75D28547E6588
+  bytes: 4061
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - ability_design
+  - character_design
+  - system_design
+  output_paths:
+  - weights/yaml/design/features/ability/DESIGN-ABILITY-000002.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/adviser-uncertainty/DESIGN-ADVISER-UNCERTAINTY-900001.yaml
+  source_sha256: B547820A6B978C8D59914DC014D5D00F5D09B63978E09594FAF511238EC75AD6
+  bytes: 4143
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/adviser-uncertainty/DESIGN-ADVISER-UNCERTAINTY-900001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/borrowing/DESIGN-BORROWING-000001.yaml
+  source_sha256: 2785309E54D48CC21A0C04DBF249900AB221F15EB6B23B6DDF7F3A7F37DA40A4
+  bytes: 4290
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - reference_analysis
+  - premise_design
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/borrowing/DESIGN-BORROWING-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/causality/DESIGN-CAUSALITY-000001.yaml
+  source_sha256: 6E2F1131B8C83C1C454239537B7A488B2AC8F167FE648A1E6FD4E6D621EDB81C
+  bytes: 3807
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  - scene_design
+  - transition_design
+  output_paths:
+  - weights/yaml/design/features/causality/DESIGN-CAUSALITY-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/character/DESIGN-CHARACTER-000010.yaml
+  source_sha256: 40350C41BFB01185BEC106C5C39819229DBDC40872F39A4AB5C1C74E1B1D4EE9
+  bytes: 3976
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - character_design
+  - system_design
+  - continuity_update
+  output_paths:
+  - weights/yaml/design/features/character/DESIGN-CHARACTER-000010.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/collaboration/DESIGN-COLLABORATION-000001.yaml
+  source_sha256: B0C43DC1E3F199A7BA7C6AE874DAD88CC3A87548E70496831C8C5FC68B32545E
+  bytes: 4060
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/collaboration/DESIGN-COLLABORATION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/competence/DESIGN-COMPETENCE-000001.yaml
+  source_sha256: A0D56ECB1EF21E37FC0FF01EC6BF06740A4F8CA68EC43CA246E0DDBA38740D3D
+  bytes: 4101
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/competence/DESIGN-COMPETENCE-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/conflict-convergence/DESIGN-CONFLICT-CONVERGENCE-900001.yaml
+  source_sha256: ABCAC746F572E730E54E278077AEA44C2647110B06EA2447143D6885D2200011
+  bytes: 4290
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/conflict-convergence/DESIGN-CONFLICT-CONVERGENCE-900001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/consequence/DESIGN-CONSEQUENCE-000003.yaml
+  source_sha256: C5F2E12234BE5EDA6384835D2FD1A368C949D113DE5CCE9FAAF9E18DB41FB510
+  bytes: 3534
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - aftermath_design
+  - consequence_design
+  - world_design
+  output_paths:
+  - weights/yaml/design/features/consequence/DESIGN-CONSEQUENCE-000003.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/continuity/DESIGN-CONTINUITY-000001.yaml
+  source_sha256: 095FC29B84882E34A9E15B207F9B6AAC82B1780E62EE67AB33906C84B8470E6B
+  bytes: 3974
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_design
+  - continuity_update
+  - aftermath_design
+  - outline_design
+  output_paths:
+  - weights/yaml/design/features/continuity/DESIGN-CONTINUITY-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/explanation/DESIGN-EXPLANATION-000001.yaml
+  source_sha256: CC293EBD9EB51707836B035D05286E51CA09DD59DB415E906648F6D478D73925
+  bytes: 4423
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - information_design
+  - dialogue_design
+  - world_design
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/explanation/DESIGN-EXPLANATION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/exposition/DESIGN-EXPOSITION-000001.yaml
+  source_sha256: 4584270537352FF2AEC5C1AF5AD103E3ECDBA10A5F20AD4F41048FC85B871D4F
+  bytes: 3901
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - character_design
+  - scene_design
+  - information_design
+  - outline_design
+  output_paths:
+  - weights/yaml/design/features/exposition/DESIGN-EXPOSITION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/idea/DESIGN-IDEA-000001.yaml
+  source_sha256: 33927E0602EBB14320E7E4B475287CCFB435FF6D1DA15F9B237D5E15BAA78DC4
+  bytes: 4006
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - premise_design
+  - feasibility_review
+  output_paths:
+  - weights/yaml/design/features/idea/DESIGN-IDEA-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/infoload/DESIGN-INFOLOAD-000001.yaml
+  source_sha256: 509FBAB1C2EB6D287C4316B3E2C310680A0922A365C17A458507366D1E2A29CF
+  bytes: 3786
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - world_design
+  - cast_design
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/infoload/DESIGN-INFOLOAD-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/institution/DESIGN-INSTITUTION-000001.yaml
+  source_sha256: 99B9BE65E66D80D2D4614DF1E6AF59257E5C3B9E0DEC19D50819B3B948199CBB
+  bytes: 4387
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - institution_design
+  - policy_design
+  - consequence_design
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/institution/DESIGN-INSTITUTION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/motivation/DESIGN-MOTIVATION-000001.yaml
+  source_sha256: 5A8674DF4B4575CB745314ACB652A0FB8410ABEB0CFA2BA11EDC7C980AB9A85B
+  bytes: 3508
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - character_design
+  - scene_design
+  - causal_audit
+  output_paths:
+  - weights/yaml/design/features/motivation/DESIGN-MOTIVATION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/multiline/DESIGN-MULTILINE-000001.yaml
+  source_sha256: 002823D2EE8DC2E1004B24947E9EE7376B42662B4505B32485839F9816141304
+  bytes: 3614
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - multi_arc_design
+  - volume_outline
+  - work_unit_outline
+  output_paths:
+  - weights/yaml/design/features/multiline/DESIGN-MULTILINE-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/mystery/DESIGN-MYSTERY-000001.yaml
+  source_sha256: A39BE1ADD7F29C766C72A03CA14E35C448222AE5A71C788E234A89CD4F52B324
+  bytes: 4267
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - mystery_design
+  - clue_design
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/mystery/DESIGN-MYSTERY-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/naming/DESIGN-NAMING-000001.yaml
+  source_sha256: 308493CC0B0584F500C2A34C4115BE38C400D01D3A101B73E1D7511675B2C371
+  bytes: 4745
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - character_design
+  - naming
+  - continuity_update
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/naming/DESIGN-NAMING-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/object-discovery/DESIGN-OBJECT-DISCOVERY-900001.yaml
+  source_sha256: 165A2D9758606F3ED3A5E27A838F1E1F3448417F2E4E92756A5ED4519BCC9A92
+  bytes: 3698
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  output_paths:
+  - weights/yaml/design/features/object-discovery/DESIGN-OBJECT-DISCOVERY-900001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/object/DESIGN-OBJECT-000002.yaml
+  source_sha256: 7907F137177403C50727DE6434CCB361C8677C983D957EAFD1C3ED624BBB53D0
+  bytes: 4034
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - object_design
+  - mystery_design
+  - institution_design
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/object/DESIGN-OBJECT-000002.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/opening/DESIGN-OPENING-000004.yaml
+  source_sha256: 418F74BEC6B1BB19B7822C0985A537D4950BD78526E9D74A24126DD34719E76C
+  bytes: 3559
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - opening_design
+  - premise_design
+  - timeline_design
+  output_paths:
+  - weights/yaml/design/features/opening/DESIGN-OPENING-000004.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/outline/DESIGN-OUTLINE-000003.yaml
+  source_sha256: 0A55FD45FA4C10DD64173330E3DAB6DE16FF55B03CC97DDDEA3719DEC3050BF1
+  bytes: 4434
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - premise_design
+  - outline_design
+  - rolling_outline
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/outline/DESIGN-OUTLINE-000003.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/planning/DESIGN-PLANNING-000001.yaml
+  source_sha256: 785B8305F339171C323C33AF67F02B680F7B137BFDC4381CF37D4DDE7F465983
+  bytes: 3421
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - rolling_outline
+  - production_planning
+  output_paths:
+  - weights/yaml/design/features/planning/DESIGN-PLANNING-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/plausibility/DESIGN-PLAUSIBILITY-000001.yaml
+  source_sha256: 361DC8D7AAA23B99C2E3B198768B8376EB9A5FD8CCFA797CE3D362DBEC064647
+  bytes: 3366
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - world_design
+  - scene_design
+  - plausibility_review
+  output_paths:
+  - weights/yaml/design/features/plausibility/DESIGN-PLAUSIBILITY-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/reality/DESIGN-REALITY-000001.yaml
+  source_sha256: A31FE9B44FAE2E5A1EEF7856CB97E8586ABE1A966C41E362D3AC953ED92ED410
+  bytes: 4276
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - pov_design
+  - mystery_design
+  - scene_design
+  - outline_design
+  output_paths:
+  - weights/yaml/design/features/reality/DESIGN-REALITY-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/relationship/DESIGN-RELATIONSHIP-000001.yaml
+  source_sha256: 8CFD88BC4DC2314C9ECC5597DA6C24FB20FAF5E59E52B690CE51492FBDA7BFE1
+  bytes: 3754
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - character_design
+  - relationship_design
+  - character_arc
+  output_paths:
+  - weights/yaml/design/features/relationship/DESIGN-RELATIONSHIP-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/relief-escalation/DESIGN-RELIEF-ESCALATION-900001.yaml
+  source_sha256: FF504B0D7A404223A82ABE936E61F9039892AF270F1444F009240F166AECD766
+  bytes: 4050
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/relief-escalation/DESIGN-RELIEF-ESCALATION-900001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/resource/DESIGN-RESOURCE-000003.yaml
+  source_sha256: F2B29254824040B00BAFA1096A1555E3952C07F8729DE197B4B1CECBE93D4035
+  bytes: 4128
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - resource_design
+  - institution_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/resource/DESIGN-RESOURCE-000003.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/resource/DESIGN-RESOURCE-000006.yaml
+  source_sha256: 15D48D609B08BF847EF9120508BE3D5A0A62F2FE9D9C9395664B68CEEFE4CE7C
+  bytes: 4377
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - resource_design
+  - economy_design
+  - consequence_design
+  output_paths:
+  - weights/yaml/design/features/resource/DESIGN-RESOURCE-000006.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/scene/DESIGN-SCENE-000001.yaml
+  source_sha256: A1BC4705270D6448CE85AAF057F5DBAB28D9F0B272200D8FFDC5DC7E1BC65AD6
+  bytes: 4081
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_design
+  - revision
+  output_paths:
+  - weights/yaml/design/features/scene/DESIGN-SCENE-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/solution/DESIGN-SOLUTION-000001.yaml
+  source_sha256: E864ECE48FC6A84E18E51D61B0D3EB98B2F841D139195A5A15D3BD988B5149D8
+  bytes: 4002
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  - scene_design
+  output_paths:
+  - weights/yaml/design/features/solution/DESIGN-SOLUTION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/stakes/DESIGN-STAKES-000001.yaml
+  source_sha256: AF125C51CE46AE240D7725095C60AB6D70A6596E1D903E4CA256E2082397F494
+  bytes: 3982
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - conflict_design
+  - progression_design
+  - scene_design
+  - outline_design
+  output_paths:
+  - weights/yaml/design/features/stakes/DESIGN-STAKES-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/design/features/twist/DESIGN-TWIST-000001.yaml
+  source_sha256: 769C45A8EF7DDAA59DE0FA8ED918FC1ADD652FC9ACE82F97BF9C9EC44625E79B
+  bytes: 3412
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - outline_design
+  output_paths:
+  - weights/yaml/design/features/twist/DESIGN-TWIST-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/appearance/DRAFT-APPEARANCE-000001.yaml
+  source_sha256: 89C8D98F1A4C45DC17B5AD82FE1E29AC90F13346E2B305006A67FF2435E81230
+  bytes: 4092
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/appearance/DRAFT-APPEARANCE-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/characterization/DRAFT-CHARACTERIZATION-000001.yaml
+  source_sha256: 55C57BCF7285D859B4EE145AB8DE879487D9DD124AB337F528674B3C83ACEAAD
+  bytes: 5371
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/characterization/DRAFT-CHARACTERIZATION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/conflict-perspective/DRAFT-CONFLICT-PERSPECTIVE-900001.yaml
+  source_sha256: 3BAA93BE360A1607357274DA020660D050EDBB4E153EE41F4A378DFEB8AF7FCF
+  bytes: 4015
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/conflict-perspective/DRAFT-CONFLICT-PERSPECTIVE-900001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/credibility/DRAFT-CREDIBILITY-000001.yaml
+  source_sha256: FE6D2F88274AA0DBBAC29EA487F080BDD0DB1A55656C395F0C68F605B474672D
+  bytes: 4263
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/credibility/DRAFT-CREDIBILITY-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/delay/DRAFT-DELAY-000001.yaml
+  source_sha256: 04A055642298576387D47782A07C5AA06CD5BFB28070BB8D889B1D979E4668DD
+  bytes: 3380
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/delay/DRAFT-DELAY-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/description/DRAFT-DESCRIPTION-000001.yaml
+  source_sha256: 8B29692B5D1EE3721791F3A203C34CDA4380E7500225DD0DC7FFA9E1EB3AA475
+  bytes: 4462
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/description/DRAFT-DESCRIPTION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/disclosure/DRAFT-DISCLOSURE-000001.yaml
+  source_sha256: 61BD87DD57E8B45C047FD81BF42AEC2BB05AA7578DAF72FAC77179E807938FB1
+  bytes: 4229
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/disclosure/DRAFT-DISCLOSURE-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/emotion/DRAFT-EMOTION-000001.yaml
+  source_sha256: C0380AA13C5FE6FB42F815D421287B0D22FEBE8C7AE41DDE42106984EEA1D951
+  bytes: 4773
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/emotion/DRAFT-EMOTION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/explanation/DRAFT-EXPLANATION-000001.yaml
+  source_sha256: 2F7E58E5CF8C541AF8E9654889B3F3668F668350848530357469EC482169FF2B
+  bytes: 4171
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/explanation/DRAFT-EXPLANATION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/frontback/DRAFT-FRONTBACK-000001.yaml
+  source_sha256: 83166BDE4BE656BFEB4E06EC5536507BFF88626482235592A35E1BD116661316
+  bytes: 4602
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/frontback/DRAFT-FRONTBACK-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/humor/DRAFT-HUMOR-000001.yaml
+  source_sha256: F26707653E90F4B885CA34770696435A4F64A84FEE33CB4ADBBBCFB37A4CE82F
+  bytes: 3823
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/humor/DRAFT-HUMOR-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/inherited-tool/DRAFT-INHERITED-TOOL-900001.yaml
+  source_sha256: AB5EBB7DD15B542EA539EC9CC2F6A880D8717AE00B3EED64E42EDDAFFB074E13
+  bytes: 3992
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/inherited-tool/DRAFT-INHERITED-TOOL-900001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/intensity/DRAFT-INTENSITY-000001.yaml
+  source_sha256: EDB6E165C396A2654108A041C202D143CC56D9D170AA453FA3E709341C60BF6A
+  bytes: 3775
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/intensity/DRAFT-INTENSITY-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/opening/DRAFT-OPENING-000001.yaml
+  source_sha256: C6889E9228805ACFBBF18532D031847278BC6B475F57235CD4264729AE399911
+  bytes: 4212
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/opening/DRAFT-OPENING-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/progression/DRAFT-PROGRESSION-000001.yaml
+  source_sha256: 7F3619FB8AC0A718301F002C16675B663B740DED3997EA972EBE69CBDDDB652F
+  bytes: 3917
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/progression/DRAFT-PROGRESSION-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/scene/DRAFT-SCENE-000001.yaml
+  source_sha256: DA491AB4621DC0C01A5701FB5F83B62733BB70B36DE160BC6B517D198BE14259
+  bytes: 3727
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/scene/DRAFT-SCENE-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/surprise/DRAFT-SURPRISE-000001.yaml
+  source_sha256: AFE4A9BDF84B6CFA36F81D3B1A209EFC6BB1614786977A8F517F4016C4446A51
+  bytes: 4212
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/surprise/DRAFT-SURPRISE-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/tense/DRAFT-TENSE-000001.yaml
+  source_sha256: AAF38BF3BD6F0F754C4EFEBEEB66AC754B95707F0C18E6941DCE0AC6BDF63B07
+  bytes: 4002
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/tense/DRAFT-TENSE-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/time/DRAFT-TIME-000001.yaml
+  source_sha256: 6D3AA3E3F6FFA1845CD492002B995FC3D9B26C14CCC0AA63B7D1B0E1F3F4C7F7
+  bytes: 4045
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/time/DRAFT-TIME-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/drafting/features/worldbuild/DRAFT-WORLDBUILD-000001.yaml
+  source_sha256: 6C3F7DA3761B3151DBFCA6D1C9BDDE327C9D24FF28700E9804A908295CB65ED6
+  bytes: 4453
+  decision: included
+  asset_type: formal_weight_public_snapshot
+  reason: accepted/stable feature selected by product preset and product contract
+  product_stages:
+  - scene_drafting
+  output_paths:
+  - weights/yaml/drafting/features/worldbuild/DRAFT-WORLDBUILD-000001.yaml
+  transformation: remove_private_evidence_locator_field_and_canonical_yaml
+- source_path: AINovelWeights/manifests/candidate-s09-upstream.yaml
+  source_sha256: 3D359F66EC92269ADAB7DAD6B451CF45979C42056B4D756CC6745E26B41A5882
+  bytes: 2394
+  decision: excluded
+  asset_type: upstream_index
+  reason: selection-manifest and product manifests replace the global index
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/manifests/weights-manifest.tsv
+  source_sha256: DBE8BD0977AD63C57F3FA2E4896B252E352E65E5BCC947C65AEA42435C7BDE52
+  bytes: 11770
+  decision: excluded
+  asset_type: upstream_index
+  reason: selection-manifest and product manifests replace the global index
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/manifests/weights-sha256.tsv
+  source_sha256: CF8F4BE3E11712521A04B9D32FA248D8C95342681642D6C02AE79413186B1246
+  bytes: 10880
+  decision: excluded
+  asset_type: upstream_index
+  reason: selection-manifest and product manifests replace the global index
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/presets/article-optimization-50k.yaml
+  source_sha256: 4D34229AC616D009D2A8555A9DE5998A579C7F87FFE736B6E9625097FB30D921
+  bytes: 4132
+  decision: excluded
+  asset_type: other_product_preset
+  reason: belongs to the other product
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/presets/novel-production.yaml
+  source_sha256: C5A5AC893F862F373332606B78D4BABB9C4F579126B6064FD76844438B9E3A30
+  bytes: 7224
+  decision: included
+  asset_type: product_preset
+  reason: authoritative product selection preset
+  product_stages:
+  - all_product_phases
+  output_paths:
+  - presets/novel-production.yaml
+  transformation: byte_copy
+- source_path: AINovelWeights/presets/stages/audit.yaml
+  source_sha256: 6D404E60054A4A8EBA68E29063FA477E02B4217BC469F0574A93629085471185
+  bytes: 296
+  decision: included
+  asset_type: stage_preset
+  reason: stage-scoped conditional retrieval preset
+  product_stages:
+  - audit
+  output_paths:
+  - presets/stages/audit.yaml
+  transformation: byte_copy
+- source_path: AINovelWeights/presets/stages/design.yaml
+  source_sha256: 41F8AE76433C12BEC2A8F496F84EC3A9FF414D7AC286C72D445B3F764F400D34
+  bytes: 4544
+  decision: included
+  asset_type: stage_preset
+  reason: stage-scoped conditional retrieval preset
+  product_stages:
+  - design
+  output_paths:
+  - presets/stages/design.yaml
+  transformation: byte_copy
+- source_path: AINovelWeights/presets/stages/drafting.yaml
+  source_sha256: 23DD0FBDDE0B16E14B3BBF52CFAD758390413393E7682E19CFD401854D41630D
+  bytes: 2725
+  decision: included
+  asset_type: stage_preset
+  reason: stage-scoped conditional retrieval preset
+  product_stages:
+  - drafting
+  output_paths:
+  - presets/stages/drafting.yaml
+  transformation: byte_copy
+- source_path: AINovelWeights/README_唯一入口.md
+  source_sha256: B56E1F47E5DD81C1486183F1934DA62FF71B8936D2D2172D0C88150AFBE46B7F
+  bytes: 3783
+  decision: excluded
+  asset_type: unclassified
+  reason: not selected by this product contract
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/registry/feature-id-registry.yaml
+  source_sha256: 43C8D8D995CA0DA41D9E2477A3FCFFE3389C352D281E30B2B9F4D48B6E5ACC22
+  bytes: 35293
+  decision: excluded
+  asset_type: upstream_index
+  reason: selection-manifest and product manifests replace the global index
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/analysis-job.schema.json
+  source_sha256: 58709371618F09F3E0E32B89235F483198F8F53A792B29E451273BECEC010A2D
+  bytes: 5375
+  decision: excluded
+  asset_type: upstream_schema
+  reason: not required by the public product snapshot
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/compiled-pack.schema.json
+  source_sha256: 809B42C5EB791713495A31BD07BEB55833DC8A95DEE13C9E80C0ED742BE18825
+  bytes: 1178
+  decision: excluded
+  asset_type: upstream_schema
+  reason: not required by the public product snapshot
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/evaluation-run.schema.json
+  source_sha256: 5C44BEBDE46F3543159C13BA68A87B5352EDF6399CC55223FBA1A45E92287D47
+  bytes: 2494
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T09/T10 Schema completes the product T03-T17 family
+  product_stages:
+  - T10
+  output_paths:
+  - templates/contracts/schemas/t10-evaluation-run.schema.json
+  transformation: byte_copy
+- source_path: AINovelWeights/schema/evaluation.schema.json
+  source_sha256: 3E3AECAAEC80A0BB3F52D78AD7205BBCBBD95F3CB74F43F219FFE5C2AC60ED4B
+  bytes: 2999
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T09/T10 Schema completes the product T03-T17 family
+  product_stages:
+  - T10
+  output_paths:
+  - templates/contracts/schemas/t10-evaluation-suite.schema.json
+  transformation: byte_copy
+- source_path: AINovelWeights/schema/feature.schema.json
+  source_sha256: 088C9118BBE8979F4CE7F38EC35DC42E70AB8A64AE220352BFC6EAF582C3CBDD
+  bytes: 5525
+  decision: excluded
+  asset_type: upstream_schema
+  reason: not required by the public product snapshot
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/normalization-job.schema.json
+  source_sha256: 6173D00D8EA179D0484A9B7D749F5BFAE6236933F893BD9C458B6C1132773955
+  bytes: 4025
+  decision: excluded
+  asset_type: upstream_schema
+  reason: not required by the public product snapshot
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/preset.schema.json
+  source_sha256: CF5B8217E06A494798BC27B2E6F8829DE83429B8A95C1F7EC47289BC442A24BE
+  bytes: 877
+  decision: excluded
+  asset_type: upstream_schema
+  reason: not required by the public product snapshot
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/promotion.schema.json
+  source_sha256: 3FA149CD9466A5BA1485BA3ADB05BFB4A2463FE98697BDAE975AF0AE94C57813
+  bytes: 1976
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T09/T10 Schema completes the product T03-T17 family
+  product_stages:
+  - T10
+  output_paths:
+  - templates/contracts/schemas/t10-promotion-record.schema.json
+  transformation: byte_copy
+- source_path: AINovelWeights/schema/source-id-registry.schema.json
+  source_sha256: 05A142E9EB9F8EC126B777526E147016F150010645BB6D687628E88A5CCCC583
+  bytes: 4032
+  decision: excluded
+  asset_type: upstream_schema
+  reason: not required by the public product snapshot
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/source-manifest.schema.json
+  source_sha256: EAF576014EB04604E64E0A5BA980521C8081BE88FE92BEABE6D04DF5894EAB9F
+  bytes: 3244
+  decision: excluded
+  asset_type: upstream_schema
+  reason: not required by the public product snapshot
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/weight-release.schema.json
+  source_sha256: 3FD1C53BEE9CC5F23F26DA3CBD28331330025E2624A14EED13D4280A38510FE9
+  bytes: 2007
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T09/T10 Schema completes the product T03-T17 family
+  product_stages:
+  - T10
+  output_paths:
+  - templates/contracts/schemas/t10-weight-release.schema.json
+  transformation: byte_copy
+- source_path: AINovelWeights/schema/work-analysis.schema.json
+  source_sha256: CC717B418FC482D1D86211FB2FA1895CD690098724424C50216D109F9941F237
+  bytes: 5209
+  decision: excluded
+  asset_type: upstream_schema
+  reason: not required by the public product snapshot
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/schema/zhouyi-extraction.schema.json
+  source_sha256: 77FEAAF42EF38602C4AED2A19DA34C8D31BC8E5D32D61091A67A6D489C2DE21D
+  bytes: 3510
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T09/T10 Schema completes the product T03-T17 family
+  product_stages:
+  - T09
+  output_paths:
+  - templates/contracts/schemas/t09-zhouyi-extraction.schema.json
+  transformation: byte_copy
+- source_path: AINovelWeights/scripts/candidatectl.py
+  source_sha256: 6AEDEDF83C59E14DA80A59740F19A3AADF751B06068F9E534F1E0F5FD5307F41
+  bytes: 58401
+  decision: excluded
+  asset_type: upstream_build_tool
+  reason: build and test implementation is not runtime RuleLibrary content
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/scripts/lib/s08_pipeline.py
+  source_sha256: 71889FB9D2029B4FCC2032C556940CFC8DF14870970238385F1E27A4424185F3
+  bytes: 85038
+  decision: excluded
+  asset_type: upstream_build_tool
+  reason: build and test implementation is not runtime RuleLibrary content
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/scripts/lib/s09_pipeline.py
+  source_sha256: 0AFFCC286B306D54A5B763A36580A20D9680BB9F116B55F2242AA49448DB3071
+  bytes: 37452
+  decision: excluded
+  asset_type: upstream_build_tool
+  reason: build and test implementation is not runtime RuleLibrary content
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/scripts/weightctl.py
+  source_sha256: 87801E36194544CA1664C5E5DC691AD42973B05671E3D546FB61D67D1F538E8A
+  bytes: 106700
+  decision: excluded
+  asset_type: upstream_build_tool
+  reason: build and test implementation is not runtime RuleLibrary content
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/templates/t01-analysis-job.template.yaml
+  source_sha256: 3020A5A0DE492AA125E3E547272196EBCB6DB8B50CB078B7005382975B5D645F
+  bytes: 769
+  decision: excluded
+  asset_type: upstream_template
+  reason: T01/T02 research contracts are outside product runtime
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/templates/t01-normalization-job.template.yaml
+  source_sha256: 8E5461FCAF8342DDFA5069F51AD34CF722C97DF795059CFB731540A7D732A8D4
+  bytes: 591
+  decision: excluded
+  asset_type: upstream_template
+  reason: T01/T02 research contracts are outside product runtime
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/templates/t01-source-manifest.template.yaml
+  source_sha256: 3992706D2A83262C3C1F750E134D6C1375E5777C226A57124FF6DFF5F39EFB67
+  bytes: 623
+  decision: excluded
+  asset_type: upstream_template
+  reason: T01/T02 research contracts are outside product runtime
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/templates/t01-work-analysis.template.yaml
+  source_sha256: 2413E1FF4790E306A2E72829DD9403122225AD8FDAA8B4EA3216883DCECEE522
+  bytes: 757
+  decision: excluded
+  asset_type: upstream_template
+  reason: T01/T02 research contracts are outside product runtime
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/templates/t02-feature-candidate.template.yaml
+  source_sha256: 903D4A17F09B99F224592B26418066D79C175A01BA39E322EED8C0834F9F388A
+  bytes: 866
+  decision: excluded
+  asset_type: upstream_template
+  reason: T01/T02 research contracts are outside product runtime
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/templates/t02-feature-stable.template.yaml
+  source_sha256: 903D4A17F09B99F224592B26418066D79C175A01BA39E322EED8C0834F9F388A
+  bytes: 866
+  decision: excluded
+  asset_type: upstream_template
+  reason: T01/T02 research contracts are outside product runtime
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: AINovelWeights/templates/t09-zhouyi-extraction.template.yaml
+  source_sha256: 3BDB38C92D697AD0951E5B0008B3CC905F58EE8F45179E5D7D46182A122F171D
+  bytes: 687
+  decision: included
+  asset_type: runtime_contract
+  reason: T09/T10 contract completes the product T03-T17 family
+  product_stages:
+  - T09
+  output_paths:
+  - templates/contracts/templates/t09-zhouyi-extraction.template.yaml
+  transformation: byte_copy
+- source_path: AINovelWeights/templates/t10-evaluation-run.template.yaml
+  source_sha256: 88A5A3073DEEB13B8A2CF6096014A55951A201C07419D7B0DE5834DEADFD8E36
+  bytes: 451
+  decision: included
+  asset_type: runtime_contract
+  reason: T09/T10 contract completes the product T03-T17 family
+  product_stages:
+  - T10
+  output_paths:
+  - templates/contracts/templates/t10-evaluation-run.template.yaml
+  transformation: byte_copy
+- source_path: AINovelWeights/templates/t10-evaluation-suite.template.yaml
+  source_sha256: 3D898405691B4FBCDE67D82F5ADACB58534A23680F3A62F037B89339088FC700
+  bytes: 515
+  decision: included
+  asset_type: runtime_contract
+  reason: T09/T10 contract completes the product T03-T17 family
+  product_stages:
+  - T10
+  output_paths:
+  - templates/contracts/templates/t10-evaluation-suite.template.yaml
+  transformation: byte_copy
+- source_path: AINovelWeights/templates/t10-promotion-record.template.yaml
+  source_sha256: A8354111F051FDB7E0CBFBE5C1AE1678C3707BD6F4723443363982F4077B0638
+  bytes: 396
+  decision: included
+  asset_type: runtime_contract
+  reason: T09/T10 contract completes the product T03-T17 family
+  product_stages:
+  - T10
+  output_paths:
+  - templates/contracts/templates/t10-promotion-record.template.yaml
+  transformation: byte_copy
+- source_path: AINovelWeights/templates/t10-weight-release.template.yaml
+  source_sha256: CD0174E24C54721C29AC9AC0825C5798E06933DD44E914D3D3F0C82D9325798B
+  bytes: 452
+  decision: included
+  asset_type: runtime_contract
+  reason: T09/T10 contract completes the product T03-T17 family
+  product_stages:
+  - T10
+  output_paths:
+  - templates/contracts/templates/t10-weight-release.template.yaml
+  transformation: byte_copy
+- source_path: BuildAndRelease/scripts/lib/candidate_selection.py
+  source_sha256: 47AC550CADA6649DA22F1C8F3662AA1948623E47331DE88C48B219173C50EA50
+  bytes: 4787
+  decision: included
+  asset_type: product_generator
+  reason: exact generator identity for reproducible product outputs
+  product_stages:
+  - build
+  output_paths:
+  - release.yaml
+  - selection-manifest.yaml
+  transformation: sha_binding_only
+- source_path: BuildAndRelease/scripts/lib/product_rulelibrary.py
+  source_sha256: 8F0667149489D8071A1D2FADD24354C0143B12B7A0EFA2624A548715FFD921A6
+  bytes: 121430
+  decision: included
+  asset_type: product_generator
+  reason: exact generator identity for reproducible product outputs
+  product_stages:
+  - build
+  output_paths:
+  - release.yaml
+  - selection-manifest.yaml
+  transformation: sha_binding_only
+- source_path: candidate-workspace-selection.yaml
+  source_sha256: 209F3358F646FB6F539A53BE7877131C02B26DDB3712939B860C6DBD964D38DA
+  bytes: 7043
+  decision: included
+  asset_type: review_candidate_selection
+  reason: explicit main-reviewer product selection; private policy is not copied
+  product_stages:
+  - selection
+  output_paths:
+  - release.yaml
+  - selection-manifest.yaml
+  transformation: sha_bound_policy_metadata_only
+- source_path: SharedCore/language-assets/00_双词典强制调用说明.md
+  source_sha256: BDF1AF54D45ED9625FE7D90F86BAE75D9050362FB5AD94841CEF5A7AB1C41587
+  bytes: 8106
+  decision: included
+  asset_type: language_asset
+  reason: shared drafting/revision language asset and legacy-link compatibility copy
+  product_stages:
+  - prewrite
+  - scene_drafting
+  - postdraft_revision
+  output_paths:
+  - language-assets/00_双词典强制调用说明.md
+  - rules/02_语言与风格库/00_双词典强制调用说明.md
+  transformation: byte_copy
+- source_path: SharedCore/language-assets/01_对白去AI官方腔词典.md
+  source_sha256: D5589F6BC854D2E2D054CC04D05B5E46575B68B597521B5E172F0648871CC084
+  bytes: 19344
+  decision: included
+  asset_type: language_asset
+  reason: shared drafting/revision language asset and legacy-link compatibility copy
+  product_stages:
+  - prewrite
+  - scene_drafting
+  - postdraft_revision
+  output_paths:
+  - language-assets/01_对白去AI官方腔词典.md
+  - rules/02_语言与风格库/01_对白去AI官方腔词典.md
+  transformation: byte_copy
+- source_path: SharedCore/language-assets/02_旁白去AI官方腔词典.md
+  source_sha256: B901759E81300016F50DB0D534215D81B2CB143741CF99E225C8EBCABA3240F7
+  bytes: 20289
+  decision: included
+  asset_type: language_asset
+  reason: shared drafting/revision language asset and legacy-link compatibility copy
+  product_stages:
+  - prewrite
+  - scene_drafting
+  - postdraft_revision
+  output_paths:
+  - language-assets/02_旁白去AI官方腔词典.md
+  - rules/02_语言与风格库/02_旁白去AI官方腔词典.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/article-optimization-50k/00-original/README.md
+  source_sha256: E2A38779FD2BA097BDBCCD31CF05A2D37AA2AF591550F3A82AF18DB039BCF2AC
+  bytes: 127
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/article-optimization-50k/01-truth/README.md
+  source_sha256: 4CED18235754CD8D5A77FFCED8F0E6B8A679782B3A627C865665EE880853FB3E
+  bytes: 154
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/article-optimization-50k/02-segments/README.md
+  source_sha256: C4CDF081A62FAB7ADF3E429C585833463801515C2B4B3B281BCD796995C1DD5D
+  bytes: 118
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/article-optimization-50k/03-candidates/README.md
+  source_sha256: 44BF7338A3D4C34A100ABC6424CEED3CC2C0495AD194A5273E48C5AC7719CE51
+  bytes: 114
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/article-optimization-50k/04-audits/README.md
+  source_sha256: 99A012D2481F39ADB5EA664F352991AE925B47E44D14736058CDA9628083AC9F
+  bytes: 148
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/article-optimization-50k/05-author-delivery/README.md
+  source_sha256: 694181B5528D00F3C2FBEC7417CEA10E7B44ED2FE0861E00A74EEA59DD462A28
+  bytes: 129
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/article-optimization-50k/PROJECT_TYPE
+  source_sha256: 1FE59FB53BE916403AB183B2C45BE7AF26A68455C65310917EFA28423941B92F
+  bytes: 21
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/article-optimization-50k/README_唯一入口.md
+  source_sha256: F9D9BB44DA8AE7E0B30D72ADF4A4609F3F817BA082AC4BFFE7AC6D9E12EF4E6B
+  bytes: 1290
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/article-optimization-50k/recovery/README.md
+  source_sha256: 24D11460778A6E42DABCC883C472DFC87B7788427E5391F75FB6C0512E8FD920
+  bytes: 142
+  decision: excluded
+  asset_type: other_product_skeleton
+  reason: belongs to the other product and must not create a false workflow
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/project-skeletons/novel/00_项目入口/README_唯一入口.md
+  source_sha256: 4619684F98940384479010E5023873BD9403B594F3FF14547222B3920DC7BD60
+  bytes: 4030
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/00_项目入口/README_唯一入口.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/00_项目入口/当前工作状态.md
+  source_sha256: 2FF84151009FE9AAAC98BBBE55BE8BF51308D60325AB4ACB10098CA1079F2116
+  bytes: 654
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/00_项目入口/当前工作状态.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/00_项目入口/文件注册总表.md
+  source_sha256: 2745C7497B16AC66587DAFD4AF640ACF48FEB3D1E9FD7E02E3EAEAC762646ECD
+  bytes: 1053
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/00_项目入口/文件注册总表.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/00_项目入口/文件链路图.md
+  source_sha256: 1292FF58A8B173BB738D4E660D794D622023FB2BCED9AE4C4053C058B299B948
+  bytes: 6733
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/00_项目入口/文件链路图.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/01_规则库/01_项目专属规则/00_作者最高裁决.md
+  source_sha256: 359F227F9077A4C0322F1A76FA2686A00477F1AAEA383905D3CB90534EFEF2D1
+  bytes: 965
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/01_规则库/01_项目专属规则/00_作者最高裁决.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/01_规则库/10_项目规则总索引.md
+  source_sha256: D2FA64DE92FF8C9AA721343640D61EAF94E3BE88A6E0E423FBAB613D33013D65
+  bytes: 3590
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/01_规则库/10_项目规则总索引.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/01_规则库/README_规则库初始化.md
+  source_sha256: D412A13F8567B5F687C5F0E89FD3239945D3DE8A53FF6696A266BC96A399E724
+  bytes: 4462
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/01_规则库/README_规则库初始化.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/00_写作库总索引.md
+  source_sha256: 565A4C9C3C0E86DBB8F607A3CD70329185192882923E6ADFE1684AD7DE614DCB
+  bytes: 1870
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/00_写作库总索引.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/01_全文母纲/README_本目录产物.md
+  source_sha256: CE1B8C64BF6609EB4824E806214CE2EF8AAC2836CAE2EEE71AB32FB6B73AC92E
+  bytes: 167
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/01_全文母纲/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/02_全书年表/README_本目录产物.md
+  source_sha256: FC6FE9A17E06A84775667FFB3FAC3F323632617D9BB8BBA1DC3963869EFA17ED
+  bytes: 167
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/02_全书年表/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/03_跨卷活动台账/README_本目录产物.md
+  source_sha256: 99A68F5E39DBC8DD0A223BA5B509FBDCEB9B9998409B6A6287543F783DD3949B
+  bytes: 191
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/03_跨卷活动台账/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/04_卷纲/README_本目录产物.md
+  source_sha256: 9DE2418AC5EDD214B72E35CE827C84D690645D5D5A745631F9A5344A7793C458
+  bytes: 177
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/04_卷纲/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/05_细纲/README_本目录产物.md
+  source_sha256: 332B7A1E72A328AB4014652FA1F80B33717DE6FA6AC8CF06D275FA8527327B3A
+  bytes: 220
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/05_细纲/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/06_当前卷执行包/README_正文门禁.md
+  source_sha256: 369DBBAF3E0FB5A2B49AE2BD6F7277C76A178686DFE7022067875CF8AB67F26B
+  bytes: 2295
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/06_当前卷执行包/README_正文门禁.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/07_正式正文库/README_扶正门禁.md
+  source_sha256: 30B8F2A9A7C949F7D769268D61D7C8037A912FEE006F0A07BC282AFBD4B6CADA
+  bytes: 580
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/07_正式正文库/README_扶正门禁.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/07_正式正文库/作者修改库/README_作者修改与扶正流程.md
+  source_sha256: 5B40512E61F133730E0A414C2F9F81057F9057E81D5A8449164584ED5A1DBB49
+  bytes: 2526
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/07_正式正文库/作者修改库/README_作者修改与扶正流程.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/02_写作库/08_任务卡/README_本目录产物.md
+  source_sha256: 762F6BCA104F3EC10ECAAA3DA7530B1CADA7D24F30CF52334A04CB4C932D6AD5
+  bytes: 276
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/02_写作库/08_任务卡/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/03_人物资料库/00_模板与台账/README.md
+  source_sha256: 279C2E3E995C772090AFAACF528622DA2157BCBE88DEA6432CCED134F2381378
+  bytes: 652
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/03_人物资料库/00_模板与台账/README.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/04_研究资料库/README.md
+  source_sha256: DCFA7F1E5F28CE477F21F5CD3996C7F37A87A0FFE73DD0657C29F1BF14ABDA96
+  bytes: 487
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/04_研究资料库/README.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/00_核验模板/README_本目录产物.md
+  source_sha256: C647CD42D606AED469AB84D21CF908CA4312D2266AA363AB453935E2CFE574DF
+  bytes: 899
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/00_核验模板/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/01_细纲核验/README_本目录产物.md
+  source_sha256: 19AE8DA994B0B6D23E1F2C01272A5659946577EE700C1F87070D95E56BFA3A1C
+  bytes: 281
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/01_细纲核验/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/02_全规则覆盖/README_本目录产物.md
+  source_sha256: ED082B50518670D76E2D8BCD09F284B70636FFB756C68C5454C2918476BCA820
+  bytes: 1858
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/02_全规则覆盖/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/03_逐句核验/README_本目录产物.md
+  source_sha256: 0B6B18C9014FA759FE86D6DA19F2892333E165B144F79B1F19C87723A3A1B49B
+  bytes: 141
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/03_逐句核验/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/04_修改记录/README_本目录产物.md
+  source_sha256: E18B2D3B9999B8E5A9EBFE29E732B9D49D185951E23957FE00A9DF853B258E38
+  bytes: 191
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/04_修改记录/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/05_卷终核验/README_本目录产物.md
+  source_sha256: 22A0908652680A494F4CF2111A5EC633558838D58DAB55EFB23D30286AFE3245
+  bytes: 463
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/05_卷终核验/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/06_作者扶正记录/README_本目录产物.md
+  source_sha256: 40AC22300C1BCC02D9E8DEDCCB1259FB1072CED78A9BC645BA17E577B0CC4366
+  bytes: 167
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/06_作者扶正记录/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/07_周易思维复核/README_本目录产物.md
+  source_sha256: E9F8B8D9E70889D32B2A2DD1FD6DCFE0B16A41ECA2315EA392FD8BBC72934C04
+  bytes: 1623
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/07_周易思维复核/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/05_核验库/README.md
+  source_sha256: DA8599DECE1577E5B91D60DC78B4308CF3BF9C31482023C9C554974E9DE29B7A
+  bytes: 3511
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/05_核验库/README.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/06_工具/README.md
+  source_sha256: B7F016BB01C986965BCA4D1D0C2FCC79B5F50BE50436EC0A2B1ECA48F93DC45B
+  bytes: 188
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/06_工具/README.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/06_工具/机械验收报告/README_本目录产物.md
+  source_sha256: F721018B8F57BF53D5E3FA3D70F8B664685D50D100DD490F88FAB4C18DFDFAA0
+  bytes: 158
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/06_工具/机械验收报告/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/06_工具/脚本/README_本目录产物.md
+  source_sha256: 4EAF9A894B1B6487478339A54EDE658DD44702B1BEF3E0F70970668745C05610
+  bytes: 173
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/06_工具/脚本/README_本目录产物.md
+  transformation: byte_copy
+- source_path: SharedCore/project-skeletons/novel/99_迁移与历史/README.md
+  source_sha256: CB08D8D6CDCD08E5191D746DAF701F3AB99090132CBA98422F7A1CBD423BB09F
+  bytes: 206
+  decision: included
+  asset_type: project_skeleton
+  reason: product-specific project skeleton
+  product_stages:
+  - project_init
+  - runtime
+  output_paths:
+  - templates/project-skeleton/99_迁移与历史/README.md
+  transformation: byte_copy
+- source_path: SharedCore/README_唯一入口.md
+  source_sha256: 1D22CD6699DD3B512C8126DB5F40050EED680E71D3D13310F4F00C1A14ABE861
+  bytes: 4786
+  decision: excluded
+  asset_type: source_navigation
+  reason: product has its own generated entrypoint
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/rules/current/00_规则总索引.md
+  source_sha256: A49F004B82B4FB082436BD0DDB84247513CEC77ECAD11A238B5CAE738DCD9CF8
+  bytes: 5469
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/00_规则总索引.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/01_作者裁决与规则优先级.md
+  source_sha256: 9DA11ECE304C2963323D25BA23FEC1683A96CC64A4D3052FC91349EF3C5962B7
+  bytes: 3492
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/01_作者裁决与规则优先级.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/02_事实设定与证据分层.md
+  source_sha256: A323F5E80192DB94308647910E45173C02B34DB2EBECDBFF28E994EFFFD06259
+  bytes: 1607
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/02_事实设定与证据分层.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/03_人物关系声线与权限.md
+  source_sha256: 81F6A24244F54EAD34DB9CC8C2EBF44C678B33F26A415D1858837FD9360F050C
+  bytes: 1472
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/03_人物关系声线与权限.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/04_情节因果伏笔与跨卷任务.md
+  source_sha256: E06BB0DC788084E0CABB4C5C9B72C3FEE45A8A95447D62AD7CECE14B87D83694
+  bytes: 1358
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/04_情节因果伏笔与跨卷任务.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/05_专业内容技术制度与安全.md
+  source_sha256: EEDFED9B15A4024528745D25EF590BC15849A6CDE4D6D4270CF3D8C164EA9399
+  bytes: 1469
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/05_专业内容技术制度与安全.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/06_可选能力系统与AI边界.md
+  source_sha256: 8F5F457381D49AD9BB47AB87F409BBD83B7E146B317A44D29D82125ED1E02A29
+  bytes: 1337
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/06_可选能力系统与AI边界.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/07_时空在场身体知情连续性规则.md
+  source_sha256: 6027F7DCEDAC5F2B395C7F3DAC7DED751D28C82F17AA7569A9F631F2B3F7B83B
+  bytes: 16238
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/07_时空在场身体知情连续性规则.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/08_语言去AI腔与动态标题规则.md
+  source_sha256: CE1D168460AADCB6770FA71E9CAFDA018E592F5AB33538F3A8E00045C5610166
+  bytes: 33602
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/08_语言去AI腔与动态标题规则.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/09_版本存证TXT与索引同步规则.md
+  source_sha256: 4EED6D59408D2DFAC7614F97149BB281A8C80B02C465059F748605451753E579
+  bytes: 11448
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/09_版本存证TXT与索引同步规则.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/10_周易思维三阶段强制复核规则.md
+  source_sha256: F281EF8377F250ADE07F40EAA7BD9270415F7F078524A6009135C746658B679D
+  bytes: 12634
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/10_周易思维三阶段强制复核规则.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/11_周易思维小说复核库.md
+  source_sha256: 9EDFEF2291C84FE9CF6A772E67A824A32FAA006552185467CC792A3947838C10
+  bytes: 15929
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/11_周易思维小说复核库.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/12_正文可读性人物声纹与世界内语言校验.md
+  source_sha256: FD66BEAD5014FF81AC6405CACBB2751B8504BA29907705CC73D1A8F5514A36D9
+  bytes: 15264
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/12_正文可读性人物声纹与世界内语言校验.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/13_AI执行编排作者介入与运行恢复规则.md
+  source_sha256: 25CE1BB8126EEEECA5199932F1C290DA725B9C06AE4A887EC8E7F7134437CC72
+  bytes: 11289
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/13_AI执行编排作者介入与运行恢复规则.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/14_正文成稿后程序判断式中文专项核验规则.md
+  source_sha256: F068F64C72CEF617CCD365E1E8F85AB3D08C83466CCFD93EFF7274AE67CAD431
+  bytes: 9071
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/14_正文成稿后程序判断式中文专项核验规则.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/current/15_中文口语语用与信息动作顺序校验规则.md
+  source_sha256: DE97C9126C2E171D6319893FD0C62C84B98FEAEA6E816F2B3B4201074BAF4323
+  bytes: 10044
+  decision: included
+  asset_type: hard_rule
+  reason: active rule applicable to this product
+  product_stages:
+  - all_applicable_phases
+  output_paths:
+  - rules/current/15_中文口语语用与信息动作顺序校验规则.md
+  transformation: byte_copy
+- source_path: SharedCore/rules/legacy-workflow-replacement-map.yaml
+  source_sha256: F8BA5D9C29846A95610122FAED5F72E255F1E0F3C29AE5E7F951354C623E7CAD
+  bytes: 2757
+  decision: included
+  asset_type: legacy_workflow_replacement_map
+  reason: bind legacy 11/17/19/20 requirements to complete current product assets
+  product_stages:
+  - project_init
+  - all_product_phases
+  output_paths:
+  - rules/governance/legacy-workflow-replacement-map.yaml
+  - rules/legacy-workflow-replacement-map.yaml
+  transformation: byte_copy
+- source_path: SharedCore/rules/manifest.yaml
+  source_sha256: 9D182E5142BD8C2AC1D2B98399E81B6FC397E9FD5DA0F0D28D0D3F067EF9245B
+  bytes: 6054
+  decision: included
+  asset_type: rule_governance
+  reason: product rule selection, responsibility, dependency and invalidation truth
+  product_stages:
+  - all_product_phases
+  output_paths:
+  - rules/governance/manifest.yaml
+  transformation: byte_copy
+- source_path: SharedCore/rules/relations.yaml
+  source_sha256: 4955A21CF4E6466710D90F7C2C678EE0F025E12ABC7A780D44CEFBD598B09562
+  bytes: 12925
+  decision: included
+  asset_type: rule_governance
+  reason: product rule selection, responsibility, dependency and invalidation truth
+  product_stages:
+  - all_product_phases
+  output_paths:
+  - rules/governance/relations.yaml
+  transformation: byte_copy
+- source_path: SharedCore/rules/responsibility-matrix.yaml
+  source_sha256: 5A98A67A8767A532BB12CC5DA8C593BCB8A0AB4AECD4B5F8862AD6304CD01FFC
+  bytes: 12469
+  decision: included
+  asset_type: rule_governance
+  reason: product rule selection, responsibility, dependency and invalidation truth
+  product_stages:
+  - all_product_phases
+  output_paths:
+  - rules/governance/responsibility-matrix.yaml
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t03-author-gate-decision.schema.json
+  source_sha256: 71207FA28306477FF117463FC4B90E154961E2A358C5AF24EEC2507753FC20BB
+  bytes: 1886
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T03
+  output_paths:
+  - templates/contracts/schemas/t03-author-gate-decision.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t03-design-request.schema.json
+  source_sha256: B8741E4E29218B7F247598E53F1AE819C64742A5C7C6EDE35D37D6F828924DB9
+  bytes: 2764
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T03
+  output_paths:
+  - templates/contracts/schemas/t03-design-request.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t04-scene-exit.schema.json
+  source_sha256: 6A678ECDC182CECF68C5703E8E1E14FCC08345F3AD1701038C31156CE246CA2F
+  bytes: 4034
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T04
+  output_paths:
+  - templates/contracts/schemas/t04-scene-exit.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t04-scene-input.schema.json
+  source_sha256: DE423B49E43451B7AC38086A16AEF87C17D30764D275CE783D5400B9A759A601
+  bytes: 5506
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T04
+  output_paths:
+  - templates/contracts/schemas/t04-scene-input.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t05-handoff.schema.json
+  source_sha256: A2BD82DC6AF18BDF896B8D13A74D5BCCC8E006EBFA8DB6DC8E0F33C0CBECFB2C
+  bytes: 4681
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T05
+  output_paths:
+  - templates/contracts/schemas/t05-handoff.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t06-context-checkpoint.schema.json
+  source_sha256: D82EF4316FB804A452319397816EA78D822B743A90327CBEC11352E1DF6E9A7C
+  bytes: 27788
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T06
+  output_paths:
+  - templates/contracts/schemas/t06-context-checkpoint.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t06-resume-receipt.schema.json
+  source_sha256: E794D864288210EDB2DFD37C0A8D856CA889FF019ACFB3A9B8CA3D838A75C208
+  bytes: 1383
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T06
+  output_paths:
+  - templates/contracts/schemas/t06-resume-receipt.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t07-audit-change.schema.json
+  source_sha256: 655355CF46A512D2BFC1268077D004C4322307435213C80A9B3D0A2B73ECBF40
+  bytes: 2113
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T07
+  output_paths:
+  - templates/contracts/schemas/t07-audit-change.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t07-audit-run.schema.json
+  source_sha256: F7ADABBF08FC5369E123579715294D309E246069F98FC07847A0C9D59A946B06
+  bytes: 3981
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T07
+  output_paths:
+  - templates/contracts/schemas/t07-audit-run.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t08-learning-candidate.schema.json
+  source_sha256: 2CCA17DF6D5A666BE93D8B3A0AB0401D9D8671C08DB0EBDFC62DCE4DB046F547
+  bytes: 3731
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T08
+  output_paths:
+  - templates/contracts/schemas/t08-learning-candidate.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t08-overlay.schema.json
+  source_sha256: 06C51ACED87F59439E8F1C16E9356E13AF64921C8CF6F3C735692B903325D3FE
+  bytes: 1515
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T08
+  output_paths:
+  - templates/contracts/schemas/t08-overlay.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t08-three-way-merge.schema.json
+  source_sha256: 50E3558D69E135F08564A80A164C04C005D7B4FE4DD8D3987A0B00B858EB4FC9
+  bytes: 1243
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T08
+  output_paths:
+  - templates/contracts/schemas/t08-three-way-merge.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t11-execution-pack.schema.json
+  source_sha256: FAB6A5B46019519DB138EB6FBAAF8B06AF2E0E32A98E0B2BF6D1C00090367064
+  bytes: 2241
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T11
+  output_paths:
+  - templates/contracts/schemas/t11-execution-pack.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t11-model-profile.schema.json
+  source_sha256: A710939F9C3913E24036D123A2D9D534E3661A309431EDE409427F2634FC068F
+  bytes: 3100
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T11
+  output_paths:
+  - templates/contracts/schemas/t11-model-profile.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t11-read-receipt.schema.json
+  source_sha256: B36C9D4207FC0F81249D41C02E1B19C75F0E7C05E9A9D72E60DC1DC50073FBE2
+  bytes: 1417
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T11
+  output_paths:
+  - templates/contracts/schemas/t11-read-receipt.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t12-article-assembly.schema.json
+  source_sha256: AB8B93B0B819D2955CC6FF8B2F0BC9069BBE94BA83513694F972B2A36596B7E5
+  bytes: 2253
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T12
+  output_paths:
+  - templates/contracts/schemas/t12-article-assembly.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t12-article-project.schema.json
+  source_sha256: 5C1A648E5984AC509D4D9E96D27AB8E810346D6B9641E0123E8AE2412E1CB480
+  bytes: 2698
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T12
+  output_paths:
+  - templates/contracts/schemas/t12-article-project.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t12-segment-plan.schema.json
+  source_sha256: C78D9FCD22EE080229CF3770968011A87566CCC157D7EF87DDA8492BFBB2D126
+  bytes: 5173
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T12
+  output_paths:
+  - templates/contracts/schemas/t12-segment-plan.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t13-character-state.schema.json
+  source_sha256: D0C4F74818F67259979ACCA67EF26637F7DD00BEFC4F958EC0D24664734D3DC9
+  bytes: 2266
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T13
+  output_paths:
+  - templates/contracts/schemas/t13-character-state.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t13-knowledge-ledger.schema.json
+  source_sha256: C64783BEC672EC95FA59F3677DA25394B6B6158D3909E24957BA14B8FB4E1A0E
+  bytes: 2990
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T13
+  output_paths:
+  - templates/contracts/schemas/t13-knowledge-ledger.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t13-open-loops.schema.json
+  source_sha256: 4AD09257B21F79B84B9574505A09A0E58015BB515CBE8EAB60852E985D23E75F
+  bytes: 4644
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T13
+  output_paths:
+  - templates/contracts/schemas/t13-open-loops.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t13-project-truth.schema.json
+  source_sha256: FC8FD9F8A86D9399C08A34D6EDF1210ABFC85F9144B45BB701BF9DB43CA1E024
+  bytes: 2775
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T13
+  output_paths:
+  - templates/contracts/schemas/t13-project-truth.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t14-invalidation-event.schema.json
+  source_sha256: D40F0AF4F7FA448064CFD9B9A6BAC0E1798BEA8E8EE9061BBF8D315CD7BD8921
+  bytes: 1508
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T14
+  output_paths:
+  - templates/contracts/schemas/t14-invalidation-event.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t14-outbox-event.schema.json
+  source_sha256: B95775EF6FE54072DD14F37CECEB054CDBCF18EF9BDEE375481625E4641998AC
+  bytes: 1688
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T14
+  output_paths:
+  - templates/contracts/schemas/t14-outbox-event.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t14-run-snapshot.schema.json
+  source_sha256: CF1F322179BA7E5EA2E1EF350475047D46256B3D9BD75F66897DECB0946DF878
+  bytes: 4681
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T14
+  output_paths:
+  - templates/contracts/schemas/t14-run-snapshot.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t15-continuity-pz3.schema.json
+  source_sha256: 2DCA9EE29BD03E84DD8A4C4E471EA697041228E478D59D16F9E41F78708482EE
+  bytes: 4949
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T15
+  output_paths:
+  - templates/contracts/schemas/t15-continuity-pz3.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t15-coverage.schema.json
+  source_sha256: FE7AD01B5CE4F52EEB983D599A719FCEA9ACFED4284ECA1739BA6575B7051B73
+  bytes: 1313
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T15
+  output_paths:
+  - templates/contracts/schemas/t15-coverage.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t15-volume-assembly.schema.json
+  source_sha256: 9DAE0D9305D9472639E20330D8F125B6EED33A8A15934CF429DEFFF7FBCF54D2
+  bytes: 1665
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T15
+  output_paths:
+  - templates/contracts/schemas/t15-volume-assembly.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t15-w-to-c-source-map.schema.json
+  source_sha256: 12A5E3E8B7EE56BCA1415361A5979B223B3679F772E5921631252D99A1877B3A
+  bytes: 2078
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T15
+  output_paths:
+  - templates/contracts/schemas/t15-w-to-c-source-map.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t16-author-delivery.schema.json
+  source_sha256: DB325B954E8E7E55DF9D9F55B0A5E36872006F4DEC7C4AA566E2DA88EB562F3D
+  bytes: 5955
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T16
+  output_paths:
+  - templates/contracts/schemas/t16-author-delivery.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t16-author-finalization.schema.json
+  source_sha256: BC77A6C236F71A96C0538126475EBEB1774BFE7F67D140DC79AE9886733BDD3F
+  bytes: 2721
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T16
+  output_paths:
+  - templates/contracts/schemas/t16-author-finalization.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t16-chapter-diff.schema.json
+  source_sha256: F3C21FA2F363D6A44B4B29D588A617E92FB5B23003E2826E0E2C0BB454FCF4E1
+  bytes: 1302
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T16
+  output_paths:
+  - templates/contracts/schemas/t16-chapter-diff.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t17-call-attempt.schema.json
+  source_sha256: 686EEEFFADCA079D7BB617C1562C6329A0F4C87CB4D463B020FBEB21D811122C
+  bytes: 2203
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/schemas/t17-call-attempt.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t17-call-intent.schema.json
+  source_sha256: BE6794AE70D54AA37F9BC43FB3B0B8B9A01078388AADAE4B0E5F49673B8FB2F0
+  bytes: 1901
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/schemas/t17-call-intent.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t17-runtime-binding.schema.json
+  source_sha256: B20FE682793F518D54A23AC059A1668CB95E0287EA5C82CDEB696C1E861C230A
+  bytes: 3646
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/schemas/t17-runtime-binding.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t17-runtime-event.schema.json
+  source_sha256: 40F29ED5765EE7E4D81E23D9FAC98AD4FF9B81AA1A4C6D6F49601C276436B457
+  bytes: 1585
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/schemas/t17-runtime-event.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/schemas/contracts/t17-runtime-profile.schema.json
+  source_sha256: 929130D1EE119B85628B0665E40EF6AB0A7931A6B87327BE829372F75C0FD429
+  bytes: 2472
+  decision: included
+  asset_type: runtime_contract_schema
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/schemas/t17-runtime-profile.schema.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/00_句子触发规则代码表.md
+  source_sha256: A90520EA6779CC59A3B8B27918F40A44E28EE6112A2ECBCB0C66E8411B931A55
+  bytes: 9612
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/00_句子触发规则代码表.md
+  - templates/audit/00_句子触发规则代码表.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/01_工作单元逐句核验表模板.md
+  source_sha256: 0D0B39E0930198C2BF0A3D7739CB98712C48ADECCD77549BBC61030C8159BDAD
+  bytes: 6789
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/01_工作单元逐句核验表模板.md
+  - templates/audit/01_工作单元逐句核验表模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/02_正式章逐句核验表模板.md
+  source_sha256: F802F3F7A8156D224964D603E94074E1F3B29F25804D83E2F7319FBDD1B4EE88
+  bytes: 8927
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/02_正式章逐句核验表模板.md
+  - templates/audit/02_正式章逐句核验表模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/03_全规则覆盖与章卷核验卡模板.md
+  source_sha256: 50CE1414BB5881208EE7968CEF8DBA0A983D341DAAF97E2678CF5E0E4FF8BDB2
+  bytes: 23163
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/03_全规则覆盖与章卷核验卡模板.md
+  - templates/audit/03_全规则覆盖与章卷核验卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/04_全卷连续性与规则总核验表模板.md
+  source_sha256: F9D423D79A4ED6908935570B59DC4709DCB2843167D8650D065D2ECFAB7E4E96
+  bytes: 6960
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/04_全卷连续性与规则总核验表模板.md
+  - templates/audit/04_全卷连续性与规则总核验表模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/05_细纲规则核验卡模板.md
+  source_sha256: DF4546B9BA34F8E2B59F05AEBB359CC744845CDF5D42469E3EC77A12113AA217
+  bytes: 2210
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/05_细纲规则核验卡模板.md
+  - templates/audit/05_细纲规则核验卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/06_修改记录模板.md
+  source_sha256: F233033095AE5940D4FFA4BDB54DFAB2457705970689AA0AA5DAA8ED4B2AF578
+  bytes: 934
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/06_修改记录模板.md
+  - templates/audit/06_修改记录模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/07_每五工作单元连续性复盘模板.md
+  source_sha256: 41B31DFF1EFD7941CB9E6F4F56D4ECDD3BC499BB777AB3CE61519977DEFBD180
+  bytes: 1009
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/07_每五工作单元连续性复盘模板.md
+  - templates/audit/07_每五工作单元连续性复盘模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/08_卷终交付核验卡模板.md
+  source_sha256: 1BBDFF4FA9940668BD2423DED7A3CF0A744822F0982142835199A0FFB4ED8CF1
+  bytes: 3736
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/08_卷终交付核验卡模板.md
+  - templates/audit/08_卷终交付核验卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/09_作者扶正记录模板.md
+  source_sha256: F38E44D6E8412231C1DAAF6AD7E019DD0878F3DE4F1039A3BF348292217E8A2E
+  bytes: 1319
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/09_作者扶正记录模板.md
+  - templates/audit/09_作者扶正记录模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/10_新项目初始化验收卡模板.md
+  source_sha256: 48A994E9A365F59EA775A10BB0B3F298FDFBCC6F1A0BDBF56BD91099691B308E
+  bytes: 1557
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/10_新项目初始化验收卡模板.md
+  - templates/audit/10_新项目初始化验收卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/11_新窗口基线读取回执模板.md
+  source_sha256: CC5DA11BA3A7BA2D924EC4AD443CF0B5AE914115B0F5EDD63E190A71744B5761
+  bytes: 1328
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/11_新窗口基线读取回执模板.md
+  - templates/audit/11_新窗口基线读取回执模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/12_章节存在性检查卡模板.md
+  source_sha256: B4F08FD0D60B798C23D9108BE450AE99C5E6C2E1AC4A1BF0D644D97C57794B45
+  bytes: 1264
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/12_章节存在性检查卡模板.md
+  - templates/audit/12_章节存在性检查卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/13_规则与资产来源筛选矩阵模板.md
+  source_sha256: 0C5F7814590CE6E951011B00B8A390AE1FB4B4EDCE05A6CD5CDE7EAEF2620FF6
+  bytes: 1813
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/13_规则与资产来源筛选矩阵模板.md
+  - templates/audit/13_规则与资产来源筛选矩阵模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/14_常见协作模式配置模板.md
+  source_sha256: CBA8E202D657A2C55313630BE91174AE0D313ABDDFF735C38A101C9968585EEC
+  bytes: 7731
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/14_常见协作模式配置模板.md
+  - templates/audit/14_常见协作模式配置模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/15_周易思维三阶段复核卡模板.md
+  source_sha256: 843C77B49C2BBF2EA99489950620C649F5F57C4BD92F0B713251AF7ACBECF91E
+  bytes: 10721
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/15_周易思维三阶段复核卡模板.md
+  - templates/audit/15_周易思维三阶段复核卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/16_程序判断式中文三阶段专项核验模板.md
+  source_sha256: 3D6B7A986F20E7E3DFF45ABEC72D2FEBD5097AB78B0C36A38F2DBC5BDFFA79C6
+  bytes: 6299
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/16_程序判断式中文三阶段专项核验模板.md
+  - templates/audit/16_程序判断式中文三阶段专项核验模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/17_中文口语语用与信息动作顺序核验记录模板.md
+  source_sha256: 94361C68E7389235B6198365B65FFD2BADEBC3B29039A97F91A4DF964CB10146
+  bytes: 4714
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/17_中文口语语用与信息动作顺序核验记录模板.md
+  - templates/audit/17_中文口语语用与信息动作顺序核验记录模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/audit/README_核验模板索引.md
+  source_sha256: A24977F16EA0B6C3DD17D573C236E9BCE0F2A17BA8629A765A9B5FE5EE274895
+  bytes: 6785
+  decision: included
+  asset_type: audit_template
+  reason: required product template and legacy-link compatibility copy
+  product_stages:
+  - audit
+  output_paths:
+  - rules/06_核验模板库/README_核验模板索引.md
+  - templates/audit/README_核验模板索引.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t03-author-gate-decision.template.yaml
+  source_sha256: 9B8AF624469595E6BEB105A5F600AFF2E0F38D40D687473703E198682BFDA3E8
+  bytes: 432
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T03
+  output_paths:
+  - templates/contracts/templates/t03-author-gate-decision.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t03-design-request.template.yaml
+  source_sha256: E933990A20A85E15085F5BC650C0F78A40643EF240300B18275FDBA4C202253A
+  bytes: 562
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T03
+  output_paths:
+  - templates/contracts/templates/t03-design-request.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t04-scene-exit.template.yaml
+  source_sha256: 69CAC7B45805E92D0A5DB228202702E9DD10A3F8676953FADD152260F3DC204C
+  bytes: 712
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T04
+  output_paths:
+  - templates/contracts/templates/t04-scene-exit.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t04-scene-input.template.yaml
+  source_sha256: BBB171BD01C8C110E6278F598A8A993FD79E03723B83C97B407A834CAD9853C2
+  bytes: 719
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T04
+  output_paths:
+  - templates/contracts/templates/t04-scene-input.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t05-handoff.template.yaml
+  source_sha256: CDF17B64FB3C24459F1812B104D8C0A532676FD6433C24649F37A29B9866837E
+  bytes: 789
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T05
+  output_paths:
+  - templates/contracts/templates/t05-handoff.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t06-context-checkpoint.template.yaml
+  source_sha256: FE715EA72B67CC82FCC25E422390866C46AD847FB40FA4053CFAD4CE5AA44175
+  bytes: 690
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T06
+  output_paths:
+  - templates/contracts/templates/t06-context-checkpoint.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t06-resume-receipt.template.yaml
+  source_sha256: 02E4C1F9A8C2057688A4E2896B380FF0DC3A1E7DAAE7FEBE28A0449B0F7512CD
+  bytes: 368
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T06
+  output_paths:
+  - templates/contracts/templates/t06-resume-receipt.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t07-audit-change.template.json
+  source_sha256: 41530C57EFCE689941BCF69A15069C5C23F8A52183D575965246BD646D9A780E
+  bytes: 322
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T07
+  output_paths:
+  - templates/contracts/templates/t07-audit-change.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t07-audit-run.template.yaml
+  source_sha256: 1BC2D14A5A3B8E54CAB00074DFB861E39E12A7C7439DF615A1C4211C31BE5524
+  bytes: 692
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T07
+  output_paths:
+  - templates/contracts/templates/t07-audit-run.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t08-learning-candidate.template.yaml
+  source_sha256: EA29F270422C32F5FB3AB9E4A11A2C460B0BB7F23A49D14553E6AB4B258D5925
+  bytes: 680
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T08
+  output_paths:
+  - templates/contracts/templates/t08-learning-candidate.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t08-overlay.template.yaml
+  source_sha256: 7E79FB51F203762063A79763B740B7370C59FFDA12496CD8FE707175235D1346
+  bytes: 389
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T08
+  output_paths:
+  - templates/contracts/templates/t08-overlay.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t08-three-way-merge.template.yaml
+  source_sha256: 29EE3F73A81135071B6A6AB46EA0BF36F5125FED186B2B8750C66A588D28A766
+  bytes: 368
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T08
+  output_paths:
+  - templates/contracts/templates/t08-three-way-merge.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t11-execution-pack.template.json
+  source_sha256: 7583DDF7E0725608C3553C9B37628C1DDF4B9A93B4A3FBFEDC8126FF5F338B64
+  bytes: 428
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T11
+  output_paths:
+  - templates/contracts/templates/t11-execution-pack.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t11-model-profile.template.yaml
+  source_sha256: CD8852680C9E1D9E790304B98D656604DAFD1A3DFC3A9520B31668E63F10768F
+  bytes: 704
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T11
+  output_paths:
+  - templates/contracts/templates/t11-model-profile.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t11-read-receipt.template.json
+  source_sha256: FB22A13D10E2C254BC7C0E309C08B5CB183813E2F24541ACB03AE7B227FF5578
+  bytes: 202
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T11
+  output_paths:
+  - templates/contracts/templates/t11-read-receipt.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t12-article-assembly.template.yaml
+  source_sha256: C17A90F4BB615051FDCE6113521983421286016D0CEA9494EBAAB09F8F6EF856
+  bytes: 548
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T12
+  output_paths:
+  - templates/contracts/templates/t12-article-assembly.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t12-article-project.template.yaml
+  source_sha256: A9BB39BBD81C5983C779968A39FC01CF1B4F8AF56B1CAEEDE91EE5D10593E6FC
+  bytes: 540
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T12
+  output_paths:
+  - templates/contracts/templates/t12-article-project.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t12-segment-plan.template.yaml
+  source_sha256: 4D4B61824623F0F58F9E8C6F4FE1D9F8DB583B6D669908C743F92B87FB68BCDC
+  bytes: 754
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T12
+  output_paths:
+  - templates/contracts/templates/t12-segment-plan.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t13-character-state.template.yaml
+  source_sha256: CA7DFAE2F48B2F6F1CD6D4B406C8F7274AEF3772A08720C4BF075F4A6F3C0C92
+  bytes: 526
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T13
+  output_paths:
+  - templates/contracts/templates/t13-character-state.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t13-knowledge-ledger.template.json
+  source_sha256: EFDBAB03D847218C11ED245F1A069AD42C1EB48F2B8915B8EAA8FFA1F4D467C0
+  bytes: 290
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T13
+  output_paths:
+  - templates/contracts/templates/t13-knowledge-ledger.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t13-open-loops.template.yaml
+  source_sha256: 244EEB5926FC6D99314541492B4CAC3613FA31C897BDE1CD1FDDD1C626B4C1A8
+  bytes: 265
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T13
+  output_paths:
+  - templates/contracts/templates/t13-open-loops.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t13-project-truth.template.yaml
+  source_sha256: 14D3173A35D9BD3B77328781C9C6A8F6CD9D562B33538AFED55CEEBC39A6C404
+  bytes: 530
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T13
+  output_paths:
+  - templates/contracts/templates/t13-project-truth.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t14-invalidation-event.template.json
+  source_sha256: 97C092493699E940DB98331266A694305F18A1EBD1949D42338CFD71E3DA74FE
+  bytes: 209
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T14
+  output_paths:
+  - templates/contracts/templates/t14-invalidation-event.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t14-outbox-event.template.json
+  source_sha256: 73F6536F4682A0F96FF3286762DE96E6B299A9CD3B5DA1D0E64363B8A661E874
+  bytes: 219
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T14
+  output_paths:
+  - templates/contracts/templates/t14-outbox-event.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t14-run-snapshot.template.yaml
+  source_sha256: D441CC76307E414A5BB4C2D0568B04B28D8D864A23FA2BEBD4132DC940009D38
+  bytes: 699
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T14
+  output_paths:
+  - templates/contracts/templates/t14-run-snapshot.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t15-continuity-pz3.template.yaml
+  source_sha256: F1C3EE6198E8C688E804E9B7F05C58D38BF28260E6985B15392482D479D1301C
+  bytes: 751
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T15
+  output_paths:
+  - templates/contracts/templates/t15-continuity-pz3.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t15-coverage.template.yaml
+  source_sha256: C7CC192BBFB8D97A92A07107378FC232239DEEE3736E938798017EF048D539D6
+  bytes: 380
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T15
+  output_paths:
+  - templates/contracts/templates/t15-coverage.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t15-volume-assembly.template.yaml
+  source_sha256: 56F14BABE086EED387A0A335899699F348539B18845F91FC63FF0CE6EBC584A8
+  bytes: 406
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T15
+  output_paths:
+  - templates/contracts/templates/t15-volume-assembly.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t15-w-to-c-source-map.template.json
+  source_sha256: 1E6D5B6BA2957372D147299634AE70A13BF50083E507700758EFA24087856AC8
+  bytes: 167
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T15
+  output_paths:
+  - templates/contracts/templates/t15-w-to-c-source-map.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t16-author-delivery.template.yaml
+  source_sha256: 447F4B6167B66952F9A802AF058800046BFF6B18E2DEA847662424FC38163DEC
+  bytes: 913
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T16
+  output_paths:
+  - templates/contracts/templates/t16-author-delivery.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t16-author-finalization.template.yaml
+  source_sha256: DF83377557CC599403C7130937AEC11013021162F1D281A943ECDD860A060D41
+  bytes: 578
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T16
+  output_paths:
+  - templates/contracts/templates/t16-author-finalization.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t16-chapter-diff.template.json
+  source_sha256: 4C89D43CA230452FCD577EE283DA50A0B16012A14BF7A07C19717C46E3923530
+  bytes: 224
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T16
+  output_paths:
+  - templates/contracts/templates/t16-chapter-diff.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t17-call-attempt.template.json
+  source_sha256: 4F87F26F155076EA760F9E4A4D30CDBBFE428F3D95C5EC6D63FCDE3ACBE9BACC
+  bytes: 337
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/templates/t17-call-attempt.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t17-call-intent.template.json
+  source_sha256: 57B3073129C731C5E0CFE5996824D1277B12AD1F0FEAC1C4EE7B6D22023D90E5
+  bytes: 300
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/templates/t17-call-intent.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t17-runtime-binding.template.yaml
+  source_sha256: CF57EADE2018A8E6DD534437F9A45ED054EFA75CE064A54BB003F6A2B80EE1E5
+  bytes: 592
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/templates/t17-runtime-binding.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t17-runtime-event.template.json
+  source_sha256: 9F99683217A4CF710CC2674363E4FDC801B3E1CD60395181F1DCF3D968CB03C4
+  bytes: 230
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/templates/t17-runtime-event.template.json
+  transformation: byte_copy
+- source_path: SharedCore/templates/contracts/t17-runtime-profile.template.yaml
+  source_sha256: 27AC5F8CD91775E82E76CC188948A2CE365FAA5DE9DB807B2AF4C7041167581D
+  bytes: 576
+  decision: included
+  asset_type: runtime_contract
+  reason: T03-T17 product runtime contract
+  product_stages:
+  - T17
+  output_paths:
+  - templates/contracts/templates/t17-runtime-profile.template.yaml
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/00_人物与设定模板索引.md
+  source_sha256: 1A4CAFEB8D0590A01FCF991E5602552B7F08C67A7D355B77456967551775C4CB
+  bytes: 2477
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/00_人物与设定模板索引.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/01_人物卡标准模板.md
+  source_sha256: 1DD4BBF1D3E0A6A7B748AA0C98801EE7E1B98BB257828465A2809BEB4F2B94F3
+  bytes: 3648
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/01_人物卡标准模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/02_人物关系矩阵模板.md
+  source_sha256: FD99A4438A8C11801A746F58BB1AD5F5F986FF9128E4045B73921484A26F329B
+  bytes: 1084
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/02_人物关系矩阵模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/03_世界观规则卡模板.md
+  source_sha256: 27609D82577A6ACE054746246D1603330BD852F3361635249809CD78D7EADF67
+  bytes: 901
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/03_世界观规则卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/04_能力系统卡模板.md
+  source_sha256: 7DDF3DA60DC6CDE4A4F215B1BC275F9AB719E187D6C6BE83DF20B639BF55ED16
+  bytes: 1212
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/04_能力系统卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/05_研究资料来源卡模板.md
+  source_sha256: DA301B19DD1DAC252D3B4E0B409BBBDEB2A2739F5DA39C756C10B51B7EDE86E2
+  bytes: 920
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/05_研究资料来源卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/06_技术制度项目卡模板.md
+  source_sha256: AE1FDC3872D740B50EE03021F94BAAD65A7DC7ACA0B0935EB8759E74AD6D82C6
+  bytes: 1220
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/06_技术制度项目卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/07_地点与交通卡模板.md
+  source_sha256: 816672B030BE6DE5E71C2FA1CDD8498A90EBD0EB89E99A16736B8872E7A214DF
+  bytes: 927
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/07_地点与交通卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/08_事实变更连锁检查模板.md
+  source_sha256: DF2B2BEC617CCDB19C238A43E3F0B6131AA129B791D63F0A57512BFF67A45E74
+  bytes: 825
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/08_事实变更连锁检查模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/09_人物建卡总台账模板.md
+  source_sha256: 4168DBBA564A6121FD551ADA59FFD8851D846359D1B7BCAEE11ED2B5609F464A
+  bytes: 2764
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/09_人物建卡总台账模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/10_人物资料库总索引模板.md
+  source_sha256: 94A2DDBA15E589AF988B83B5970D30B6437EBE4259B891D9EF9B652A7695481C
+  bytes: 2094
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/10_人物资料库总索引模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/11_人物卡反写纲线冲突清单模板.md
+  source_sha256: DB0FAB893F7ACA39DB0435EAE4C399C55B459A92ABCC95C600DFFD78C1F083FF
+  bytes: 1885
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/11_人物卡反写纲线冲突清单模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/12_研究资料与时代词总索引模板.md
+  source_sha256: 2A1018E98AD96DB53EBCD761817D372EA26483AAFEEB10CB3ACE4C93D8BC493F
+  bytes: 3115
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/12_研究资料与时代词总索引模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/13_人物状态总台账模板.md
+  source_sha256: 3FB11B23F9B30C95AD00DA5625B17D8B4EA2BFA8BB67EC58A1F2F0A69137CB58
+  bytes: 1091
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/13_人物状态总台账模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/14_物件证据位置总台账模板.md
+  source_sha256: 252E6D86609A27EE17D855C3FB30682552AD5BFB7E19E8F91B13DC245D80CD43
+  bytes: 1078
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/14_物件证据位置总台账模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/15_技术与制度版本总台账模板.md
+  source_sha256: E60E812CAC3A050F7357CDBD4DAD058982AB024CD76025491AB311F145A64408
+  bytes: 1062
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/15_技术与制度版本总台账模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/settings/16_四类债务总台账模板.md
+  source_sha256: F78FFF3AA113E15FE3710D7B6623AF1087F3C6E4292B3EEC814BBBBDE10D2968
+  bytes: 1277
+  decision: included
+  asset_type: settings_template
+  reason: required product template
+  product_stages:
+  - settings
+  output_paths:
+  - templates/settings/16_四类债务总台账模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/00_写作模板总索引.md
+  source_sha256: 6D73F525B6CD6336CDD1DB98EAA251B2882A30026C8114C51B813D9DDB1B7DEE
+  bytes: 4884
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/00_写作模板总索引.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/01_当前工作状态模板.md
+  source_sha256: B138D2BC030620501C420312614945FED7A231205C59B1BF600E8B3B568D2AF0
+  bytes: 1151
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/01_当前工作状态模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/02_全文母纲模板.md
+  source_sha256: 751714C8EC1FD4565EF35EBA69B79D13B8FDB7B15F3AA7D1B7BAB5B949C3A04B
+  bytes: 1554
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/02_全文母纲模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/03_全书年表模板.md
+  source_sha256: 7262BD80C16836BB9CDD2FDA90B68F00A13E19C819A0A820676A6FC5FA351972
+  bytes: 1147
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/03_全书年表模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/04_跨卷活动总台账模板.md
+  source_sha256: 448750AFE5735DEAEFA087F80152926D968892851706D837D2AB4620A6EE6AFF
+  bytes: 1210
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/04_跨卷活动总台账模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/05_逐卷卷纲模板.md
+  source_sha256: 6F9643FA876B4CDDE1FB09960138E8F2F3FA2EF77BE9AA5905EE9249CB711AF4
+  bytes: 3173
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/05_逐卷卷纲模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/06_逐工作单元细纲模板.md
+  source_sha256: B7ED864E21D6A2EF2CBF85171BF71E6AAFDAA4C2D602FC75F7ED7EA15D545AE3
+  bytes: 3917
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/06_逐工作单元细纲模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/07_当前卷执行入口模板.md
+  source_sha256: 81F19B6CD3B327A5D68CF817F9AF11D95AB15226B274A1044C81488E3C2FDF36
+  bytes: 3633
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/07_当前卷执行入口模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/08_卷内索引模板.md
+  source_sha256: 34C3D309FB7E4440171449EFB80371A770A53D79D8348950DD1049D810B44036
+  bytes: 2140
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/08_卷内索引模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/09_细纲末尾正式章回写模板.md
+  source_sha256: 7F771E120703192057EA12443259E8B3C5C5CE43F81701CAEED1C1B27807FB37
+  bytes: 851
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/09_细纲末尾正式章回写模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/10_卷终回写清单模板.md
+  source_sha256: 44DE72B0F4864693B1D58A005CA3C8E838DEB54B815ECAE20D1188DB5A21D948
+  bytes: 1355
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/10_卷终回写清单模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/11_ABCD任务领取与归还卡模板.md
+  source_sha256: FA14BF1BA7552EC30E88EA74B28CE050B2BE86A930A829AC443A3EC2CD1437E8
+  bytes: 912
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/11_ABCD任务领取与归还卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/12_可选能力与AI调用卡模板.md
+  source_sha256: 973F890B1C23ABD03DBE9045FA4424F5D3BC36EAEF0AD23E76F340B233E39254
+  bytes: 1177
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/12_可选能力与AI调用卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/13_技术制度任务卡模板.md
+  source_sha256: 460C806A0D4CB27D9732DDFEB2EE6CD6F89AF7387E1C6704EB69E463ED176FF5
+  bytes: 935
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/13_技术制度任务卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/14_战争任务卡模板.md
+  source_sha256: 398812FC31F7C424BC3B32E39B7F3A665AF64D536BD43741A8CBBC21A84CE916
+  bytes: 1094
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/14_战争任务卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/15_宗教大型仪式任务卡模板.md
+  source_sha256: AC05A38823626B9DB4F66C0BF1181A276F2CF5FEEE610E3DF08DC7FC46755AE3
+  bytes: 944
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/15_宗教大型仪式任务卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/16_长任务插镜卡模板.md
+  source_sha256: BCEA18C129019D54A33247A029C55749FA34BF8D9DB984ADAC2D95E0D207CFE3
+  bytes: 957
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/16_长任务插镜卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/17_反派敌手行动卡模板.md
+  source_sha256: 85508C1F8104CD05DA8F446C1F55E10E82151BABF61F99A41D4E6B8A382472D2
+  bytes: 948
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/17_反派敌手行动卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/18_文件关联区模板.md
+  source_sha256: A89D71CF609F2C0C66ED530571C21FCBA4CC0BDEAE4CBE454B57CCDE1A840916
+  bytes: 3850
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/18_文件关联区模板.md
+  transformation: byte_copy
+- source_path: SharedCore/templates/writing/19_轻量练习项目卡模板.md
+  source_sha256: E055AF6C7636A6BAC02CE6F0A58012A3D8AE66F5544DE1C9B87E86791F7EF53A
+  bytes: 4196
+  decision: included
+  asset_type: writing_template
+  reason: required product template
+  product_stages:
+  - writing
+  output_paths:
+  - templates/writing/19_轻量练习项目卡模板.md
+  transformation: byte_copy
+- source_path: SharedCore/tests/fixtures/contracts/negative/semantic/t04-scene-input.empty-required-read.yaml
+  source_sha256: 6880150A501C06620DF9FE0FDF9928711D8576077347FB0D20F9376A1028F60F
+  bytes: 827
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/semantic/t06-context-checkpoint.generic-only.yaml
+  source_sha256: 156CFC813082A9079000B6AE93D9D0C44A6AA82797843C3D96C499923DEAB690
+  bytes: 593
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/semantic/t13-knowledge-ledger.invalid-certainty.json
+  source_sha256: A9C5CCBFBEDE19C8002CD76362BA774DCF480D932040E0B2C12BAC45E0710D95
+  bytes: 568
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/semantic/t13-open-loops.empty-item.yaml
+  source_sha256: 8D6F58D1F9BDBC154F11EE9B7B5F80921FB80153783122257323F06FCE304F47
+  bytes: 69
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/semantic/t15-w-to-c-source-map.empty-fragment.json
+  source_sha256: 6E60D6446307F3A9C93AEB1DD8D0F401DE571903ECF192E408AEC4F4943C5A6C
+  bytes: 255
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t03-author-gate-decision.missing-schema-version.yaml
+  source_sha256: 5EBAC25CB9BB7693F401F4F48BE0EF2EF152DE6E7AB8BDC1F29FC52E3C7940E1
+  bytes: 345
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t03-design-request.missing-schema-version.yaml
+  source_sha256: F7260F16BA9780D11DF5CDFEB619606BC5277B4FB49C0D73418F69AAC64EDA06
+  bytes: 394
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t04-scene-exit.missing-schema-version.yaml
+  source_sha256: C1E7DD6952D6D032231FE71CE284A7C853D72C021FB6679359B2FDC5D67BFF68
+  bytes: 646
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t04-scene-input.missing-schema-version.yaml
+  source_sha256: CC28394DF6B81FC601CFB0705171C6955C3336770BADA62A59F83EC8EA01721C
+  bytes: 1080
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t05-handoff.missing-schema-version.yaml
+  source_sha256: 0A302E1041B2C3A09C3264491E7E2A4B7F845C0A1AEBB3FB0E95BEEFCDBBBA95
+  bytes: 729
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t06-context-checkpoint.missing-schema-version.yaml
+  source_sha256: 1E2BA5DAFB007ABB1549C79CD83D25014A4A10C99FC24B9504BB6563F8FABDF7
+  bytes: 1205
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t06-resume-receipt.missing-schema-version.yaml
+  source_sha256: 698EF9A89C2F39C4CDE3441E606E94126A2A618290E731C56D0AE996829A0EDC
+  bytes: 168
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t07-audit-change.missing-schema-version.json
+  source_sha256: C73490E1129D2341446DA92B5F75ABC66B0ED3579C8770E4913470A6ED79902F
+  bytes: 544
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t07-audit-run.missing-schema-version.yaml
+  source_sha256: 343A53F7D309A49B9949BBFAD3ED8FACE81DCAEBA9B97622721BDBC99D3E41B3
+  bytes: 779
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t08-learning-candidate.missing-schema-version.yaml
+  source_sha256: ABA2521D1DB5CA05FCF62080A28D729FAE255E4B38ED8A37A90132E8027FFDE4
+  bytes: 660
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t08-overlay.missing-schema-version.yaml
+  source_sha256: 19122DD45C393E52C8628DBC2B0EAFCC456C28FFBA8264F0C749022792D6EC81
+  bytes: 237
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t08-three-way-merge.missing-schema-version.yaml
+  source_sha256: 4B8B8FF35D626CD949477397289B05F020BEE10AFF88575D4A06A879881CAE7F
+  bytes: 198
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t11-execution-pack.missing-schema-version.json
+  source_sha256: B6C95D22442BBF728139BE39BB6CF6561A592BCABAA02DF4F7245992FA345566
+  bytes: 604
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t11-model-profile.missing-schema-version.yaml
+  source_sha256: 44461E52F12869A1DB69C167F69A96C58FEA90D52C8536228493F992E4924FEC
+  bytes: 605
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t11-read-receipt.missing-schema-version.json
+  source_sha256: EC98FB9C676403E6E5EDF25CF8E0D74A73B31794700744AA8D53E8355B34348E
+  bytes: 345
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t12-article-assembly.missing-schema-version.yaml
+  source_sha256: E26810A3845461B92B4E97EC51AC5C98F5DAE4C851097F8325D1E869A212C804
+  bytes: 519
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t12-article-project.missing-schema-version.yaml
+  source_sha256: 76FFC89753E07633B5E92CA2D9444D582C40434072298BBB1A0D25F15742090D
+  bytes: 379
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t12-segment-plan.missing-schema-version.yaml
+  source_sha256: 0AFCD841DB414A7C547EF26BF10F6FD6EAC69D37BCD3E95FFBFC58F2BD84C0E3
+  bytes: 908
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t13-character-state.missing-schema-version.yaml
+  source_sha256: 54DD18EB8A4D5A30A5A736BB00A1A3D7F1E49BEB6A9FE545B9F6128AF1A883DF
+  bytes: 447
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t13-knowledge-ledger.missing-schema-version.json
+  source_sha256: 675D441530B2C751848316EA839AAD5BBD7183C2DA4FA07D8849AA46932F1435
+  bytes: 631
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t13-open-loops.missing-schema-version.yaml
+  source_sha256: 7DDA97B40A02D2A79DE34C620945476B96D7A43663C03F7FD56E1B656FA40BE6
+  bytes: 394
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t13-project-truth.missing-schema-version.yaml
+  source_sha256: 75922B5E0420DBD373F8970C5EC73E33F60D62623CD32FDFD59C38199D65D765
+  bytes: 534
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t14-invalidation-event.missing-schema-version.json
+  source_sha256: 4AD06BD5A0E4C6D2424C7B11A42EEDA1156B4FA54586EB58DD4590F18E235479
+  bytes: 369
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t14-outbox-event.missing-schema-version.json
+  source_sha256: FAE2D37EA90855678F66152B0827C3340CBA57E28F70C77F6172C85EE227AF24
+  bytes: 377
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t14-run-snapshot.missing-schema-version.yaml
+  source_sha256: 766E90BB349001AEB391477B92DDCBAFE7A6AE53D9F2D995A17B8494982494FE
+  bytes: 897
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t15-continuity-pz3.missing-schema-version.yaml
+  source_sha256: 22087F65F6DCD090C0BB19F1078AF933BD33127924E3D9A8F09F3F4EEE38F82A
+  bytes: 768
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t15-coverage.missing-schema-version.yaml
+  source_sha256: 7C1EBE6C215880BFC7FD182A4803DF5F5F2F9FB44D60493018AE6F3692420549
+  bytes: 153
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t15-volume-assembly.missing-schema-version.yaml
+  source_sha256: B3515DAF811BF32B07AD0FD81C8C8372011E12F701408AAD2C24C9612D8022D2
+  bytes: 275
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t15-w-to-c-source-map.missing-schema-version.json
+  source_sha256: D88360F6B98AF1DF5CF8774EA226FDC15DD2C863713A71D2F35B2E699EFB16DF
+  bytes: 492
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t16-author-delivery.missing-schema-version.yaml
+  source_sha256: 30BA1E823A1A5135FC33A38C18AA127C5AE0FF7A2241A11337E060F62F0DA482
+  bytes: 1243
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t16-author-finalization.missing-schema-version.yaml
+  source_sha256: A1F78BD8B5A69CD7B52E7B777E21D1D9B97D6A421DF2103C1ADF9F543E49C8F8
+  bytes: 523
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t16-chapter-diff.missing-schema-version.json
+  source_sha256: BA565F276B85BB191C3B04DBCBF2223B658E5AA5E2B5B182914849908EC488F2
+  bytes: 334
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t17-call-attempt.missing-schema-version.json
+  source_sha256: 960C471DE6001C3DE5BC7E53504254483079AD251F967A6F39B039A1D254A3C8
+  bytes: 474
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t17-call-intent.missing-schema-version.json
+  source_sha256: 95458FDFDD67A814A8147C118C6A39457D3E490CC2AE4C39C3DB6884E1C851B4
+  bytes: 545
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t17-runtime-binding.missing-schema-version.yaml
+  source_sha256: 3F3382BD6DD97D27CA52925AAFDA35C7A5A2E4772282ECA43917DED736277413
+  bytes: 728
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t17-runtime-event.missing-schema-version.json
+  source_sha256: EE13B169D5743E68B4BA63960B7890C2CAF47F82D87CF33CAED38855F67CF47C
+  bytes: 313
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/negative/t17-runtime-profile.missing-schema-version.yaml
+  source_sha256: 56A3B9EC68F62B4114E59158736BF58590E99F64983AEA55CC624D55D8F627B3
+  bytes: 490
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t03-author-gate-decision.valid.yaml
+  source_sha256: B498AA37B5A14A598A1C740D9DA5B197175E31E3BB8315FADB5CA8DC599167B7
+  bytes: 367
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t03-design-request.valid.yaml
+  source_sha256: 2A304EFAF25AFAB209C2BDE7C1CDC6FE43A05E9F94044201F7153F814429CED7
+  bytes: 416
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t04-scene-exit.valid.yaml
+  source_sha256: 580E01EFC49C2C1F0AE510AD7004B4D93B37CF69F3E7638FFC65E07DACCE3527
+  bytes: 668
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t04-scene-input.valid.yaml
+  source_sha256: 8DE631CAD70B9E782125E463A2C881D214A8AD35D4563BA4E384AFBE4FE55FAD
+  bytes: 1102
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t05-handoff.valid.yaml
+  source_sha256: 44AA4188565014BD68EA1CC21FFA14E0DEFAAFB10F821753FD79E24D9D356363
+  bytes: 751
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t06-context-checkpoint.valid.yaml
+  source_sha256: 934395214F54EB5DC7F3132A3ED68B68DDDB6142BE25734893D586F7CB95991B
+  bytes: 1227
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t06-resume-receipt.valid.yaml
+  source_sha256: 30205E369E8EAF0E218D4338E56F251D896DBA156076B2527030DFEDEAC8A934
+  bytes: 190
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t07-audit-change.valid.json
+  source_sha256: 4B60FA90A9B5242B83B78AAA8A558C217083612067BF813B4B02A798F03E9772
+  bytes: 571
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t07-audit-run.valid.yaml
+  source_sha256: 4595AF45BC51343404955D4B282A501A3E626C1F5BF6D6AD86ABE5686DE060DE
+  bytes: 801
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t08-learning-candidate.valid.yaml
+  source_sha256: 41C99159743410E53372288882B6D0A43DA259E4BD2EAE7280FCC6F75E59E13A
+  bytes: 682
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t08-overlay.valid.yaml
+  source_sha256: 11BFDDC5E4AA2305CB742354AB1B48638461F371DC3C26D44C2B0BC537695E53
+  bytes: 259
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t08-three-way-merge.valid.yaml
+  source_sha256: 45F3530B87F574B1005DCEF169C9C506FA181C4A171195C4048C349B9C5E5D4C
+  bytes: 220
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t11-execution-pack.valid.json
+  source_sha256: 074BFF5DF476EB62553CA8DA17694B73560C10746BABD644C4173801F7779304
+  bytes: 631
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t11-model-profile.valid.yaml
+  source_sha256: C40AF8557809BDAA3985207B83103ACC4AF4D7461168902930341FCA09FA36F1
+  bytes: 627
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t11-read-receipt.valid.json
+  source_sha256: 120E2B2FCB269207EAA7038FAE1E17262F3E7F0D51A1592D215E5944B7AF71D6
+  bytes: 372
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t12-article-assembly.valid.yaml
+  source_sha256: B1C6E1C17CD1C268369F2B981C2E275E2E21F3EBC2F6D1F4117097699880F0D1
+  bytes: 541
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t12-article-project.valid.yaml
+  source_sha256: CBFE28413ED285E162C3ECAAC04A5FC7D202DB4E6E2029D7728D76819FA4C5DC
+  bytes: 401
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t12-segment-plan.valid.yaml
+  source_sha256: B3D7F23552A2550D91DC5CAA93C8C501E3B29BF103F098DF560FADC61E17D535
+  bytes: 930
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t13-character-state.valid.yaml
+  source_sha256: 202951174D64F48CECF85486B5A195F0DECEAADA149D086519800F78F8ED2D1E
+  bytes: 469
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t13-knowledge-ledger.valid.json
+  source_sha256: D03227515BE6C666812D3051359A73D7364E259FA46EA345F432FA59CD018328
+  bytes: 658
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t13-open-loops.valid.yaml
+  source_sha256: E1B4391A16003164AB9E9575B8D0A81AE14F178F35EFE42A891E5BB3A8CF96A9
+  bytes: 416
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t13-project-truth.valid.yaml
+  source_sha256: F0D1679695895973C87C2725E82F1061E86318DEB74034D188431072100E0683
+  bytes: 556
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t14-invalidation-event.valid.json
+  source_sha256: 0BC910941DC61E986AA17406828653EC430D652C59AB92B2E11462D51EF97E3F
+  bytes: 396
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t14-outbox-event.valid.json
+  source_sha256: 8C817D203BB7FB4D8E3D9FD1E32E734754E175B75F350B438663CA9877765F93
+  bytes: 404
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t14-run-snapshot.valid.yaml
+  source_sha256: 6651CB39B216E28E2A7C1D7D6C3C1355A4EF56F42D52A0DEF4904B5524EB8D9C
+  bytes: 919
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t15-continuity-pz3.valid.yaml
+  source_sha256: 880C111B35640A0A0F4ED527A48A2C6A25A2D312CD6D5248C8FCC4899A069021
+  bytes: 790
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t15-coverage.valid.yaml
+  source_sha256: C6FE42CBC54A3525035991B6AF0DA8BFF50A3A1FF561E14030B5E8A80022F53B
+  bytes: 175
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t15-volume-assembly.valid.yaml
+  source_sha256: 74C80FCAA9B862C78DF799BEA0E03CF1AD98D32DD14F21B3F56011700BE067C7
+  bytes: 297
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t15-w-to-c-source-map.valid.json
+  source_sha256: D80F87EA9D0169AA6F427D75C1E160C56EFE9544A732481B1D54F47A858F3C74
+  bytes: 519
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t16-author-delivery.valid.yaml
+  source_sha256: F5F124855AAB81C6427F0B38095A6921788EFB3D6E393DB6547A1E521B3E6122
+  bytes: 1265
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t16-author-finalization.valid.yaml
+  source_sha256: B9EA1D680E3C8E3A0418220E51EB64E6E755C8BC0565EB194CBE62F2DB48D77C
+  bytes: 545
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t16-chapter-diff.valid.json
+  source_sha256: 900B7006DCB6B2228D6DE16AF58A6EC6F62DF2648A3B204ECC805EB47B0349E0
+  bytes: 361
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t17-call-attempt.valid.json
+  source_sha256: 35235FD77EE1F777D4B10028BF6C26831DDDCE5C4BA2C78BC50A6D00F105CD54
+  bytes: 501
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t17-call-intent.valid.json
+  source_sha256: 158B5CBECEBCDE859330F32A4A26647F42E0BB4914D2FC5C7366996DC411F91F
+  bytes: 572
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t17-runtime-binding.valid.yaml
+  source_sha256: 9A74DAFD5517B671CF8C9818F13B204949A50D1AF93CE106F83A43C0FB25C0DA
+  bytes: 750
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t17-runtime-event.valid.json
+  source_sha256: 0D1BA795ACCA8151C76C927546AC50046F6B593331982F5A0279BCAFDC8AB5ED
+  bytes: 340
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/contracts/positive/t17-runtime-profile.valid.yaml
+  source_sha256: 9E32C6615FEC145CD8AB3565681E47C1F72942791578FF61B17E4EBC21907602
+  bytes: 512
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t01-analysis-job.missing-schema-version.yaml
+  source_sha256: CD82F4BC658599AE61210778E8E351670C987A919F716493E066C6D5DC948E2D
+  bytes: 899
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t01-normalization-job.missing-schema-version.yaml
+  source_sha256: 298B1FDC5787CE6C79EA90AC1FBDD680C6B11CE5EFCD5F9D7E4F63708ADFC87D
+  bytes: 602
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t01-source-manifest.missing-schema-version.yaml
+  source_sha256: 3BD5C2D11B41C39FEAFFEF70DD6527E92A9990F0FCC363CC5A171D3F24D0C439
+  bytes: 581
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t01-work-analysis.missing-schema-version.yaml
+  source_sha256: E0BC7EB0B1EC744BBDC53F69402C461312376243BD6EA2FFD1C73F2763B6C6FF
+  bytes: 868
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t02-feature-candidate.missing-schema-version.yaml
+  source_sha256: 0F2200914E2D3FA53415401DAB119A3F131D12DB386A3DFD51CB726D29003504
+  bytes: 775
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t02-feature-stable.missing-schema-version.yaml
+  source_sha256: 0F2200914E2D3FA53415401DAB119A3F131D12DB386A3DFD51CB726D29003504
+  bytes: 775
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t09-zhouyi-extraction.missing-schema-version.yaml
+  source_sha256: C30AA30F46608A675AC57755A6B2E3CFC46699F46D1044D90F7C82203D4BA2EB
+  bytes: 704
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t10-evaluation-run.missing-schema-version.yaml
+  source_sha256: 9BE1C5ADDE47C2B7972C5BFB93547425EFF79060FB1D4792FB33142860CB08B0
+  bytes: 458
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t10-evaluation-suite.missing-schema-version.yaml
+  source_sha256: D69AB1AAB147FB4DEE93AC741344F51ACBB9801D6B2B8E222D80AAC10ED57356
+  bytes: 470
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t10-promotion-record.missing-schema-version.yaml
+  source_sha256: 33269B8CA8661C936B2691C8CED96CA0896DFD264837D3B052C41297BE00E8A4
+  bytes: 321
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/negative/t10-weight-release.missing-schema-version.yaml
+  source_sha256: 1325EB4668FEE15A668267897FDE23771AFF336ED48D6AF9FCBC82C3B5CAEDD2
+  bytes: 341
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t01-analysis-job.valid.yaml
+  source_sha256: F6235502E50FA543FDF24848B1E0BBA55D3E587E600538AD7BBF390186D77DB5
+  bytes: 921
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t01-normalization-job.valid.yaml
+  source_sha256: 24D2450A1E8E183FA4AC530CFC30EF57108B0B5B899184F2D74D084782846735
+  bytes: 624
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t01-source-manifest.valid.yaml
+  source_sha256: FF60C6B092F7396B4D7398FAA8D812997974BCF3CA01FEE74B1A8236E2BC4F84
+  bytes: 603
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t01-work-analysis.valid.yaml
+  source_sha256: 1AC05442DFF1F17367335FA92A37F38A3A8330B3373AC4651C76DB26CA940437
+  bytes: 890
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t02-feature-candidate.valid.yaml
+  source_sha256: 8E5FAF592A9CCDC0CADF21B2CF93120C7C0A1D312A9C0CBDDD81DB0BF95C5DFC
+  bytes: 797
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t02-feature-stable.valid.yaml
+  source_sha256: 8E5FAF592A9CCDC0CADF21B2CF93120C7C0A1D312A9C0CBDDD81DB0BF95C5DFC
+  bytes: 797
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t09-zhouyi-extraction.valid.yaml
+  source_sha256: BACF915D68E5A07CD79318746EFC919D87E56DF75581B501C8360DB211077C2F
+  bytes: 726
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t10-evaluation-run.valid.yaml
+  source_sha256: 65D3FB48E6DE8F6619030D9AAC4A33DC445B58C78789C0AA292D19A6A5FEB2C8
+  bytes: 480
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t10-evaluation-suite.valid.yaml
+  source_sha256: 0734C58FCF99B84CB872A40FA7A1369316F4CA3C40E9A403F43668AB246C19DA
+  bytes: 492
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t10-promotion-record.valid.yaml
+  source_sha256: 7B7E99ADDEB5BD9E1029045526E76231906F81CD1A8D7C68B81AF62564610E2B
+  bytes: 343
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/fixtures/weights/positive/t10-weight-release.valid.yaml
+  source_sha256: 4D595C5EE9B4437FC1EAC9D6AF4B0244EF963FFD680C4254668CBFA82E2AAD3B
+  bytes: 363
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tests/reports/S03-schema-validation.json
+  source_sha256: 03926A5E5496352516A5B2C03D44B29FEEAF08C326215C3CB64610CD5C721A56
+  bytes: 24355
+  decision: excluded
+  asset_type: shared_test_fixture
+  reason: test fixtures stay in the build system
+  product_stages: []
+  output_paths: []
+  transformation: none
+- source_path: SharedCore/tools/imported-reviewed/Build-AuthorRevisionVolume.ps1
+  source_sha256: B6E63FFCED628680CAA5DE2AF858AA8AF0E7918C7EE118EB573C142F0A0ED34F
+  bytes: 24625
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Build-AuthorRevisionVolume.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/Build-FormalVolumeFromParagraphMap.ps1
+  source_sha256: 1CBA21395CFCA849DBF8DE09A1F762CDBA3E8AB55DBF5ADAA925B54CB78C1BC0
+  bytes: 3270
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Build-FormalVolumeFromParagraphMap.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/Build-FormalVolumeTxt.ps1
+  source_sha256: 84AB1138C37BC34EC07D0E97BB79F7A9D53B530AE43D1B323359889742775939
+  bytes: 2954
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Build-FormalVolumeTxt.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/Build-NovelWritingSkillPackage.ps1
+  source_sha256: FC726E80AA32FE0950200AC0AB69F0818F9CD04320E765FDDA26976A9B515AF7
+  bytes: 13394
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Build-NovelWritingSkillPackage.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/Build-ObsidianVaultIndex.ps1
+  source_sha256: BF5B28D5D3F4720B61B0BC1A8A2923BA12F4AE8E88008350672CB2A52B3627F0
+  bytes: 10572
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Build-ObsidianVaultIndex.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/Initialize-CommonRuleLibrary.ps1
+  source_sha256: D61CF9C3BC1ADF7902EAF6E6BFFCA9CDBD8AFE17448BC0F205328BCA683CB2A5
+  bytes: 6450
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Initialize-CommonRuleLibrary.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/New-SentenceAuditTable.ps1
+  source_sha256: EF08E0EF587BFBDA1A213668292A6D7D3C388430B28525A778752B065755A457
+  bytes: 5544
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/New-SentenceAuditTable.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/README_工具边界与用法.md
+  source_sha256: 3AB56E06E9BC597EAE05B66D12EEBB12EF79E7B6C5773A6A6E7C4A4C575FF724
+  bytes: 4777
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/README_工具边界与用法.md
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/Rebase-SentenceAuditTable.ps1
+  source_sha256: 8A87AAF260D75CB560747DD0FA14635AB5959121F3BA96C094F3C314F9011924
+  bytes: 4427
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Rebase-SentenceAuditTable.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/Test-FileAssociations.ps1
+  source_sha256: CCCF7E4F8DE157C7CB2E9C91C571B19C2EFB82EB6C6650CF350E69EFEF9C41FC
+  bytes: 3480
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Test-FileAssociations.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/Test-SentenceAuditTable.ps1
+  source_sha256: 7F17933D55996D3BE9D12EF69AA9739E91756096ED42F902E5954B148D825C8E
+  bytes: 3316
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/Test-SentenceAuditTable.ps1
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/配置模板/FormalVolumeParagraphMap.profile.json.example
+  source_sha256: 4E917EE42642F9A2BDFED32C68F4685ECA9792BCB58D3D6067654A3355B7A810
+  bytes: 635
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/配置模板/FormalVolumeParagraphMap.profile.json.example
+  transformation: byte_copy
+- source_path: SharedCore/tools/imported-reviewed/配置模板/FormalVolumeTxt.profile.json.example
+  source_sha256: CDEDF963122868118D9984F1D8B7F84B7F2FE9471DA5F38A85CDAB1BC15C60BE
+  bytes: 210
+  decision: included
+  asset_type: reviewed_tool
+  reason: reviewed generation, relationship, audit or recovery support tool
+  product_stages:
+  - generation
+  - validation
+  - recovery
+  output_paths:
+  - tools/配置模板/FormalVolumeTxt.profile.json.example
+  transformation: byte_copy
+derived_outputs:
+- README.md
+- release.yaml
+- selection-manifest.yaml
+- flow/README.md
+- flow/phase-map.yaml
+- weights/compiled/*.jsonl
+- weights/compiled/compiled-manifest.yaml
+- weights/schema/public-feature.schema.json
+- weights/schema/product-pack.schema.json
+- templates/contracts/README.md
+- manifests/source-sha.tsv
+- manifests/excluded-assets.tsv
+- manifests/file-manifest.tsv
+candidate_selection:
+  path: candidate-workspace-selection.yaml
+  sha256: 209F3358F646FB6F539A53BE7877131C02B26DDB3712939B860C6DBD964D38DA
+  workspace_id: RC-LIGHT-20260908-01
+  identity: review_candidate
+  publish_status: not_published

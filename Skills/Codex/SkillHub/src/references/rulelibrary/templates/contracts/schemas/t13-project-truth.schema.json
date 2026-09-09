@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t13-project-truth.schema.json",
+  "title": "AINovel t13-project-truth",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T13_项目真值状态与知识台账合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project_id",
+    "project_type",
+    "title",
+    "canon_version",
+    "author_decisions",
+    "world_rules",
+    "timeline_ref",
+    "mother_outline_ref",
+    "volume_outline_refs",
+    "detail_outline_refs",
+    "current_scope",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_type": {
+      "type": "string",
+      "enum": [
+        "novel-production",
+        "article-optimization"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canon_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author_decisions": {
+      "type": "array",
+      "items": {}
+    },
+    "world_rules": {
+      "type": "array",
+      "items": {}
+    },
+    "timeline_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "mother_outline_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "volume_outline_refs": {
+      "type": "array",
+      "items": {}
+    },
+    "detail_outline_refs": {
+      "type": "array",
+      "items": {}
+    },
+    "current_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "volume_id",
+        "w_id",
+        "scene_id"
+      ],
+      "properties": {
+        "volume_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "w_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scene_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "paused",
+        "completed",
+        "archived"
+      ]
+    }
+  }
+}

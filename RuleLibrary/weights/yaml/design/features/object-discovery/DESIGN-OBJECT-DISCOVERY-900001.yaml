@@ -1,0 +1,79 @@
+schema_version: '1.0'
+id: DESIGN-OBJECT-DISCOVERY-900001
+library: design
+version: 1.0.0
+status: accepted
+title: 用异常假设与受控验证推进物件发现
+purpose:
+  problem: 神秘物件由旁白直接命名价值，或人物凭一次异常便跳到正确答案，没有可复核的假设、测试成本和新问题。
+  expected_effect: 读者同时获得秘物升级、主人公主动性和知识差喜感；旧谜未解却自然长出更大的探索目标。
+applicability:
+  stages:
+  - outline_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 物件出现小而稳定的规则异常，人物能提出至少一个可被现场证据支持或反驳的解释
+  exclude_when:
+  - 物件功能已经由可信来源公开并完成验证
+  - 测试会造成未经同意的重大不可逆伤害
+actions:
+  positive:
+  - 先记录物件破坏了哪条已知规则，再提出带置信度的竞争假设；选择风险受限且结果可观察的一次测试，依据结果保留、修正或排除假设，并把成本与新问题写回后续状态
+  forbidden:
+  - 主人公必须撒谎才能推进发现
+  - 专家必须反复失败或重绘地图
+  - 一次异常直接证明完整本体
+  overuse_guard:
+  - 测试不能永远无成本且只证明主人公正确；高风险、操控他人或越权测试须先满足权限与同意边界
+signals:
+  positive:
+  - 异常假设测试结果与改判链条可逐项指出
+  - 测试同时缩小未知并产生可追踪的新问题
+  risk_candidates:
+  - 假设永不可能失败
+  - 物件价值只由名称或权威宣布
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 神秘物件应从可见异常进入竞争假设和受控测试，让结果修正认知并留下成本与新问题。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“用异常假设与受控验证推进物件发现”用于对应任务。此前样例观察仅作参考：实际模型六案经主任务盲审后揭盲；candidate侧六案全部通过，异常、假设、授权、有限测试、成本、结论边界和停止条件均可回查。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 8E4BCEDE5AEB83A07D90D9F79A475E5CFBD2F9E63F0A245BCA67B8DEBBB92D7A
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.0
+      reviewed_candidate_sha256: 8E4BCEDE5AEB83A07D90D9F79A475E5CFBD2F9E63F0A245BCA67B8DEBBB92D7A
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

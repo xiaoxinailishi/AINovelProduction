@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "record_type": "CALL_INTENT",
+  "call_id": "",
+  "run_id": "",
+  "logical_task_key": "",
+  "request_fingerprint": "",
+  "input_sha256": "",
+  "execution_pack_sha256": "",
+  "runtime_mode": "",
+  "provider_id": "",
+  "model_id": "",
+  "status": "",
+  "created_at": ""
+}

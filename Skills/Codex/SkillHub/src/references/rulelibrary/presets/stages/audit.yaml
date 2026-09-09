@@ -1,0 +1,11 @@
+schema_version: '1.0'
+preset_id: PRESET-STAGE-AUDIT
+version: 1.0.0-review-candidate
+title: audit 阶段条件检索预设（评审候选）
+feature_refs:
+- id: AUDIT-PADDING-000001
+  version: 1.0.2
+  activation: conditional
+  max_injections_per_task: 1
+  conflict_resolution: []
+status: accepted

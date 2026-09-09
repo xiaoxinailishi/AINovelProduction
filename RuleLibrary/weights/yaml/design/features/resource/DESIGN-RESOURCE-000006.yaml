@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: DESIGN-RESOURCE-000006
+library: design
+version: 1.1.0
+status: accepted
+title: 用流量时窗与反馈核算资源干预
+purpose:
+  problem: 资源干预只看总量与善意，实际分配到位时点可用量和下一轮后果没有核算。
+  expected_effect: 资源变化能由角色实际获得与失去解释；市场干预呈现不同群体后果，限时援助按窗口内是否可用结算。
+applicability:
+  stages:
+  - resource_design
+  - economy_design
+  - consequence_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 历史、架空或灾变故事中的粮食、燃料、药物、住房等基本品价格会改变人物生存、生产、债务、税负、迁徙或政治选择， 且市场同时受到自然波动、库存、贸易与公共权力影响
+  - 人物面对有截止时间的生存、债务、救援、交通、证据或关系缺口；求助者能说明当前最低需求， 提供者拥有资源但提出延后、替代或远大于眼前所需的方案
+  exclude_when:
+  - 资源已即时足量交付且无分配冲突
+  - 叙述只记录承诺未主张效果
+actions:
+  positive:
+  - 涉及市场性资源干预时，用已核资料或锁定虚构规则建立平常区间生产库存运输约束；逐项核谁从谁手中取得或释放多少、谁可接触或被排除及执行时滞，以具体交易排队或迁移呈现并写回库存现金债务与下一期供给。
+  - 涉及限时援助时，列最低有效需求剩余窗口过期后果和现有替代，将承诺绑定实际到场时间与可用数量；赶不上窗口便更新接收者选择信任或风险，长期安排单独保留，不冲销眼前缺口。
+  forbidden:
+  - 总额替代当前可用量
+  - 窗口后到达被写为及时帮助
+  - 单一善恶标签替代分配证据
+  - 将来源编号研究指令或评测清单写入人物行动
+  overuse_guard:
+  - 仅启用当前触发的分支，不把普通小额援助强作宏观经济报告；差异分配与延期原因依事实核对，不推定全部人受益或延期皆恶意
+  - 抽象链只用于虚构叙事，不代替现实经济医疗救援判断
+signals:
+  positive:
+  - 实际流量到位时点最低可用量与接收者行动相连
+  - 已触发的市场分支能追踪群体差异和下一轮反馈
+  risk_candidates:
+  - 只有名义总额和慷慨宣言
+  - 长期承诺被记为当前缺口已补
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 资源干预须核算供给流量、分配、最低可用量和到达时窗，并追踪下一轮反馈。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 保留限时资源、份额与消耗的跨场承接。旧样例把两日减供外推长期的错误按历史保留，本版不据它添加新的供给规定。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 7D0D6531B98CE7A896F3B98F3C1EA72E077B1353FAF7931F860D89E5B3618A76
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: revise
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 7D0D6531B98CE7A896F3B98F3C1EA72E077B1353FAF7931F860D89E5B3618A76
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

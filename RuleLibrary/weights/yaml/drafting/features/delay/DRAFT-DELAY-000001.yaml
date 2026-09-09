@@ -1,0 +1,78 @@
+schema_version: '1.0'
+id: DRAFT-DELAY-000001
+library: drafting
+version: 1.0.2
+status: accepted
+title: 让等待持续改变问题状态
+purpose:
+  problem: 情节用重复阻拦拖延答案，等待期间证据、期限、代价和选择均不变化
+  expected_effect: 等待本身也推进故事，答案到来时既有积累又能回看
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 跨场或跨章悬念尚未兑现，需要判断是否继续悬置
+  exclude_when:
+  - 短暂等待只承担真实时间过渡
+  - 静止本身是角色必须承受的明确代价
+actions:
+  positive:
+  - 对反复延迟比较信息、解释、期待、情绪或选择是否变化；均无新作用且确实拖慢阅读时才兑现、合并或删减。等待若承担作者指定的静止体验或情感积累则保留，兑现按已有承诺与后果承接。
+  forbidden:
+  - 用重复同类障碍冒充新的进展
+  - 兑现时无因忽略此前等待形成的期限或实际后果
+  overuse_guard:
+  - 不要求每一拍都升级危险或改变行动；主观时间、关系温度和有功能的停顿均可构成有效变化。
+signals:
+  positive:
+  - 等待中的证据信息预期期限情绪或选择有可辨作用
+  risk_candidates:
+  - 删去重复等待后信息和阅读体验均无损
+  - 对话仅重复同一未知且没有节奏或情感作用
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 有效延迟须在等待期间新增证据、缩短期限、增加代价、排除解释或迫使人物改选。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 已保留识别反复拖延的方法，允许等待承担期待、情绪与静止体验；旧时钟样例错误归档，不再按事件未推进自动删减等待段。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 7EBF9CC1D9080F43CB02E60EB32CF709D35686F701B8CBE72FD4557AD6890BEB
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: fail
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 85D4864F80D667041320E5FAF36609C171CCAEF6D46840358E67AD9D84B6D038
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

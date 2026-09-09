@@ -1,0 +1,27 @@
+schema_version: '1.0'
+release_id: ainovel-novel-coze-v1.0.0
+version: 1.0.0
+status: development_release_candidate
+built_at: '2026-09-08T12:29:05Z'
+time_policy: deterministic_product_source_epoch
+archive_count: 1
+archives:
+- filename: ainovel-production-coze-v1.0.0.zip
+  product_id: novel-production
+  artifact_type: coze-skill
+  target: Coze Skill
+  source_root: NovelProduction/Skills/Coze/Skill/src
+  source_tree_sha256: 7A2070D66291F2B680CD0677187882EEF6073999FB9D9AFC3A5AF548BCF4A494
+  package_manifest_sha256: 6C7C679DE3DA141C86E1B5C904F6BF5F4C79CE9250E2B830BCEC56CF5ADF4F3E
+  archive_sha256: 5B0DC7A5BEFF85B88115F54E1C7C74ECD4045B9BF07D4C36F333154EB034239C
+  archive_bytes: 397756
+  source_files: 211
+  archive_files: 212
+  source_bytes: 929042
+  root_policy: skill-files-at-archive-root
+  directory_entries: 0
+  utf8_nfc: passed
+  path_and_privacy: passed
+  clean_extraction: passed
+  deterministic_rebuild: passed
+evidence_boundary: archives, manifests, hashes, path safety and clean extraction only; not runtime, model, semantic quality, author acceptance or formal release

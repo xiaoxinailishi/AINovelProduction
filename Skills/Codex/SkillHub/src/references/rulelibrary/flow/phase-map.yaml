@@ -1,0 +1,161 @@
+schema_version: '1.0'
+product_id: novel-production
+author_gate_policy: 作者只在母纲、卷纲、细纲和卷终修改／候选复读／二次扶正介入；自动规则不逐条询问作者。
+phases:
+- phase_id: project_init
+  purpose: 建立唯一入口、项目真值、作者权限与运行能力基线
+  rules:
+  - RULE-01
+  - RULE-02
+  - RULE-06
+  - RULE-09
+  - RULE-13
+  contracts:
+  - T03
+  - T06
+  - T11
+  - T13
+  - T14
+  - T17
+  author_gate: false
+- phase_id: mother_outline
+  purpose: 确定全书承诺、人物、世界、主要因果和跨卷债务
+  rules:
+  - RULE-01
+  - RULE-02
+  - RULE-03
+  - RULE-04
+  - RULE-05
+  - RULE-10
+  - RULE-11
+  contracts:
+  - T03
+  - T05
+  - T10
+  - T11
+  author_gate: true
+- phase_id: timeline_and_cross_volume_ledgers
+  purpose: 建立年表、在场／知情状态和跨卷任务
+  rules:
+  - RULE-02
+  - RULE-03
+  - RULE-04
+  - RULE-07
+  - RULE-09
+  contracts:
+  - T13
+  - T14
+  author_gate: false
+- phase_id: volume_outline
+  purpose: 锁定当前卷进入状态、问题、不可逆结果和下一卷接口
+  rules:
+  - RULE-01
+  - RULE-03
+  - RULE-04
+  - RULE-07
+  - RULE-10
+  - RULE-11
+  contracts:
+  - T03
+  - T05
+  - T11
+  author_gate: true
+- phase_id: work_unit_outline
+  purpose: 把卷纲拆成可执行W与场景职责，不提前写正文
+  rules:
+  - RULE-01
+  - RULE-03
+  - RULE-04
+  - RULE-05
+  - RULE-07
+  contracts:
+  - T03
+  - T04
+  - T05
+  - T11
+  author_gate: true
+- phase_id: scene_prewrite_and_drafting
+  purpose: 按确认设计逐场生成、执行PZ1停检并结算场景出口
+  rules:
+  - RULE-03
+  - RULE-05
+  - RULE-06
+  - RULE-07
+  - RULE-08
+  - RULE-12
+  - RULE-13
+  contracts:
+  - T04
+  - T06
+  - T11
+  - T13
+  - T17
+  author_gate: false
+- phase_id: w_post_draft
+  purpose: 严格执行08→15→预检→PZ2→候选SHA→周易→下游核验
+  rules:
+  - RULE-08
+  - RULE-15
+  - RULE-14
+  - RULE-10
+  - RULE-11
+  - RULE-12
+  contracts:
+  - T07
+  - T11
+  - T14
+  - T15
+  author_gate: false
+- phase_id: volume_continuity_and_pz3
+  purpose: 合成全卷W连续稿，完成连续性和独立PZ3后才归档W
+  rules:
+  - RULE-04
+  - RULE-07
+  - RULE-09
+  - RULE-10
+  - RULE-11
+  - RULE-14
+  contracts:
+  - T07
+  - T14
+  - T15
+  author_gate: false
+- phase_id: c_restructure
+  purpose: 按自然章界重组C并重新执行08、15、预检、SHA和下游核验
+  rules:
+  - RULE-04
+  - RULE-07
+  - RULE-08
+  - RULE-09
+  - RULE-12
+  - RULE-15
+  contracts:
+  - T07
+  - T14
+  - T15
+  author_gate: false
+- phase_id: author_delivery_and_finalization
+  purpose: 交付差异、接收作者修改、可选候选复读并二次确认扶正
+  rules:
+  - RULE-01
+  - RULE-02
+  - RULE-09
+  - RULE-13
+  contracts:
+  - T08
+  - T14
+  - T16
+  author_gate: true
+- phase_id: pause_resume_and_recovery
+  purpose: 以不可变快照、检查点、失效事件、outbox和调用尝试恢复
+  rules:
+  - RULE-01
+  - RULE-09
+  - RULE-13
+  contracts:
+  - T05
+  - T06
+  - T11
+  - T14
+  - T17
+  author_gate: true

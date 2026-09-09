@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "pack_id": "",
+  "task_id": "",
+  "single_objective": "",
+  "input_objects": [],
+  "required_reads": [],
+  "hard_constraints": [],
+  "selected_features": [],
+  "exclusions": [],
+  "stop_conditions": [],
+  "output_schema": "",
+  "runtime_requirement": {
+    "allowed_modes": [],
+    "tool_loop_required": false
+  },
+  "formal_write_policy": "",
+  "rules_snapshot_sha256": "",
+  "pack_sha256": ""
+}

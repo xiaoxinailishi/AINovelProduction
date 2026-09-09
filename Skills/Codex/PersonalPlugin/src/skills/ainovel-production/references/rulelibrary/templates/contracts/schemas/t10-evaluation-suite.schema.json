@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/evaluation.schema.json",
+  "title": "AINovel evaluation",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T10_评测晋升与发布合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "suite_id",
+    "feature_ids",
+    "baseline_pack",
+    "candidate_pack",
+    "model_profiles",
+    "cases",
+    "metrics",
+    "results",
+    "decision"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "suite_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feature_ids": {
+      "type": "array",
+      "items": {}
+    },
+    "baseline_pack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "candidate_pack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "model_profiles": {
+      "type": "array",
+      "items": {}
+    },
+    "cases": {
+      "type": "array",
+      "items": {}
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "semantic",
+        "mechanical"
+      ],
+      "properties": {
+        "semantic": {
+          "type": "array",
+          "items": {}
+        },
+        "mechanical": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {}
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "evidence_class",
+        "runtime_model_invoked",
+        "reviewer",
+        "rationale"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "spec_pass_pending_model",
+            "pass",
+            "fail",
+            "revise"
+          ]
+        },
+        "evidence_class": {
+          "type": "string",
+          "enum": [
+            "not_run",
+            "contract_simulation",
+            "actual_model_generation"
+          ]
+        },
+        "runtime_model_invoked": {
+          "type": "boolean"
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

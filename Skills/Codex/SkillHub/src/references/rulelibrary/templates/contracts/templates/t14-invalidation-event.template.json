@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "event_id": "",
+  "changed_object": {
+    "id": "",
+    "old_sha256": "",
+    "new_sha256": ""
+  },
+  "affected_runs": [],
+  "earliest_restart": "",
+  "reason": "",
+  "at": ""
+}

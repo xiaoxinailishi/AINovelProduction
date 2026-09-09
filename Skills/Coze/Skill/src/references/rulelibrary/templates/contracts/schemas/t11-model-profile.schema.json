@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t11-model-profile.schema.json",
+  "title": "AINovel t11-model-profile",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T11_模型能力执行包读回执与后置复核合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "profile_id",
+    "provider",
+    "model_id",
+    "verified_at",
+    "capability_tier",
+    "verified_context_tokens",
+    "supported_runtime_modes",
+    "supported_wire_protocols",
+    "tests",
+    "limits",
+    "required_controls"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verified_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "capability_tier": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "U"
+      ]
+    },
+    "verified_context_tokens": {
+      "type": "integer"
+    },
+    "supported_runtime_modes": {
+      "type": "array",
+      "items": {}
+    },
+    "supported_wire_protocols": {
+      "type": "array",
+      "items": {}
+    },
+    "tests": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file_read",
+        "sha_receipt",
+        "structured_output",
+        "long_text_recall",
+        "interruption_recovery"
+      ],
+      "properties": {
+        "file_read": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha_receipt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "structured_output": {
+          "type": "string",
+          "minLength": 1
+        },
+        "long_text_recall": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interruption_recovery": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_required_reads",
+        "max_output_tokens",
+        "parallel_semantic_tasks"
+      ],
+      "properties": {
+        "max_required_reads": {
+          "type": "integer"
+        },
+        "max_output_tokens": {
+          "type": "integer"
+        },
+        "parallel_semantic_tasks": {
+          "type": "integer"
+        }
+      }
+    },
+    "required_controls": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "segmentation",
+        "receipt_each_chunk",
+        "stronger_postcheck"
+      ],
+      "properties": {
+        "segmentation": {
+          "type": "boolean"
+        },
+        "receipt_each_chunk": {
+          "type": "boolean"
+        },
+        "stronger_postcheck": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

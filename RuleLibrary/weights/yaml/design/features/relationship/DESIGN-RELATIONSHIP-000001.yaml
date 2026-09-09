@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: DESIGN-RELATIONSHIP-000001
+library: design
+version: 1.1.0
+status: accepted
+title: 让同一行为机制同时产生优势缺陷与互补关系
+purpose:
+  problem: 优点缺点各自贴标签，同伴只替当事人解决核心转变或无条件补洞
+  expected_effect: 优缺点进入因果链，伙伴关系既有用也有边界，成长不被外援代劳
+applicability:
+  stages:
+  - character_design
+  - relationship_design
+  - character_arc
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 人物设计只有形容词或配角只作救援工具，需要设计同一行为的有利条件过量盲点与互补成本
+  - 已有倾向需在新关系或压力中检验收益和损失，但不能改变已确认正文事实
+  exclude_when:
+  - 关系只在单场提供普通协作且不承诺性格成长
+  - 偶发行为未被当成稳定倾向且当前不设计人物弧
+actions:
+  positive:
+  - 把每项优势改写为“在何种压力下有效、过量时造成什么盲点”；为同伴配置自己的目标和交换成本；危机中先由同伴创造新选项，再让主角承担选择与后果
+  forbidden:
+  - 把缺点写成不影响选择的可爱装饰
+  - 让同伴代替当事人承担核心改变
+  overuse_guard:
+  - 强制每个优点配一个镜像缺点会公式化；只记录真实会改变行动的两面性
+signals:
+  positive:
+  - 同一倾向在不同条件下产生收益与损失
+  - 同伴反馈改变选项但决定仍由当事人作出
+  risk_candidates:
+  - 优点永远有利缺点永远无害
+  - 互补角色没有独立需求
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 同一行为倾向可在不同条件下成为优势或缺陷，关系互补只能改变条件而不能代做核心选择。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 沿用已完成的本卡机制审读，保留“让同一行为机制同时产生优势缺陷与互补关系”用于对应任务。此前样例观察仅作参考：收益与代价、伙伴独立日程和主体决定均进入行动，已确认成功不必配惩罚，一场也不宣全人格改善。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: C1088BF85771316A9A67152BB4FFA53BEB8435EB56A35EFF4F4A8B51668AABC7
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: C1088BF85771316A9A67152BB4FFA53BEB8435EB56A35EFF4F4A8B51668AABC7
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

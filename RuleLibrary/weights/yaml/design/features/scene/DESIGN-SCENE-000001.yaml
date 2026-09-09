@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: DESIGN-SCENE-000001
+library: design
+version: 1.0.2
+status: accepted
+title: 只保留会改变状态或体验的生活细节
+purpose:
+  problem: 日常细节连续记录却不暴露需求、不消耗资源、不改变关系证据节奏或主题体验
+  expected_effect: 生活感来自具体关系和后果，而不是把一天的步骤全部记下来；作品对自己的读者负责，同时保留题材个性，不被虚构的多数口味磨平
+applicability:
+  stages:
+  - scene_design
+  - revision
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 种田、家庭、日常、休整或低烈度章节进入细纲和场景提示
+  - 设计读者承诺，或在正文中决定是否展开专业、饮食、环境、历史和生活细节
+  exclude_when:
+  - 短暂静止本身承担已声明的节奏或氛围效果
+  - 细节是后续可追踪证据
+actions:
+  positive:
+  - 为每个日常段落标出人物当前目标、现实阻力、可见动作和结束时至少一项状态变化；保留承载人物与因果的细节，合并纯流程，休整场也要留下新的理解、关系或风险
+  - 先记录目标读者获得的核心体验和本场读者问题；对候选细节标注功能与篇幅成本，无功能者压缩，具有题材沉浸价值者保留但让它进入人物行动；反馈只作证据之一，不静默覆盖作者裁决
+  forbidden:
+  - 因生活化而无条件保留流水账
+  - 因追求紧凑删除一切余韵
+  overuse_guard:
+  - 强迫每个动作都制造大事件会失去日常呼吸；微小但不可撤销的变化也有效
+  - 过度效率化会删掉质感与停顿；只要余韵属于承诺，就不是无效内容
+signals:
+  positive:
+  - 细节改变至少一项人物证据空间关系资源节奏或主题状态
+  - 后续可读取该变化
+  risk_candidates:
+  - 删除细节对理解和体验均无影响
+  - 多段重复同一生活效果
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.58
+  max_injections_per_task: 1
+evidence:
+  public_summary: 平凡细节在改变人物、关系、证据、资源、节奏或主题体验时才具有叙事职责。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 沿用已完成的本卡机制审读，保留“只保留会改变状态或体验的生活细节”用于对应任务。此前样例观察仅作参考：功能性生活动作与被作者指定的静止余韵均可保留，三次擦碗不被效率理由删除，限定分工成立。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: B257022DA10F2FB76D278659CB5D75522F5612F18B511EDAE0A21377F83B3E1E
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: B257022DA10F2FB76D278659CB5D75522F5612F18B511EDAE0A21377F83B3E1E
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

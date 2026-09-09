@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t13-character-state.schema.json",
+  "title": "AINovel t13-character-state",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T13_项目真值状态与知识台账合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "character_id",
+    "identity",
+    "stable_traits",
+    "voice_constraints",
+    "permissions_capabilities",
+    "current",
+    "source_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "character_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identity": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stable_traits": {
+      "type": "array",
+      "items": {}
+    },
+    "voice_constraints": {
+      "type": "array",
+      "items": {}
+    },
+    "permissions_capabilities": {
+      "type": "array",
+      "items": {}
+    },
+    "current": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "as_of_object",
+        "time",
+        "location",
+        "physical_state",
+        "emotional_state",
+        "relationship_states",
+        "resources",
+        "goals",
+        "latest_decisions"
+      ],
+      "properties": {
+        "as_of_object": {
+          "type": "string",
+          "minLength": 1
+        },
+        "time": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        },
+        "physical_state": {
+          "type": "string",
+          "minLength": 1
+        },
+        "emotional_state": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationship_states": {
+          "type": "array",
+          "items": {}
+        },
+        "resources": {
+          "type": "array",
+          "items": {}
+        },
+        "goals": {
+          "type": "array",
+          "items": {}
+        },
+        "latest_decisions": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "source_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    }
+  }
+}

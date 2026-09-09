@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "c_id": "",
+  "pre_audit_sha256": "",
+  "ai_candidate_sha256": "",
+  "semantic_change_groups": 0,
+  "mechanical_changes": 0,
+  "retained": 0,
+  "important_changes": [],
+  "evidence_refs": []
+}

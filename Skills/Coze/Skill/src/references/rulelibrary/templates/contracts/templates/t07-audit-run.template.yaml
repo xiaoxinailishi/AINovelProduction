@@ -1,0 +1,32 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T07_成稿规则核验修改统计合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+audit_run_id: ''
+object:
+  type: ''
+  id: ''
+  input_path: ''
+  input_sha256: ''
+pre_audit_copy:
+  path: ''
+  sha256: ''
+  read_only: true
+sequence: []
+rules: {}
+weight_pack:
+  id: ''
+  sha256: ''
+counts:
+  mechanical_candidates: 0
+  semantic_confirmed: 0
+  actual_change_groups: 0
+  retained_candidates: 0
+  added_lines: 0
+  deleted_lines: 0
+  characters_before: 0
+  characters_after: 0
+unresolved_count: 0
+final_candidate:
+  path: ''
+  sha256: ''
+result: ''

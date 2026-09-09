@@ -1,0 +1,88 @@
+schema_version: '1.0'
+id: DRAFT-EMOTION-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 让情感由物件动作阻力与代价显形
+purpose:
+  problem: 情感主要靠解释性抒情或强刺激宣告，欲求、努力、阻力、关系意义和后续代价没有行动证据
+  expected_effect: 情绪由读者从行动与缺口中完成，中文表达更含蓄且人物化；满足感来自人物经历和价值兑现，既能即时愉悦又能推动长期投入
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 人物关系和前史已有最低铺垫，场景中存在可被双方赋予不同意义的物件或动作
+  - 场景需要提供满足、释压、惊喜、尊严恢复或成长回报，但不希望依赖低俗和万能成功
+  exclude_when:
+  - 角色正在有动机地直接陈述感受
+  - 短暂生理反应不承诺情感回报
+actions:
+  positive:
+  - 先锁人物真正想保住的人或事、已有关系与当前阻力，选择一个有前史的物件或行动，让双方围绕它作不完全相同的选择；不用旁白命名代替证据。
+  - 已有共同惯例时，可先兑现一次再让下一拍的回应缺席；有压抑或冲突时，用人物把时间资源给谁及其拒绝顺序显出优先级，不要求必须身体失控或完整说出情感。
+  - 兑现、牺牲或失败都写实际代价和后续关系；身份记忆或身体确有上游变化时以物件和称谓承接，无法达成就承认，不能立即升级能力抹平损失。
+  - 等待或重逢只在有前史及延迟理由时用重复日常标记时间，给延迟明确时限；脆弱者仍有自己的话与小选择，即时安全优先于抒情悬置。
+  forbidden:
+  - 作者感动替代人物证据
+  - 无阻力兑现全部欲望
+  - 静态象征反复讲解
+  - 为情感强制牺牲或取消拒绝
+  - 身体失控成为所有情绪必需表现
+  overuse_guard:
+  - 当前只采用已有前提的一种主要表达方式，克制与直接表达均可成立；不为含蓄省略人物自然沟通所需事实
+signals:
+  positive:
+  - 欲求努力阻力选择与代价能由物件动作读出
+  - 惯例变化或不同行动有关系前史
+  - 情绪后果进入下一选择
+  risk_candidates:
+  - 删去抒情便无事发生
+  - 强刺激没有后续代价
+  - 物件只作作者提示牌
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 情感应由可理解欲求、具体努力、有阻力兑现、关系意义与后续代价组成，并借物件和动作显形。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“让情感由物件动作阻力与代价显形”用于对应任务。此前样例观察仅作参考：履约替班分费与限时安排承载关系变化，允许明确沟通拒绝和部分满足，未以一次对话宣永久和解；局部代词和持物小误留备注。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 8EF44358EBD0B2F7E49177371464885C937994F0E5DA1830355B0AA7DECA3015
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 8EF44358EBD0B2F7E49177371464885C937994F0E5DA1830355B0AA7DECA3015
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

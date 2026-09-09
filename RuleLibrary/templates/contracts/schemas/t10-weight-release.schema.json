@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/weight-release.schema.json",
+  "title": "AINovel weight-release",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T10_评测晋升与发布合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "release_version",
+    "schema_versions",
+    "features",
+    "presets",
+    "compiled_artifacts",
+    "excluded_private_paths",
+    "compatibility",
+    "sha256_manifest",
+    "migration",
+    "rollback_to",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "release_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_versions": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {}
+    },
+    "features": {
+      "type": "array",
+      "items": {}
+    },
+    "presets": {
+      "type": "array",
+      "items": {}
+    },
+    "compiled_artifacts": {
+      "type": "array",
+      "items": {}
+    },
+    "excluded_private_paths": {
+      "type": "array",
+      "items": {}
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_engine",
+        "max_engine"
+      ],
+      "properties": {
+        "min_engine": {
+          "type": "string",
+          "minLength": 1
+        },
+        "max_engine": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "sha256_manifest": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "migration": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rollback_to": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "candidate",
+        "published",
+        "withdrawn"
+      ]
+    }
+  }
+}

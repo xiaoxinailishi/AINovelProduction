@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: DESIGN-RESOURCE-000003
+library: design
+version: 1.2.0
+status: accepted
+title: 分开名义资源总额与当前可调用量
+purpose:
+  problem: 身份资产或下属总资源被默认全部可在当前环境由人物直接调用
+  expected_effect: 待评测预期：组织力量有可追溯的动员过程，人物不能一句命令就获得全部后台资源；待评测预期：跨世界或跨场景的资源变化有逻辑，人物处境不由标签替代
+applicability:
+  stages:
+  - resource_design
+  - institution_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 通过组织领属盟约调动资源而份额权限或到位时间需核
+  - 跨环境转移改变财产信用人脉的现实可达性
+  exclude_when:
+  - 资源已实际在场且权限条件和当前可用量均无争议
+  - 本次即时调用既有完整授权也有可回查到位证据且未发生环境变化
+actions:
+  positive:
+  - 按项目约定核对当前能提供的份额、承担者和附带条件；额外调动要有协商、强制或新的安排及其后果；下一场使用实际到位资源，不是组织设定表中的总人数。
+  - 写前区分随身物品、可访问资产、暂不可达资源和保留经验；到达及后续事件后按实际状态更新，不因原本富有就自动解决新环境支付，也不因暂时不可用就清空过去身份与经历。
+  forbidden:
+  - 用身价标签替代可达资源
+  - 把下属全部力量当上级库存
+  overuse_guard:
+  - 不把所有援助写成合同谈判；已确认集中指挥时按现有规则执行，完整权限仍不能取消运输或物理到达条件。
+  - 不强迫每次转移都清空装备或安排羞辱，不以强迫接触和物化角色制造所谓落差；只结算本次真正变化的资源与后果。
+signals:
+  positive:
+  - 总额权限约定位置和当前可用量分别记录
+  - 转移环境会更新可达性
+  risk_candidates:
+  - 资源随需要跨环境出现
+  - 持有者和调用者无区别
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.58
+  max_injections_per_task: 1
+evidence:
+  public_summary: 名义拥有、下属持有和当前可调用资源量须分开，并受权限与环境可达性限制。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“分开名义资源总额与当前可调用量”用于对应任务。此前样例观察仅作参考：六类区分账面资源与实到权限，普通集中调动不被重复谈判拖延；匿名备注不改变当前资源主链。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: D8F235357DD78A0BF6EF44E85B169B62E49386B79BCCCEC4097FE426B87764D1
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: D8F235357DD78A0BF6EF44E85B169B62E49386B79BCCCEC4097FE426B87764D1
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

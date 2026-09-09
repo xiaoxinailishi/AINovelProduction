@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t17-runtime-profile.schema.json",
+  "title": "AINovel t17-runtime-profile",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T17_模型运行路由调用尝试与Codex_app-server合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "runtime_profile_id",
+    "runtime_mode",
+    "adapter_id",
+    "adapter_version",
+    "availability",
+    "transport",
+    "supported_provider_protocols",
+    "supports",
+    "verified_at",
+    "source_refs",
+    "profile_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "runtime_profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_mode": {
+      "type": "string",
+      "enum": [
+        "DIRECT_PROVIDER",
+        "CODEX_APP_SERVER"
+      ]
+    },
+    "adapter_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "adapter_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "availability": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "UNAVAILABLE",
+        "UNVERIFIED",
+        "STALE"
+      ]
+    },
+    "transport": {
+      "type": "string",
+      "enum": [
+        "HTTPS_SSE",
+        "STDIO_JSONRPC"
+      ]
+    },
+    "supported_provider_protocols": {
+      "type": "array",
+      "items": {}
+    },
+    "supports": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "streaming",
+        "usage",
+        "request_lookup",
+        "tool_loop",
+        "approval_events",
+        "thread_resume"
+      ],
+      "properties": {
+        "streaming": {
+          "type": "boolean"
+        },
+        "usage": {
+          "type": "boolean"
+        },
+        "request_lookup": {
+          "type": "boolean"
+        },
+        "tool_loop": {
+          "type": "boolean"
+        },
+        "approval_events": {
+          "type": "boolean"
+        },
+        "thread_resume": {
+          "type": "boolean"
+        }
+      }
+    },
+    "verified_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {}
+    },
+    "profile_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    }
+  }
+}

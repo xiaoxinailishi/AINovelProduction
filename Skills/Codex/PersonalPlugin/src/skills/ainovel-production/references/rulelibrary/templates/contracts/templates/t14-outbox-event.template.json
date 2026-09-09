@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "event_id": "",
+  "run_id": "",
+  "phase": "",
+  "temp_path": "",
+  "target_path": "",
+  "content_sha256": "",
+  "db_transition": "",
+  "status": "",
+  "attempts": 0,
+  "created_at": ""
+}

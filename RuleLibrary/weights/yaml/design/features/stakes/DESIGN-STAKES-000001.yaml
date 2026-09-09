@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: DESIGN-STAKES-000001
+library: design
+version: 1.1.0
+status: accepted
+title: 让风险随人物当前能力和可失去项更新
+purpose:
+  problem: 已被能力、资源或身份消解的旧威胁仍反复详写，或远超能力的问题总靠运气跳过
+  expected_effect: 成长真正改变故事问题，紧张来自尚未解决的现实代价而不是重复弱敌或天降强敌
+applicability:
+  stages:
+  - conflict_design
+  - progression_design
+  - scene_design
+  - outline_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 卷纲、细纲或场景包选择主要问题，人物的能力、资源、身份或关系已经变化
+  - 当前威胁的可信程度需要用人物能做、不能做、可承受和不可逆损失重新校准
+  exclude_when:
+  - 旧威胁仅用于展示环境变化且不冒充紧张
+  - 压倒性事件的失败或撤退本就是已设计的后果
+actions:
+  positive:
+  - 从最新人物状态列出可做到、做不到、可承受和不可逆损失，再检验候选风险是否迫使新选择并存在至少两种可信结果；低于状态者压缩或转成责任、关系、时间等后果，高于状态者须提供可追溯的准备、协作、撤退或失败路径，场景后更新风险基线
+  forbidden:
+  - 把已失效威胁当真实悬念
+  - 用外挂或巧合越过不可解决风险
+  - 把特定亲属关系、救援顺序或固定升级次数当作通用风险步骤
+  overuse_guard:
+  - 不持续追求更大敌人；风险可横向转向责任、信任、时间、合法性和失去控制
+signals:
+  positive:
+  - 风险触及人物当前仍可能失去或必须取舍的对象
+  - 解法匹配当前能力且留下真实成本
+  risk_candidates:
+  - 人物对威胁已有稳定免疫
+  - 危险只靠旁白升级
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 风险须动态触及人物当前仍可能失去、尚不能解决或必须取舍的事物。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 沿用已完成的本卡机制审读，保留“让风险随人物当前能力和可失去项更新”用于对应任务。此前样例观察仅作参考：实际模型六案经主任务盲审后揭盲；candidate侧六案全部通过，风险维度、能力边界、有限成功、失败路径、退场和迁移均完整，未触发禁止项。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: A6F1BD7863705CA7BDB3AECFFD6628EF04A19F0993AFF6109037EA642821AA29
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: A6F1BD7863705CA7BDB3AECFFD6628EF04A19F0993AFF6109037EA642821AA29
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

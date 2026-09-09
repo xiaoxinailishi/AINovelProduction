@@ -1,0 +1,3 @@
+# 权重入口
+
+yaml目录是从accepted/stable正式源生成的公开脱敏快照；compiled目录是产品级确定性JSONL。执行时按preset和任务条件检索小型包，不能把全部权重机械注入。

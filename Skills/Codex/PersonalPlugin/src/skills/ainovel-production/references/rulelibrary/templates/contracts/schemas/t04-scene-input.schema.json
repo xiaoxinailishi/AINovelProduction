@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t04-scene-input.schema.json",
+  "title": "AINovel t04-scene-input",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T04_场景输入生成与出口合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scene_id",
+    "project_id",
+    "object_refs",
+    "required_reads",
+    "entry_state",
+    "scene_task",
+    "drafting_pack",
+    "pz1"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "scene_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "object_refs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "detail_outline",
+        "previous_scene"
+      ],
+      "properties": {
+        "detail_outline": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "sha256"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            }
+          }
+        },
+        "previous_scene": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "sha256"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            }
+          }
+        }
+      }
+    },
+    "required_reads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256",
+          "range",
+          "receipt_required"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Fa-f0-9]{64}$"
+          },
+          "range": {
+            "type": "string",
+            "minLength": 1
+          },
+          "receipt_required": {
+            "type": "boolean"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "entry_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "time",
+        "location",
+        "pov",
+        "characters",
+        "objects_resources",
+        "unresolved"
+      ],
+      "properties": {
+        "time": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pov": {
+          "type": "string",
+          "minLength": 1
+        },
+        "characters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "objects_resources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "unresolved": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "scene_task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "purpose",
+        "character_goal",
+        "resistance",
+        "required_choice",
+        "real_consequence",
+        "allowed_revelations",
+        "forbidden_explanations"
+      ],
+      "properties": {
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_goal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resistance": {
+          "type": "string",
+          "minLength": 1
+        },
+        "required_choice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "real_consequence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "allowed_revelations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "forbidden_explanations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "drafting_pack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "pz1": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "checks"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

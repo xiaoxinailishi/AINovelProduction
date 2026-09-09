@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t17-call-attempt.schema.json",
+  "title": "AINovel t17-call-attempt",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T17_模型运行路由调用尝试与Codex_app-server合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_type",
+    "call_id",
+    "attempt_no",
+    "provider_request_id",
+    "thread_id",
+    "turn_id",
+    "status",
+    "received_event_count",
+    "known_usage",
+    "billing_status",
+    "started_at",
+    "ended_at",
+    "error_class",
+    "retry_decision"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "record_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "call_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_no": {
+      "type": "integer"
+    },
+    "provider_request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "thread_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "turn_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DISPATCHED",
+        "STREAMING",
+        "RESULT_RECEIVED",
+        "VALIDATED",
+        "RESULT_UNKNOWN",
+        "FAILED",
+        "CANCELLED"
+      ]
+    },
+    "received_event_count": {
+      "type": "integer"
+    },
+    "known_usage": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {}
+    },
+    "billing_status": {
+      "type": "string",
+      "enum": [
+        "UNKNOWN",
+        "NOT_BILLED",
+        "BILLED",
+        "PARTIAL"
+      ]
+    },
+    "started_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "ended_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "error_class": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retry_decision": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: DRAFT-CREDIBILITY-000001
+library: drafting
+version: 1.1.1
+status: accepted
+title: 用递增成本与独立反馈建立可信度
+purpose:
+  problem: 能力或产品靠自称、熟人表演或一次好运获得普遍信任，后续验证没有更强判别力，有限效果被写成全部解决。
+  expected_effect: 信任随有独立来源且边界清楚的反馈逐步更新，既能保留机会也能保留失败成本与长期不确定性。
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 当前主张已有可低风险观察的结果但仍可能是偶然表演或局部效果，不同观察者有独立信息和利益
+  exclude_when:
+  - 当前范围已获可靠独立认证且没有新争议
+  - 仅提出待验主张尚不声称已经可信
+actions:
+  positive:
+  - 先让质疑者基于既有失败或现实风险提出合理替代解释，完成一次小规模可见验证，保留验证者自己的利益和限制，不让熟人夸赞等同证明。
+  - 仍需排除偶然时才提高复验的判别力、独立性或承担成本，而非只放大数字；让操作者、使用者或独立观察者据结果分别更新判断。
+  - 有限效果只能证明本次范围，回落消耗和失败概率继续存在；验证后落实一项可持续渠道、分阶段安排或关系选择，达到风险边界便停止，不能无条件升级。
+  forbidden:
+  - 公共地位或熟人表演自动成为独立证据
+  - 一次成功证明稳定万能能力
+  - 用冒险押注替代低风险复验
+  - 只翻倍收益冒充更强验证
+  overuse_guard:
+  - 不要求每个场景连续复验，已充分确认的范围可正常使用；不能把信任阶梯写成现实投资或疗效承诺
+signals:
+  positive:
+  - 验证的独立性判别力与成本有实质变化
+  - 偶然解释或范围判断随反馈更新
+  - 结果形成有边界的后续安排
+  risk_candidates:
+  - 第二次不比第一次更有证据力
+  - 反馈者利益并不独立
+  - 局部效果被称全面解决
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 可信度应沿成本和独立性递增的验证阶梯建立，使偶然或表演解释逐步退出。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“用递增成本与独立反馈建立可信度”用于对应任务。此前样例观察仅作参考：独立操作与有限采购保留失败成本，足够处停止复验，孤本物权和关键系统权限不越过；局部证据措辞备注不扩大授权。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: C19A213BB4A0F7AB09099242C808D60CA9FB033225FF1C7F25756354252B71C2
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.1
+      reviewed_candidate_sha256: C19A213BB4A0F7AB09099242C808D60CA9FB033225FF1C7F25756354252B71C2
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

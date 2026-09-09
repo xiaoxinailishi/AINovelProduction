@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t07-audit-change.schema.json",
+  "title": "AINovel t07-audit-change",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T07_成稿规则核验修改统计合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "change_id",
+    "audit_run_id",
+    "rule_id",
+    "location",
+    "candidate_type",
+    "semantic_judgment",
+    "action",
+    "before_sha256",
+    "after_sha256",
+    "reason",
+    "group_key",
+    "model",
+    "at"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "change_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audit_run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rule_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start_line",
+        "end_line"
+      ],
+      "properties": {
+        "start_line": {
+          "type": "integer"
+        },
+        "end_line": {
+          "type": "integer"
+        }
+      }
+    },
+    "candidate_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "semantic_judgment": {
+      "type": "string",
+      "enum": [
+        "confirmed",
+        "false_positive",
+        "retained"
+      ]
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "modified",
+        "retained",
+        "false_positive",
+        "deferred_blocking"
+      ]
+    },
+    "before_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "after_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

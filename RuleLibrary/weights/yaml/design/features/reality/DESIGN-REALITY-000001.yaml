@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: DESIGN-REALITY-000001
+library: design
+version: 1.2.0
+status: accepted
+title: 分开可观察事实主观解释与世界真值
+purpose:
+  problem: 角色确信被叙述提前扶正为客观事实，幻觉超自然疑点或不可靠观察失去可检验层次
+  expected_effect: 不确定性来自证据与视角的真实张力，读者可以同时相信人物体验并继续判断世界发生了什么，而不是被随意改口
+applicability:
+  stages:
+  - pov_design
+  - mystery_design
+  - scene_design
+  - outline_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 观察或教育所得与世界真值可能不同，且这种不确定性会影响行动
+  - 作品选择长期保持真值不可知但仍需维护可观察事实与竞争解释
+  exclude_when:
+  - 当前事实已由明确可靠的叙述合同和证据确认且不再存在解释争议
+  - 本场只使用已确认信息且不涉及不可靠观察或错误信念
+actions:
+  positive:
+  - 先写可重复观察的基线，为每项异常登记观察者、感官或记录来源、当时解释、竞争解释和反证条件；新增证据须更新至少一方的行动或风险。揭示真值时沿既有证据转换；长期开放则保留各解释无法吞并的证据，标明叙述者仍不知道什么。
+  - 将角色相信的内容、获知渠道与项目确认事实分开；写中按当时信念行动，遇反证后才安排成立的修正；不能因AI知道真相就清除人物未纠正的误解，也不能让错误传闻污染世界设定。
+  forbidden:
+  - 把主观解释写成无标记事实
+  - 只为反转事后否认全部可观察证据
+  - 把来源个案专名数值或危险操作直接写成跨项目规则
+  overuse_guard:
+  - 不为模糊而模糊，也不以过早分类取消寓言或超现实；不以精神健康污名否定人物证言，不用主观性免除行动后果。
+  - 不把受教育者一概写成愚昧；传闻、教材与历史概括各保留具体来源和适用范围，未经核实不能作为客观真值。
+signals:
+  positive:
+  - 外部事实解释和真值状态分别记录
+  - 同一证据可暂容两个以上假设
+  risk_candidates:
+  - 证据随解释改变
+  - 叙述无来源知道角色不可知事实
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 不可靠或超自然疑点场景应区分外部事实、观察者解释和世界真值状态。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 保留观察、人物解释与作品真值分层。旧一小时被改成两小时的错误不改变这一机制；人物可以误信，但润色不能悄悄换原始条件。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 41A76BAC27312E8A27E6824C3F833346A40F81A2F3DE6BA54FF27F1C46215EBC
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: revise
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: 41A76BAC27312E8A27E6824C3F833346A40F81A2F3DE6BA54FF27F1C46215EBC
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

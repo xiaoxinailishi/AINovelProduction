@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: DESIGN-NAMING-000001
+library: design
+version: 1.0.2
+status: accepted
+title: 把重要姓名作为身份键和关系接口
+purpose:
+  problem: 姓名写法别名和关系信号不稳定，或只靠文化标签暗示关联却从不影响场景
+  expected_effect: 读者更容易区分并回忆群像，名字中的关系线索可以被正文验证和回收，而不是一串相似的华丽符号或作者私藏寓意
+applicability:
+  stages:
+  - character_design
+  - naming
+  - continuity_update
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 群像、家族、师门、组织、化名体系或伏笔需要用姓名帮助区分人物并承载可被故事使用的关系信息
+  - 故事需要家族、地域、官职、族群或身份变更进入冲突，且姓名会被人物识别、误读、公开解释或重新选择
+  exclude_when:
+  - 匿名角色有明确叙事功能
+  - 一次性称谓不进入跨场检索
+actions:
+  positive:
+  - 为每个重要人物登记name_id、规范字形与读音、别名、命名者、命名时间、关系标记、世界内来源、知情者和首次起效场景；在同场人物与同一关系群内检查字形近似、读音近似、生僻难认、意外谐音和来源撞车；仅当共享要素有设定依据且能被角色感知并触发状态变化时保留；否则降为私人备注或改名，改名后同步全部ID引用与别名映射
+  - 为关键姓氏登记起源制度、最初使用者、变更事件、当前形式、知情者及文书和关系后果；场景中只允许人物按自己掌握的名称证据提出可检验判断，再由档案、称谓、继承程序或当事人选择验证或推翻；改姓后同步名称映射、权利主张、关系信任及人物主动保留或拒绝的身份连接
+  forbidden:
+  - 无世界内来源地套用姓氏字辈含义
+  - 别名变化不更新识别关系
+  - 把来源个案的专名、数值或危险操作直接写成跨项目规则
+  overuse_guard:
+  - 过度统一字辈、声调和典故会让角色像编码表，过度避重又会制造生僻字；姓名来源不能决定人物性格与命运，也不能挪用现实姓名、宗教专名或既有作品命名；最终取舍由作者按时代、地域、语言和项目声纹裁决
+  - 每个名字都配完整谱系会造成设定负担；现实族源、历史事件和统计必须另行核验
+signals:
+  positive:
+  - 规范写法读音和别名映射稳定
+  - 姓氏排行或共享出处会改变识别称谓或行动
+  risk_candidates:
+  - 同名异写无法追踪
+  - 文化寓意只在设定表出现
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 重要姓名同时承担稳定检索、身份识别和有世界内依据的关系信号，并须在场景中产生作用。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“把重要姓名作为身份键和关系接口”用于对应任务。此前样例观察仅作参考：新旧名字和身份键可追踪，别称不赋继承或跨人签字权，匿名及锁定近形姓名按项目要求处理。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: BE6C15698D5C9914C5F94C79BD4B28B60F0A1441EE46E6A8AF1280B92923C3F2
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: BE6C15698D5C9914C5F94C79BD4B28B60F0A1441EE46E6A8AF1280B92923C3F2
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

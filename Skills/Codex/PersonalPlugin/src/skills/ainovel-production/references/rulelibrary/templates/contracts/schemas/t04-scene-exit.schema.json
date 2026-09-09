@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t04-scene-exit.schema.json",
+  "title": "AINovel t04-scene-exit",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T04_场景输入生成与出口合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scene_id",
+    "text_path",
+    "text_sha256",
+    "semantic_stop_check",
+    "exit_state",
+    "next_scene_must_carry",
+    "tail_anchors"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "scene_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "semantic_stop_check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "explicit_logic_density",
+        "sentence_rhythm",
+        "character_stance",
+        "fixes",
+        "unresolved_count"
+      ],
+      "properties": {
+        "explicit_logic_density": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "reason"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "blocked"
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "sentence_rhythm": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "reason"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "blocked"
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "character_stance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "reason"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "blocked"
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "fixes": {
+          "type": "array",
+          "items": {}
+        },
+        "unresolved_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "exit_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "final_time",
+        "final_location",
+        "final_pov",
+        "characters",
+        "facts_revealed",
+        "objects_resources_changed",
+        "unfinished_actions",
+        "unresolved_dialogue"
+      ],
+      "properties": {
+        "final_time": {
+          "type": "string",
+          "minLength": 1
+        },
+        "final_location": {
+          "type": "string",
+          "minLength": 1
+        },
+        "final_pov": {
+          "type": "string",
+          "minLength": 1
+        },
+        "characters": {
+          "type": "array",
+          "items": {}
+        },
+        "facts_revealed": {
+          "type": "array",
+          "items": {}
+        },
+        "objects_resources_changed": {
+          "type": "array",
+          "items": {}
+        },
+        "unfinished_actions": {
+          "type": "array",
+          "items": {}
+        },
+        "unresolved_dialogue": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "next_scene_must_carry": {
+      "type": "array",
+      "items": {}
+    },
+    "tail_anchors": {
+      "type": "array",
+      "items": {}
+    }
+  }
+}

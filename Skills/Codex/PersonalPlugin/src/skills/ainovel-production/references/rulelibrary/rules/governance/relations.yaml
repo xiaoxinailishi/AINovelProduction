@@ -1,0 +1,202 @@
+schema_version: '1.0'
+graph_id: SHAREDCORE-RULE-RELATIONS
+version: 1.0.0-dev
+generated_from:
+  manifest: SharedCore/rules/manifest.yaml
+  responsibility_matrix: SharedCore/rules/responsibility-matrix.yaml
+truth_policy:
+  machine_truth: this_yaml
+  obsidian_links: derived_navigation_only
+  change_rule: 上游规则、职责或依赖变化后，按最早失效点重建下游，不沿用旧通过结论。
+  corpus_scope: R01语料抽样不缩减规则节点、依赖边或失效边。
+  invalidation_object_policy: 正文及08/15证据变更必须按object_type选择W或C既有执行链；缺对象类型不得猜测。C变更不得回退为W来源变更。
+entrypoints:
+- SharedCore/README_唯一入口.md
+- SharedCore/rules/manifest.yaml
+- SharedCore/rules/responsibility-matrix.yaml
+execution_chains:
+- chain_id: W-POST-DRAFT
+  ordered_steps: [RULE-08, RULE-15, PRECHECK-W, RULE-14:PZ2, LOCK-W-CANDIDATE-SHA, RULE-10:POST_DRAFT, DOWNSTREAM-W-AUDITS]
+  return_edges:
+  - from: RULE-15
+    condition: failed
+    to: RULE-08
+  - from: RULE-14:PZ2
+    condition: failed
+    to: RULE-08
+  text_change_restart_at: RULE-08
+- chain_id: C-POST-RESTRUCTURE
+  ordered_steps: [RULE-08, RULE-15, PRECHECK-C, LOCK-C-CANDIDATE-SHA, RULE-10:POST_DRAFT, DOWNSTREAM-C-AUDITS]
+  return_edges:
+  - from: RULE-15
+    condition: failed
+    to: RULE-08
+  text_change_restart_at: RULE-08
+- chain_id: VOLUME-CONTINUITY
+  ordered_steps: [ASSEMBLE-W-CONTINUOUS, RULE-07:VOLUME_CONTINUITY, RULE-14:PZ3, ARCHIVE-W, RESTRUCTURE-C, DOWNSTREAM-VOLUME-AUDITS]
+  return_edges:
+  - from: RULE-14:PZ3
+    condition: failed
+    to: EARLIEST-AFFECTED-W:RULE-08
+  text_change_restart_at: EARLIEST-AFFECTED-W:RULE-08
+rule_relations:
+- rule_id: RULE-01
+  governs: [author_decisions, active_scope, rule_conflicts]
+  requires: [SharedCore/rules/current/01_作者裁决与规则优先级.md]
+  produces: [authority_and_scope_decision]
+  invalidates: [active_task_scope, all_affected_downstream_decisions]
+  verified_by: [manifest_identity_check, semantic_responsibility_review]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [NovelProduction, ArticleOptimization50K, execution_orchestrator]
+- rule_id: RULE-02
+  governs: [work_facts, external_evidence, fact_change_propagation]
+  requires: [RULE-01, SharedCore/rules/current/02_事实设定与证据分层.md]
+  produces: [fact_and_evidence_classification]
+  invalidates: [fact_dependent_outlines, fact_dependent_drafts, fact_dependent_audits]
+  verified_by: [truth_axis_review, semantic_responsibility_review]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [truth_ledger, NovelProduction, ArticleOptimization50K]
+- rule_id: RULE-03
+  governs: [character_relationships, character_voice, character_permissions]
+  requires: [RULE-01, RULE-02, SharedCore/rules/current/03_人物关系声线与权限.md]
+  produces: [character_relationship_voice_permission_baseline]
+  invalidates: [character_dependent_outlines, character_dependent_drafts, voice_evidence]
+  verified_by: [character_card_crosscheck, semantic_responsibility_review]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [character_ledger, scene_execution_pack, dialogue_audit]
+- rule_id: RULE-04
+  governs: [plot_causality, foreshadowing, open_loops, cross_volume_debts]
+  requires: [RULE-01, RULE-02, RULE-03, SharedCore/rules/current/04_情节因果伏笔与跨卷任务.md]
+  produces: [plot_causality_and_debt_ledger]
+  invalidates: [dependent_outlines, dependent_work_units, cross_volume_handoff]
+  verified_by: [outline_causality_check, continuity_audit]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [NovelProduction, outline_validator, continuity_audit]
+- rule_id: RULE-05
+  governs: [professional_claims, technical_constraints, institutional_reality, safety_boundaries]
+  requires: [RULE-01, RULE-02, SharedCore/rules/current/05_专业内容技术制度与安全.md]
+  produces: [professional_constraint_and_safety_record]
+  invalidates: [professional_claims, technical_scenes, safety_acceptance]
+  verified_by: [source_and_safety_review, semantic_responsibility_review]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [research_cards, scene_execution_pack, safety_audit]
+- rule_id: RULE-06
+  governs: [optional_capabilities, capability_costs, ai_boundaries]
+  requires: [RULE-01, RULE-02, RULE-05, SharedCore/rules/current/06_可选能力系统与AI边界.md]
+  produces: [optional_capability_boundary_record]
+  invalidates: [capability_dependent_design, capability_dependent_scenes, model_call_plan]
+  verified_by: [capability_boundary_check, semantic_responsibility_review]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [NovelProduction, capability_cards, model_execution_pack]
+- rule_id: RULE-07
+  governs: [time_state, location_state, presence_state, body_state, knowledge_state, object_state]
+  requires: [RULE-02, RULE-03, RULE-04, SharedCore/rules/current/07_时空在场身体知情连续性规则.md]
+  produces: [continuity_state_and_violation_record]
+  invalidates: [affected_scene_outputs, downstream_continuity_evidence, volume_assembly]
+  verified_by: [object_and_scene_continuity_check, volume_continuity_review]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [scene_execution_pack, continuity_ledger, volume_audit]
+- rule_id: RULE-08
+  governs: [actual_text_revision, de_ai_revision, dual_dictionary_revision, dynamic_titles, narrative_density_repair]
+  requires: [RULE-02, RULE-03, RULE-04, RULE-05, RULE-07, RULE-12, SharedCore/rules/current/08_语言去AI腔与动态标题规则.md]
+  produces: [revised_text, rule_08_change_batch, dynamic_title_candidates]
+  invalidates: [RULE-15:evidence, precheck:evidence, RULE-14:pz2_evidence, yijing_evidence, downstream_text_audits]
+  verified_by: [full_text_reread, semantic_change_count, sha_diff, dual_dictionary_record]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [RULE-15, precheck, RULE-14, NovelProduction, ArticleOptimization50K]
+- rule_id: RULE-09
+  governs: [version_provenance, derived_txt, sha_inventory, indexes, business_links]
+  requires: [RULE-01, RULE-02, SharedCore/rules/current/09_版本存证TXT与索引同步规则.md]
+  produces: [version_provenance_record, derived_txt, relationship_index]
+  invalidates: [derived_txt, indexes, relationship_checks, delivery_manifest]
+  verified_by: [sha_check, content_parity_check, relationship_check]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [file_commit_coordinator, author_delivery, release_audit]
+- rule_id: RULE-10
+  governs: [outline_yijing_gate, postdraft_yijing_gate, volume_end_yijing_gate]
+  requires: [RULE-01, RULE-02, RULE-04, RULE-11, SharedCore/rules/current/10_周易思维三阶段强制复核规则.md]
+  produces: [three_stage_yijing_review_record]
+  invalidates: [dependent_outline_approval, postdraft_audit_chain, volume_close_acceptance]
+  verified_by: [three_stage_receipt_check, semantic_yijing_review]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [NovelProduction, outline_gate, postdraft_gate, volume_close_gate]
+- rule_id: RULE-11
+  governs: [yijing_review_questions, yijing_reference_boundaries]
+  requires: [RULE-01, RULE-02, SharedCore/rules/current/11_周易思维小说复核库.md]
+  produces: [yijing_review_questions_and_references]
+  invalidates: [RULE-10:future_review_inputs, yijing_prompt_snapshot]
+  verified_by: [reference_boundary_review, semantic_responsibility_review]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [RULE-10, NovelProduction, yijing_review_cards]
+- rule_id: RULE-12
+  governs: [readability, character_voice_verification, world_internal_language, scene_drafting_pz1]
+  requires: [RULE-02, RULE-03, RULE-05, RULE-07, SharedCore/rules/current/12_正文可读性人物声纹与世界内语言校验.md]
+  produces: [pz1_prevention_evidence, readability_voice_world_language_evidence]
+  invalidates: [scene_prompt_pack, readability_evidence, voice_evidence, world_language_evidence]
+  verified_by: [prewrite_receipt, inwriting_stop_check, blind_read, masked_voice_test]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [scene_execution_pack, RULE-08, RULE-14, postdraft_audit]
+- rule_id: RULE-13
+  governs: [execution_order, author_intervention_points, checkpoints, pause_resume, failure_recovery]
+  requires: [RULE-01, RULE-09, SharedCore/rules/current/13_AI执行编排作者介入与运行恢复规则.md]
+  produces: [execution_state, checkpoint, resume_receipt]
+  invalidates: [active_execution_pack, stale_resume_receipt, downstream_run_state]
+  verified_by: [state_machine_test, restart_and_recovery_test]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [execution_orchestrator, recovery_engine, user_interface]
+- rule_id: RULE-14
+  governs: [w_post_draft_pz2, volume_post_continuity_pz3]
+  requires: [RULE-12:scene_drafting_pz1, RULE-08, RULE-15, PRECHECK-W, RULE-07:VOLUME_CONTINUITY, SharedCore/rules/current/14_正文成稿后程序判断式中文专项核验规则.md]
+  produces: [pz2_audit_record, pz3_audit_record]
+  invalidates: [candidate_sha_lock, yijing_evidence, downstream_text_audits, volume_restructure_evidence]
+  verified_by: [independent_full_object_reread, pz2_record_check, pz3_record_check, sha_binding_check]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [candidate_sha_lock, yijing_review, volume_restructure, NovelProduction, ArticleOptimization50K]
+- rule_id: RULE-15
+  governs: [chinese_pragmatics_review, reader_information_order_review, action_interface_review]
+  requires: [RULE-03, RULE-07, RULE-08, RULE-12, SharedCore/rules/current/15_中文口语语用与信息动作顺序校验规则.md]
+  produces: [rule_15_review_record, return_to_rule_08_findings]
+  invalidates: [precheck:evidence, RULE-14:pz2_evidence, candidate_sha_lock, yijing_evidence, downstream_text_audits]
+  verified_by: [independent_full_text_reread, return_and_recheck_record, sha_binding_check]
+  navigated_from: [SharedCore/README_唯一入口.md, SharedCore/rules/manifest.yaml]
+  downstream_consumers: [RULE-08, precheck, RULE-14, NovelProduction, ArticleOptimization50K]
+dependency_edges:
+- {from: RULE-01, relation: governs_priority_of, to: RULE-02}
+- {from: RULE-01, relation: governs_priority_of, to: RULE-13}
+- {from: RULE-02, relation: supplies_truth_to, to: RULE-03}
+- {from: RULE-02, relation: supplies_truth_to, to: RULE-04}
+- {from: RULE-02, relation: supplies_evidence_to, to: RULE-05}
+- {from: RULE-03, relation: supplies_character_baseline_to, to: RULE-07}
+- {from: RULE-03, relation: supplies_voice_baseline_to, to: RULE-12}
+- {from: RULE-04, relation: supplies_causality_to, to: RULE-07}
+- {from: RULE-05, relation: supplies_constraints_to, to: RULE-06}
+- {from: RULE-07, relation: supplies_scene_state_to, to: RULE-08}
+- {from: RULE-11, relation: supplies_questions_to, to: RULE-10}
+- {from: RULE-12, relation: owns_pz1_prevention_before, to: RULE-14}
+- {from: RULE-08, relation: produces_text_for, to: RULE-15}
+- {from: RULE-15, relation: gates_before, to: RULE-14:PZ2}
+- {from: RULE-15, relation: returns_repairs_to, to: RULE-08}
+- {from: RULE-09, relation: supplies_provenance_to, to: RULE-13}
+invalidation_routes:
+- changed: current_text
+  earliest_restart: RULE-08
+  object_type_routes:
+    W: {chain_id: W-POST-DRAFT, start_at: RULE-08}
+    C: {chain_id: C-POST-RESTRUCTURE, start_at: RULE-08}
+- changed: rule_08_output
+  earliest_restart: RULE-15
+  object_type_routes:
+    W: {chain_id: W-POST-DRAFT, start_at: RULE-15}
+    C: {chain_id: C-POST-RESTRUCTURE, start_at: RULE-15}
+- changed: rule_15_evidence
+  earliest_restart: RULE-15
+  object_type_routes:
+    W: {chain_id: W-POST-DRAFT, start_at: RULE-15}
+    C: {chain_id: C-POST-RESTRUCTURE, start_at: RULE-15}
+- changed: continuity_or_volume_text
+  object_types: [W, VOLUME_W_CONTINUOUS]
+  earliest_restart: EARLIEST-AFFECTED-W:RULE-08
+  rerun: [AFFECTED-W-CHAIN, ASSEMBLE-W-CONTINUOUS, RULE-07:VOLUME_CONTINUITY, RULE-14:PZ3, ARCHIVE-W, RESTRUCTURE-C, DOWNSTREAM-VOLUME-AUDITS]
+- changed: rule_source_or_responsibility
+  earliest_restart: REBUILD-SHAREDCORE
+  rerun: [VALIDATE-S10, BUILD-NOVEL-RULELIBRARY, BUILD-ARTICLE-RULELIBRARY, BUILD-SKILLS, BUILD-PACKAGES, RUN-AFFECTED-ACCEPTANCE]

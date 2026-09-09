@@ -1,0 +1,28 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T06_任务型上下文压缩与回读合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+checkpoint_id: ''
+project_id: ''
+task_type: ''
+model_profile_id: ''
+trigger:
+  type: ''
+  measured_tokens: 0
+  verified_context_limit: 0
+source_objects: []
+confirmed_facts: []
+character_beliefs: []
+author_decisions: []
+ai_proposals: []
+unresolved: []
+forbidden_inferences: []
+task_specific:
+  kind: ''
+  current_goal: ''
+  completed_steps: []
+  next_step: ''
+  output_contract: []
+  state: {}
+original_text_anchors: []
+required_rereads: []
+created_at: ''

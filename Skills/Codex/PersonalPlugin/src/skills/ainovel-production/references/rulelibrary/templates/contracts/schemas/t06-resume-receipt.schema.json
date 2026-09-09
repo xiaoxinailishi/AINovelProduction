@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t06-resume-receipt.schema.json",
+  "title": "AINovel t06-resume-receipt",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T06_任务型上下文压缩与回读合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "checkpoint_id",
+    "resume_task_id",
+    "read_receipts",
+    "field_reconciliation",
+    "result"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "checkpoint_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resume_task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "read_receipts": {
+      "type": "array",
+      "items": {}
+    },
+    "field_reconciliation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "missing",
+        "conflicts",
+        "invented"
+      ],
+      "properties": {
+        "missing": {
+          "type": "array",
+          "items": {}
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {}
+        },
+        "invented": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "blocked"
+      ]
+    }
+  }
+}

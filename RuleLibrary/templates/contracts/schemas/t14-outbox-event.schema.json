@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t14-outbox-event.schema.json",
+  "title": "AINovel t14-outbox-event",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T14_运行快照依赖失效恢复与Outbox合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "run_id",
+    "phase",
+    "temp_path",
+    "target_path",
+    "content_sha256",
+    "db_transition",
+    "status",
+    "attempts",
+    "created_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "phase": {
+      "type": "string",
+      "enum": [
+        "FILE_PREPARED",
+        "FILE_REPLACED",
+        "OUTBOX_COMMITTED",
+        "DB_HEAD_SWITCHED",
+        "COMPLETED"
+      ]
+    },
+    "temp_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "db_transition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "completed",
+        "rolled_back",
+        "blocked"
+      ]
+    },
+    "attempts": {
+      "type": "integer"
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    }
+  }
+}

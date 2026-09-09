@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: DRAFT-SCENE-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 用目标阻力选择回答与新状态闭合场景
+purpose:
+  problem: 场景没有立即问题或不作回答，以无关灾难在末尾制造假悬念
+  expected_effect: 每场都有可感知进展，意外既合理又影响人物后续
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 准备生成场景或核验章节中场景是否真正推进
+  exclude_when:
+  - 片段有意只是跨场过渡且已移交状态
+  - 实验性文本明确不采用目标场景
+actions:
+  positive:
+  - 场前明确一个可回答的当前问题和真实阻力；有对方时核目标冲突，单人场可由环境资源或内在取舍形成阻力，不强造敌对人物。
+  - 让人物在已知条件内作一次有后果选择，以否定、部分满足、兑现或有因反转回答本场问题。
+  - 场后写回答案付出关系或信息变化及下一入口；无关结尾事件移出或重建因果，安静认知与承诺变化也算有效回答。
+  forbidden:
+  - 结尾无关危险冒充悬念
+  - 没有选择便获得关键结果
+  - 每场强行安排两方对抗
+  - 以场景结束抹除状态
+  overuse_guard:
+  - 过渡片段若已移交状态无需完整冲突循环，实验性结构按既定合同，不强迫每场重大反转
+signals:
+  positive:
+  - 立即目标阻力选择结果回答和新状态可逐项指出
+  - 回答可否定部分满足或反转
+  risk_candidates:
+  - 无法说明本场解决什么
+  - 下一场不继承结果
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 场景应以立即目标、阻力、人物选择、结果回答和新状态闭合，结尾必须回应本场问题。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“用目标阻力选择回答与新状态闭合场景”用于对应任务。此前样例观察仅作参考：租位与分期由双方实际选择闭合，过渡不重造冲突，独处可解决空间阻力，下一场有明确安排。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 31B6663703538A99F64170B13BE37027BC530FACA7FF20294FA9EDE8635EBC0D
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 31B6663703538A99F64170B13BE37027BC530FACA7FF20294FA9EDE8635EBC0D
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

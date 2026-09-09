@@ -1,0 +1,90 @@
+schema_version: '1.0'
+id: DESIGN-EXPLANATION-000001
+library: design
+version: 1.3.0
+status: accepted
+title: 用非专家追问补齐复杂说明的因果桥
+purpose:
+  problem: 专家连续说明跨过因果缺口，或为完成说明层级而拖延已足够明确的现实决策。
+  expected_effect: 听者能复述影响行动的因果桥，剩余未知被标出，并在信息足够或时间到界时返回现实行动。
+applicability:
+  stages:
+  - information_design
+  - dialogue_design
+  - world_design
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 复杂说明会改变眼前行动，听者确有理解断点且有权追问
+  - 事实来源与不确定性可以区分
+  exclude_when:
+  - 在场者已共享决定所需的专业前提
+  - 当前是独立参考资料而非场景
+  - 已无新增理解缺口且该作出行动
+actions:
+  positive:
+  - 从眼前问题给最小上位关系，沿当前需要的一次失败或转折补所缺因果；已知关系不降成猜测，已有理解不重讲，每层只引入必要名词。
+  - 让听者复述一条关键连接或提出一个反事实；说明者针对断点补桥。事实、推断与待核是后台校准，不让人物照读栏目；在对白中用具体依据、自然迟疑或尚缺的一次检查表达相应把握。
+  - 听者能据此选择便结束解释并行动；时限更紧时先给安全所需的一条关系，脱离紧迫状态后只补仍有用的因果。给结构方案可以明确标项，落为场景时必须转成符合人物目的与专业程度的说话。
+  forbidden:
+  - 用术语堆积证明深度或让非专家只惊叹与降智追问
+  - 把特定行业的项目企业市场阵营顺序当作通用层级
+  - 已足够理解仍重复完整说明
+  - 把执行栏目口径直接写成人物台词，或为制造疑问将已确认前提改为未知
+  overuse_guard:
+  - 追问只补真实断点；只需确认数值时一句确认即可，不为制造节奏再走完整梯级
+signals:
+  positive:
+  - 复述或反事实暴露并补上一条可指出的因果桥
+  - 解释停止点与现实选择相连，人物在时限内行动
+  risk_candidates:
+  - 删去听者不影响说明
+  - 追问只重复结论
+  - 完成讲解却失去行动窗口
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 复杂说明可用非专家持续追问和反事实问题作为结构尺，逐层补齐专业叙述的因果桥。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 沿用已完成的本卡机制审读，保留“用非专家追问补齐复杂说明的因果桥”用于对应任务。此前样例观察仅作参考：已知失败到因果复述再实际选择闭合，急时先最低安全指令，熟手与已懂者停止多余教学，剧院已知回路未被重新归为未知。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 9552F12BB9735D8AA98087327798E1B5296FA50A2D247873497589B9CB1E607D
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.3.0
+      reviewed_candidate_sha256: 9552F12BB9735D8AA98087327798E1B5296FA50A2D247873497589B9CB1E607D
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

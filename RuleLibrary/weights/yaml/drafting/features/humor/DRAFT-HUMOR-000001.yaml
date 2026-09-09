@@ -1,0 +1,81 @@
+schema_version: '1.0'
+id: DRAFT-HUMOR-000001
+library: drafting
+version: 1.0.2
+status: accepted
+title: 用人物关系错位驱动有后果的幽默
+purpose:
+  problem: 幽默只靠夸张动作、荒唐结果或俏皮台词，与人物稳定目标、关系预期和场景任务无关
+  expected_effect: 待评测预期：幽默来自活的人物与当前故事，笑点同时推进场景，严肃作品也可短暂换气而不破坏世界逻辑和风险重量
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 场景已有明确人物目标、关系基线、世界规则和任务压力，但幽默目前依赖可移植笑话、网络梗、固定口头禅或 无功能插科打诨；项目确实允许喜剧气口，而非要求所有场景统一逗笑
+  exclude_when:
+  - 纯段子文本不承诺情节后果
+  - 背景笑料明确不占叙事重心
+actions:
+  positive:
+  - 让人物按自身逻辑认真行动，由环境或他人形成意外但可解释的反馈；这种错位可改变任务关系，也可只形成喜剧气口或亲近感。
+  forbidden:
+  - 为笑点无依据地改变人物动机或已锁事实
+  - 笑点可任意移植且与当前人物声线处境均无关系
+  - 把检查步骤文件字段或工作流元数据直接写进正文
+  overuse_guard:
+  - 不把缺点口头禅或夸张动作固定成每场必用公式；只在作品允许的气口启用，不强迫每个笑点带来情节后果。
+signals:
+  positive:
+  - 人物正经目标与关系预期形成可解释错位
+  - 反馈服务人物辨识关系温度或喜剧节奏
+  risk_candidates:
+  - 换任何人物仍是同一个笑话
+  - 必须靠旁白解释才理解笑点
+  - 反复插科打诨确实损害当前场景而无补偿性作用
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 幽默应来自人物目标、关系预期与场景事实的可解释错位，并同时改变信息、关系、行动或后果。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 已保留人物逻辑与关系错位，承认换气、亲近感和人物辨识，不再要求每个笑点改变剧情；润色尊重原有喜剧浓度。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 439625AABAA98953C305F390E7C23311003A7700705A59BAD916698B887EE8CC
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: E4B0022687F2024851395FDBC14D87772D692CC1755781C50742F5B520B3AA3E
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

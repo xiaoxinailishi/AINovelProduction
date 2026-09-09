@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t16-author-finalization.schema.json",
+  "title": "AINovel t16-author-finalization",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T16_作者交付修改对照重读二次扶正与学习合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "decision_id",
+    "delivery_id",
+    "author_revision",
+    "review",
+    "second_finalization",
+    "learning_consent",
+    "decided_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "decision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "delivery_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author_revision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chapter_by_chapter_completed",
+        "candidate_reread_completed",
+        "continuity_concerns"
+      ],
+      "properties": {
+        "chapter_by_chapter_completed": {
+          "type": "boolean"
+        },
+        "candidate_reread_completed": {
+          "type": "boolean"
+        },
+        "continuity_concerns": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "second_finalization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision",
+        "official_volume_sha256"
+      ],
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": [
+            "approved",
+            "revision_requested"
+          ]
+        },
+        "official_volume_sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "learning_consent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "analyze_changes",
+        "allowed_scopes"
+      ],
+      "properties": {
+        "analyze_changes": {
+          "type": "boolean"
+        },
+        "allowed_scopes": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "decided_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    }
+  }
+}

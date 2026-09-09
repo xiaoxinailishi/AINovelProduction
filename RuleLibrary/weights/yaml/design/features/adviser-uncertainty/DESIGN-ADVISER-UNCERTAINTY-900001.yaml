@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: DESIGN-ADVISER-UNCERTAINTY-900001
+library: design
+version: 1.2.1
+status: accepted
+title: 让顾问在不确定条件下给出可复核方案
+purpose:
+  problem: 顾问把有限征兆说成真相或不断增列方案，决策者看不见知识边界、成本和停止点。
+  expected_effect: 决策者能据有限证据比较可验证方案，承担可见代价，并知道何时继续、改判或停止咨询。
+applicability:
+  stages:
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 当前必须在证据不完整时行动，顾问有可辨的知识来源，方案差异确实改变取舍
+  exclude_when:
+  - 故障和处置已被充分证据确认而无实质替代解释
+  - 顾问没有任何相关信息且本场不处理其误导或越位问题
+actions:
+  positive:
+  - 先分开已知事实、解释和待证假设，明确证据所指对象；需要帮助听者理解时可用贴近经验的类比，但不把类比当证据。
+  - 提出少量确有差别的方案，说明所需条件、未知、成本及可观察反馈；区分已具备的资源、需争取的条件和人物打算冒险越过的限制，不把后两者写成已自动解决。
+  - 让人物依其目标与处境取舍，行动后据反馈保留、改判或终止；人物可以明知有风险仍继续，但应让这种选择可辨且保留后果。补救能减轻多少损失按剧情已建立的条件承接，不凭保证清零。
+  forbidden:
+  - 旁白把有限征兆或另一对象的情况直接认证为本案全部真相
+  - 无新信息仍不断增列同构方案
+  - 省略人物如何取得条件或突破限制，却把方案写成无代价可行
+  overuse_guard:
+  - 已确认的小修正常完成；不为顾问戏份制造疑问，也不把本机制改成所有人物必须理性或合规行动的规则。
+signals:
+  positive:
+  - 事实解释假设及决策权限可分别指出
+  - 每个方案有成本复核点与停止条件，验证后确有保留改判或终止
+  risk_candidates:
+  - 所有不确定处在一句保证中消失
+  - 方案反复增殖而无人行动
+  - 触及停止条件仍继续试探
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 顾问应区分观察、解释与假设，并给出带成本、失败信号和复核节点的多个可验证方案。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 已定向修为有限知识、少量方案、条件与反馈的机制，允许人物冒险或越位并承担后果；不再强制所有人物等待合法审批，核心不确定性决策功能保留。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 43D8679AD5F8DE96CB7ED8B578C4C5FF68F4D77EA14C099BD414ADB016B08DEB
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: D4EC76FBCB90339721A6C5A48201CAEBE4F8E50DE7053EA1DA053BDA20B38D4C
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

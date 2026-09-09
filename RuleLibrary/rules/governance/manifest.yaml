@@ -1,0 +1,152 @@
+schema_version: '1.0'
+manifest_id: SHAREDCORE-RULE-MANIFEST
+version: 1.0.0-dev
+adjudicated_at: '2026-09-06T22:47:10+08:00'
+actor: main_ai
+source_root: SharedCore/rules/current
+index:
+  path: SharedCore/rules/current/00_规则总索引.md
+  sha256: E47944FEB9C673292E8873C73F9FF934DBF7B4ACB2B035DD7006314B14092861
+  role: navigation_only
+active_rule_count: 15
+identity_policy: one_source_file_one_rule_id_one_primary_responsibility
+scope_policy:
+  novel_production: all_active_rules
+  article_optimization_50k: select_by_product_scope_and_runtime_applicability
+  round_scope_note: R01语料抽样只限制权重研究来源，不缩减通用硬规则。
+rules:
+- rule_id: RULE-01
+  ordinal: 1
+  title: 作者裁决与规则优先级
+  source_path: SharedCore/rules/current/01_作者裁决与规则优先级.md
+  source_sha256: 9DA11ECE304C2963323D25BA23FEC1683A96CC64A4D3052FC91349EF3C5962B7
+  bytes: 3492
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-02
+  ordinal: 2
+  title: 事实设定与证据分层
+  source_path: SharedCore/rules/current/02_事实设定与证据分层.md
+  source_sha256: A323F5E80192DB94308647910E45173C02B34DB2EBECDBFF28E994EFFFD06259
+  bytes: 1607
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-03
+  ordinal: 3
+  title: 人物关系声线与权限
+  source_path: SharedCore/rules/current/03_人物关系声线与权限.md
+  source_sha256: 81F6A24244F54EAD34DB9CC8C2EBF44C678B33F26A415D1858837FD9360F050C
+  bytes: 1472
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-04
+  ordinal: 4
+  title: 情节因果伏笔与跨卷任务
+  source_path: SharedCore/rules/current/04_情节因果伏笔与跨卷任务.md
+  source_sha256: E06BB0DC788084E0CABB4C5C9B72C3FEE45A8A95447D62AD7CECE14B87D83694
+  bytes: 1358
+  status: active
+  product_scope: [novel-production]
+- rule_id: RULE-05
+  ordinal: 5
+  title: 专业内容技术制度与安全
+  source_path: SharedCore/rules/current/05_专业内容技术制度与安全.md
+  source_sha256: EEDFED9B15A4024528745D25EF590BC15849A6CDE4D6D4270CF3D8C164EA9399
+  bytes: 1469
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-06
+  ordinal: 6
+  title: 可选能力系统与AI边界
+  source_path: SharedCore/rules/current/06_可选能力系统与AI边界.md
+  source_sha256: 8F5F457381D49AD9BB47AB87F409BBD83B7E146B317A44D29D82125ED1E02A29
+  bytes: 1337
+  status: active
+  product_scope: [novel-production]
+- rule_id: RULE-07
+  ordinal: 7
+  title: 时空在场身体知情连续性
+  source_path: SharedCore/rules/current/07_时空在场身体知情连续性规则.md
+  source_sha256: 6027F7DCEDAC5F2B395C7F3DAC7DED751D28C82F17AA7569A9F631F2B3F7B83B
+  bytes: 16238
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-08
+  ordinal: 8
+  title: 语言去AI腔与动态标题
+  source_path: SharedCore/rules/current/08_语言去AI腔与动态标题规则.md
+  source_sha256: CE1D168460AADCB6770FA71E9CAFDA018E592F5AB33538F3A8E00045C5610166
+  bytes: 33602
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-09
+  ordinal: 9
+  title: 版本存证TXT与索引同步
+  source_path: SharedCore/rules/current/09_版本存证TXT与索引同步规则.md
+  source_sha256: 4EED6D59408D2DFAC7614F97149BB281A8C80B02C465059F748605451753E579
+  bytes: 11448
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-10
+  ordinal: 10
+  title: 周易思维三阶段强制复核
+  source_path: SharedCore/rules/current/10_周易思维三阶段强制复核规则.md
+  source_sha256: F281EF8377F250ADE07F40EAA7BD9270415F7F078524A6009135C746658B679D
+  bytes: 12634
+  status: active
+  product_scope: [novel-production]
+- rule_id: RULE-11
+  ordinal: 11
+  title: 周易思维小说复核库
+  source_path: SharedCore/rules/current/11_周易思维小说复核库.md
+  source_sha256: 9EDFEF2291C84FE9CF6A772E67A824A32FAA006552185467CC792A3947838C10
+  bytes: 15929
+  status: active
+  product_scope: [novel-production]
+- rule_id: RULE-12
+  ordinal: 12
+  title: 正文可读性人物声纹与世界内语言校验
+  source_path: SharedCore/rules/current/12_正文可读性人物声纹与世界内语言校验.md
+  source_sha256: FD66BEAD5014FF81AC6405CACBB2751B8504BA29907705CC73D1A8F5514A36D9
+  bytes: 15264
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-13
+  ordinal: 13
+  title: AI执行编排作者介入与运行恢复
+  source_path: SharedCore/rules/current/13_AI执行编排作者介入与运行恢复规则.md
+  source_sha256: 25CE1BB8126EEEECA5199932F1C290DA725B9C06AE4A887EC8E7F7134437CC72
+  bytes: 11289
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-14
+  ordinal: 14
+  title: 正文成稿后程序判断式中文专项核验
+  source_path: SharedCore/rules/current/14_正文成稿后程序判断式中文专项核验规则.md
+  source_sha256: F068F64C72CEF617CCD365E1E8F85AB3D08C83466CCFD93EFF7274AE67CAD431
+  bytes: 9071
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+- rule_id: RULE-15
+  ordinal: 15
+  title: 中文口语语用与信息动作顺序校验
+  source_path: SharedCore/rules/current/15_中文口语语用与信息动作顺序校验规则.md
+  source_sha256: DE97C9126C2E171D6319893FD0C62C84B98FEAEA6E816F2B3B4201074BAF4323
+  bytes: 10044
+  status: active
+  product_scope: [novel-production, article-optimization-50k]
+downstream_consumers:
+- NovelProduction/RuleLibrary
+- ArticleOptimization50K/RuleLibrary
+- NovelProduction/Skills
+- ArticleOptimization50K/Skills
+- BuildAndRelease/tests
+invalidates_on_change:
+- SharedCore/rules/responsibility-matrix.yaml
+- SharedCore/rules/relations.yaml
+- NovelProduction/RuleLibrary
+- ArticleOptimization50K/RuleLibrary
+- NovelProduction/Skills
+- ArticleOptimization50K/Skills
+- BuildAndRelease/packages
+- BuildAndRelease/reports

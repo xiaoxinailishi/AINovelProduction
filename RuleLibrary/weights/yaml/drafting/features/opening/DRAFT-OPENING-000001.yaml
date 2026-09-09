@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: DRAFT-OPENING-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 用目标不能与尝试建立开篇转折
+purpose:
+  problem: 开篇靠强制危机或隐藏外挂推动，转折不来自人物既有欲求与阻力，也不改变下一选择
+  expected_effect: 转折不是孤立刺激，读者能理解故事为何进入下一阶段；读者因理解人物处境和可能路径而期待后续，不依赖羞辱、退婚或强行事故
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 开篇已有核心人物、初始状态和至少一种真实阻力
+  - 项目已确定核心人物和长期承诺，需要选择首个可行动场景
+  exclude_when:
+  - 作品刻意以无主体灾变作序且随后有明确接口
+  - 极短寓言不展开成长
+actions:
+  positive:
+  - 用当前场内证据让读者知道人物要什么、为何此刻处理、哪项环境关系或能力限制使其不能直接完成；必要前史按这次选择所需逐步给出。
+  - 让人物作一次可执行而有成本的尝试，允许部分成功或失败；转折只从已在场的物件人物规则或后果长出，不按固定章数塞事故。
+  - 对照尝试前后所知可做关系与风险，给下一场一个真实改变的入口；即使外援出现也核其身份和可行动状态，不把救援当无条件清零。
+  forbidden:
+  - 随机事件替人物作关键选择
+  - 只许成功不许失败
+  - 转折后状态不变
+  - 必须羞辱退婚或高危事故开场
+  - 现场补造能力和身世答案
+  overuse_guard:
+  - 安静日常也可由关系承诺或机会变化启动，远景谜语只留必要锚点，不能挤掉当下可理解目标
+signals:
+  positive:
+  - 重要目标真实不能与有代价尝试同时可见
+  - 转折产生具体状态差且后续承接
+  risk_candidates:
+  - 主人公可由任何人替换
+  - 后续不再理会初始约束
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 开篇期待来自人物眼前的重要目标、真实不能和可尝试路径，转折须改变其下一选择。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“用目标不能与尝试建立开篇转折”用于对应任务。此前样例观察仅作参考：主体正常尝试与有限回应产生入口，陌生人时间权和资格不被跳过；个人录音只是练习不是合奏报名已通过。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 4C207180DB78FDFACEC7527C68BF03FCDAE5E5E9CE3F25B6BBCAC583AE94EE10
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 4C207180DB78FDFACEC7527C68BF03FCDAE5E5E9CE3F25B6BBCAC583AE94EE10
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

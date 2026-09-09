@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t15-volume-assembly.schema.json",
+  "title": "AINovel t15-volume-assembly",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T15_W与C及全卷组装连续性覆盖来源合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "assembly_id",
+    "volume_id",
+    "source_ws",
+    "five_w_reviews",
+    "order_validation",
+    "continuous_manuscript",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "assembly_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "volume_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ws": {
+      "type": "array",
+      "items": {}
+    },
+    "five_w_reviews": {
+      "type": "array",
+      "items": {}
+    },
+    "order_validation": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "blocked"
+      ]
+    },
+    "continuous_manuscript": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "character_count"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "character_count": {
+          "type": "integer"
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "assembled",
+        "blocked",
+        "invalidated"
+      ]
+    }
+  }
+}

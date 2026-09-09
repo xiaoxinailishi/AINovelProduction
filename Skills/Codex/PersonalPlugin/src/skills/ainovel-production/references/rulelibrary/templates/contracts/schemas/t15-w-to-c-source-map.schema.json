@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t15-w-to-c-source-map.schema.json",
+  "title": "AINovel t15-w-to-c-source-map",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T15_W与C及全卷组装连续性覆盖来源合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "c_id",
+    "c_range",
+    "source_fragments",
+    "boundary_edit_run_id",
+    "c_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "c_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "c_range": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "source_fragments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "w_id",
+          "w_sha256",
+          "start",
+          "end",
+          "fragment_sha256"
+        ],
+        "properties": {
+          "w_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "w_sha256": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Fa-f0-9]{64}$"
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "fragment_sha256": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Fa-f0-9]{64}$"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "boundary_edit_run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "c_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    }
+  }
+}

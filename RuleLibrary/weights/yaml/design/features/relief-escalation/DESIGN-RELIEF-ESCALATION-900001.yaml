@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: DESIGN-RELIEF-ESCALATION-900001
+library: design
+version: 1.1.0
+status: accepted
+title: 让救援恢复秩序但不清空危机
+purpose:
+  problem: 外援到场便将既有损失、责任和威胁清零，或每次释压都无新证据地强行升级。
+  expected_effect: 局部安全感与未解危机同时成立，受援者仍有选择，依赖关系和下一步责任随可见证据改变。
+applicability:
+  stages:
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 外援确实介入持续危机，只能恢复部分行动能力且既有损失和威胁尚未解除
+  exclude_when:
+  - 终局救援已付足代价且危机责任完成结算
+  - 当前没有外援介入或介入只传信息不改变行动秩序
+actions:
+  positive:
+  - 分别列出外援本次实际恢复的一项能力和仍未解决的损失、威胁或责任，不把未恢复项写成已经复原。
+  - 让受援者以一个可见反应表达安心与依赖压力，并保留其权限内的一项选择；外援不得包办全部后续。
+  - 仅凭新的环境变化、试探结果或损失更新威胁和代价；无新证据便停止升级，终局结算后停止同源危机，无外援时由原行动者处理现状。
+  forbidden:
+  - 外援到场后人员资源责任全部复原
+  - 用称号或排名直接证明威胁升级
+  - 固定要求父子关系军队撤离或三次升级
+  - 为继续升级否认已兑现终局
+  overuse_guard:
+  - 外援未到就不暗中补造救援；介入只解决有根据的局部问题，年轻行动者已经付出的代价不能撤销
+signals:
+  positive:
+  - 恢复项与未解项分开且都进入后续状态
+  - 依赖反应选择与威胁更新有具体行为和证据
+  - 无新证据或终局结算时机制明确停止
+  risk_candidates:
+  - 救援者替所有人完成后续选择
+  - 危险只靠旁白或排名升级
+  - 每次求援失败最终仍准时获救
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 救援可以恢复行动秩序，却不应抹去既有损失、依赖关系和仍需验证的威胁。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“让救援恢复秩序但不清空危机”用于对应任务。此前样例观察仅作参考：候选六类均保留恢复与未解状态、实际依赖反应及自主选择，救援缺席或终局闭合时停用，威胁更新有场内证据；仅本档案通过。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 3CCC48CB3A7BF8A8AB6BE909F834A03D91B8E3ABE0A6F7CBBF9FB61F287F5FE8
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 3CCC48CB3A7BF8A8AB6BE909F834A03D91B8E3ABE0A6F7CBBF9FB61F287F5FE8
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

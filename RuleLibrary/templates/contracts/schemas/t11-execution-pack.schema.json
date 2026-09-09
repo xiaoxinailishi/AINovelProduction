@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t11-execution-pack.schema.json",
+  "title": "AINovel t11-execution-pack",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T11_模型能力执行包读回执与后置复核合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "pack_id",
+    "task_id",
+    "single_objective",
+    "input_objects",
+    "required_reads",
+    "hard_constraints",
+    "selected_features",
+    "exclusions",
+    "stop_conditions",
+    "output_schema",
+    "runtime_requirement",
+    "formal_write_policy",
+    "rules_snapshot_sha256",
+    "pack_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "pack_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "single_objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_objects": {
+      "type": "array",
+      "items": {}
+    },
+    "required_reads": {
+      "type": "array",
+      "items": {}
+    },
+    "hard_constraints": {
+      "type": "array",
+      "items": {}
+    },
+    "selected_features": {
+      "type": "array",
+      "items": {}
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {}
+    },
+    "stop_conditions": {
+      "type": "array",
+      "items": {}
+    },
+    "output_schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "allowed_modes",
+        "tool_loop_required"
+      ],
+      "properties": {
+        "allowed_modes": {
+          "type": "array",
+          "items": {}
+        },
+        "tool_loop_required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "formal_write_policy": {
+      "type": "string",
+      "enum": [
+        "STAGING_ONLY"
+      ]
+    },
+    "rules_snapshot_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "pack_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    }
+  }
+}

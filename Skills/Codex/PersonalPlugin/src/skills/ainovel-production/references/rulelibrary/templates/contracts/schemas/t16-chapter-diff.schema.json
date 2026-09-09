@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t16-chapter-diff.schema.json",
+  "title": "AINovel t16-chapter-diff",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T16_作者交付修改对照重读二次扶正与学习合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "c_id",
+    "pre_audit_sha256",
+    "ai_candidate_sha256",
+    "semantic_change_groups",
+    "mechanical_changes",
+    "retained",
+    "important_changes",
+    "evidence_refs"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "c_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pre_audit_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "ai_candidate_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "semantic_change_groups": {
+      "type": "integer"
+    },
+    "mechanical_changes": {
+      "type": "integer"
+    },
+    "retained": {
+      "type": "integer"
+    },
+    "important_changes": {
+      "type": "array",
+      "items": {}
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {}
+    }
+  }
+}

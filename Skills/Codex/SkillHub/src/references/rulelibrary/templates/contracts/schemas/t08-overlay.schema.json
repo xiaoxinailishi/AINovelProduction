@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t08-overlay.schema.json",
+  "title": "AINovel t08-overlay",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T08_作者学习个人项目覆盖与三方合并合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "overlay_id",
+    "scope",
+    "base_feature_id",
+    "base_version",
+    "operation",
+    "patch",
+    "rationale",
+    "author_decision_id",
+    "evaluation_ids"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "overlay_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "enum": [
+        "project",
+        "personal"
+      ]
+    },
+    "base_feature_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "operation": {
+      "type": "string",
+      "enum": [
+        "adjust_weight",
+        "add_condition",
+        "add_exclusion",
+        "disable_for_scope",
+        "new_feature"
+      ]
+    },
+    "patch": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {}
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author_decision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluation_ids": {
+      "type": "array",
+      "items": {}
+    }
+  }
+}

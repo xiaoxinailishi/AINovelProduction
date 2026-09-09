@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t08-learning-candidate.schema.json",
+  "title": "AINovel t08-learning-candidate",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T08_作者学习个人项目覆盖与三方合并合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "learning_id",
+    "author_id",
+    "project_id",
+    "source_comparison",
+    "hypothesis",
+    "evidence",
+    "author_decision",
+    "evaluation",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "learning_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ai_candidate_sha256",
+        "author_revision_sha256",
+        "change_ids"
+      ],
+      "properties": {
+        "ai_candidate_sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "author_revision_sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "change_ids": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "hypothesis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "recurring_problem",
+        "preferred_action",
+        "applicability",
+        "exclusions"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recurring_problem": {
+          "type": "string",
+          "minLength": 1
+        },
+        "preferred_action": {
+          "type": "string",
+          "minLength": 1
+        },
+        "applicability": {
+          "type": "array",
+          "items": {}
+        },
+        "exclusions": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "occurrence_count",
+        "counterexamples"
+      ],
+      "properties": {
+        "occurrence_count": {
+          "type": "integer"
+        },
+        "counterexamples": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "author_decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "confirmed_as_preference",
+        "scope",
+        "decided_at"
+      ],
+      "properties": {
+        "confirmed_as_preference": {
+          "type": "boolean"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "history_only",
+            "project",
+            "personal",
+            "public_candidate"
+          ]
+        },
+        "decided_at": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "suite_ids",
+        "result"
+      ],
+      "properties": {
+        "suite_ids": {
+          "type": "array",
+          "items": {}
+        },
+        "result": {
+          "type": [
+            "object",
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "candidate",
+        "testing",
+        "accepted",
+        "rejected"
+      ]
+    }
+  }
+}

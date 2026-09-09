@@ -1,0 +1,22 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T03_设计请求与作者闸门合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+request_id: ''
+project_id: ''
+design_level: ''
+base_objects: []
+author_brief:
+  direction: ''
+  must_keep: []
+  forbidden: []
+  open_questions: []
+weight_request:
+  library: design
+  genres: []
+  stage: ''
+  max_features: 0
+output_contract:
+  required_sections: []
+  require_alternatives: false
+  require_tradeoffs: false
+status: ''

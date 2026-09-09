@@ -1,0 +1,22 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T13_项目真值状态与知识台账合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+project_id: ''
+project_type: ''
+title: ''
+canon_version: ''
+author_decisions: []
+world_rules: []
+timeline_ref:
+  path: ''
+  sha256: ''
+mother_outline_ref:
+  path: ''
+  sha256: ''
+volume_outline_refs: []
+detail_outline_refs: []
+current_scope:
+  volume_id: ''
+  w_id: ''
+  scene_id: ''
+status: ''

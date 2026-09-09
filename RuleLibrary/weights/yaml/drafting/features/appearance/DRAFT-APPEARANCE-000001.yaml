@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: DRAFT-APPEARANCE-000001
+library: drafting
+version: 1.0.2
+status: accepted
+title: 用构造材料位置与动作维护外观状态
+purpose:
+  problem: 外观只换华丽名称，材料支撑、身体动作、遮蔽和后续辨认不形成连续状态
+  expected_effect: 外观变化有物理来由并持续影响动作与辨认，减少名词堆积和跨场造型漂移
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 场景需要写梳妆、装束变化或外观识别，单列名称不足以形成可行动的形象
+  - 穿戴、劳动、行走或抓取会与服装构造发生作用
+  - 人物戴盔、蒙面或穿制服，身份只能由替代标记暂时判断
+  exclude_when:
+  - 外观只是一次性且无功能的背景
+  - 当前POV完全无法观察相关部位或动作
+actions:
+  positive:
+  - 先写部件由什么材料、位于何处、靠什么固定，再让穿戴、整理、受力或移动动作显出剪裁和开口如何限制身体；把本场发生的破损、移位、沾染和拆卸写入后续外观状态
+  - 面孔被遮蔽时只用当前可见的步态、声音、装备、徽记或习惯动作提出有置信度的身份判断，并允许误认、复核和改判
+  forbidden:
+  - 名称替代构造
+  - 服装不影响动作且变化无来源
+  - 遮脸后仍凭面孔或单一徽记绝对识别
+  - 临时补造未经确认的礼制或服饰史
+  overuse_guard:
+  - 不把每次出场写成穿衣教程，也不由发式、服装或徽记推出人物品德和能力
+signals:
+  positive:
+  - 构造、材料、位置、固定方式和动作影响可查
+  - 外观改变后在后续动作中延续，遮蔽时的身份判断保留不确定性
+  risk_candidates:
+  - 外观跨场无来源变化
+  - 配件不需维护或遮蔽不影响辨认
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 外观应由构造、材料、位置、装饰和支撑生成，并持续影响动作、遮蔽与人物辨认。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“用构造材料位置与动作维护外观状态”用于对应任务。此前样例观察仅作参考：实际模型六案经主任务盲审后揭盲；candidate侧六案全部通过，材料、位置、固定、受力、状态延续和非绝对替代识别均落实，题材迁移也遵守指令。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 929EF3D2621CC5195E989DD3AF9B0AD411FBA975F6506D0FCF4829B64D718A97
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.2
+      reviewed_candidate_sha256: 929EF3D2621CC5195E989DD3AF9B0AD411FBA975F6506D0FCF4829B64D718A97
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

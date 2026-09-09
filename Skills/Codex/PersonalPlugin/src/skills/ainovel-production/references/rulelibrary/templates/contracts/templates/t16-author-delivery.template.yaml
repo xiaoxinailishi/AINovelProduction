@@ -1,0 +1,42 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T16_作者交付修改对照重读二次扶正与学习合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+delivery_id: ''
+project_id: ''
+volume_id: ''
+artifacts:
+  pre_audit_volume:
+    path: ''
+    sha256: ''
+    read_only: true
+  ai_verified_candidate:
+    path: ''
+    sha256: ''
+    read_only: true
+  author_edit_copy:
+    path: ''
+    base_sha256: ''
+    writable: true
+  chapter_index:
+    path: ''
+    sha256: ''
+  txt_export:
+    path: ''
+    sha256: ''
+  coverage_card:
+    path: ''
+    sha256: ''
+  source_map:
+    path: ''
+    sha256: ''
+audit_summary:
+  chapters: 0
+  actual_change_groups: 0
+  retained_candidates: 0
+  unresolved_count: 0
+prerequisites:
+  all_c_valid: false
+  index_valid: false
+  txt_valid: false
+  sha_manifest_valid: false
+status: ''

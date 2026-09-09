@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t05-handoff.schema.json",
+  "title": "AINovel t05-handoff",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T05_场景章节与卷交接合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "handoff_id",
+    "level",
+    "from",
+    "to",
+    "original_text_anchors",
+    "final_state",
+    "knowledge_ledger_delta",
+    "unresolved",
+    "next_object_contract",
+    "created_by",
+    "created_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "handoff_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "scene",
+        "chapter",
+        "w",
+        "volume"
+      ]
+    },
+    "from": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "object_id",
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "object_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "to": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "object_id",
+        "expected_entry_sha256"
+      ],
+      "properties": {
+        "object_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_entry_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "original_text_anchors": {
+      "type": "array",
+      "items": {}
+    },
+    "final_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "time",
+        "location",
+        "pov",
+        "characters",
+        "objects_resources"
+      ],
+      "properties": {
+        "time": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pov": {
+          "type": "string",
+          "minLength": 1
+        },
+        "characters": {
+          "type": "array",
+          "items": {}
+        },
+        "objects_resources": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "knowledge_ledger_delta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revealed_facts",
+        "private_facts",
+        "mistaken_beliefs"
+      ],
+      "properties": {
+        "revealed_facts": {
+          "type": "array",
+          "items": {}
+        },
+        "private_facts": {
+          "type": "array",
+          "items": {}
+        },
+        "mistaken_beliefs": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "unresolved": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actions",
+        "questions",
+        "conflicts",
+        "promises",
+        "foreshadowing"
+      ],
+      "properties": {
+        "actions": {
+          "type": "array",
+          "items": {}
+        },
+        "questions": {
+          "type": "array",
+          "items": {}
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {}
+        },
+        "promises": {
+          "type": "array",
+          "items": {}
+        },
+        "foreshadowing": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "next_object_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "must_continue",
+        "must_not_assume",
+        "may_delay",
+        "forbidden_reveal"
+      ],
+      "properties": {
+        "must_continue": {
+          "type": "array",
+          "items": {}
+        },
+        "must_not_assume": {
+          "type": "array",
+          "items": {}
+        },
+        "may_delay": {
+          "type": "array",
+          "items": {}
+        },
+        "forbidden_reveal": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "created_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t11-read-receipt.schema.json",
+  "title": "AINovel t11-read-receipt",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T11_模型能力执行包读回执与后置复核合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "task_id",
+    "object_id",
+    "expected_sha256",
+    "actual_sha256",
+    "range",
+    "facts_acknowledged",
+    "missing",
+    "result",
+    "at"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "object_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "actual_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "range": {
+      "type": "string",
+      "minLength": 1
+    },
+    "facts_acknowledged": {
+      "type": "array",
+      "items": {}
+    },
+    "missing": {
+      "type": "array",
+      "items": {}
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "match",
+        "mismatch",
+        "blocked"
+      ]
+    },
+    "at": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

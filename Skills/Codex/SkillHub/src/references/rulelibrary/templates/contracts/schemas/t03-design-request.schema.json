@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t03-design-request.schema.json",
+  "title": "AINovel t03-design-request",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T03_设计请求与作者闸门合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "request_id",
+    "project_id",
+    "design_level",
+    "base_objects",
+    "author_brief",
+    "weight_request",
+    "output_contract",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "design_level": {
+      "type": "string",
+      "enum": [
+        "mother_outline",
+        "volume_outline",
+        "detail_outline"
+      ]
+    },
+    "base_objects": {
+      "type": "array",
+      "items": {}
+    },
+    "author_brief": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction",
+        "must_keep",
+        "forbidden",
+        "open_questions"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "must_keep": {
+          "type": "array",
+          "items": {}
+        },
+        "forbidden": {
+          "type": "array",
+          "items": {}
+        },
+        "open_questions": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "weight_request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "library",
+        "genres",
+        "stage",
+        "max_features"
+      ],
+      "properties": {
+        "library": {
+          "type": "string",
+          "minLength": 1
+        },
+        "genres": {
+          "type": "array",
+          "items": {}
+        },
+        "stage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "max_features": {
+          "type": "integer"
+        }
+      }
+    },
+    "output_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required_sections",
+        "require_alternatives",
+        "require_tradeoffs"
+      ],
+      "properties": {
+        "required_sections": {
+          "type": "array",
+          "items": {}
+        },
+        "require_alternatives": {
+          "type": "boolean"
+        },
+        "require_tradeoffs": {
+          "type": "boolean"
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "ready",
+        "running",
+        "completed",
+        "invalidated"
+      ]
+    }
+  }
+}

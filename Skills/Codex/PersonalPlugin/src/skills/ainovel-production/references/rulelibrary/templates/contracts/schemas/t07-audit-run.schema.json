@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t07-audit-run.schema.json",
+  "title": "AINovel t07-audit-run",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T07_成稿规则核验修改统计合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "audit_run_id",
+    "object",
+    "pre_audit_copy",
+    "sequence",
+    "rules",
+    "weight_pack",
+    "counts",
+    "unresolved_count",
+    "final_candidate",
+    "result"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "audit_run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "id",
+        "input_path",
+        "input_sha256"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "W",
+            "VOLUME_CONTINUOUS",
+            "C",
+            "ARTICLE"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "pre_audit_copy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "read_only"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "read_only": {
+          "type": "boolean"
+        }
+      }
+    },
+    "sequence": {
+      "type": "array",
+      "items": {}
+    },
+    "rules": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {}
+    },
+    "weight_pack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mechanical_candidates",
+        "semantic_confirmed",
+        "actual_change_groups",
+        "retained_candidates",
+        "added_lines",
+        "deleted_lines",
+        "characters_before",
+        "characters_after"
+      ],
+      "properties": {
+        "mechanical_candidates": {
+          "type": "integer"
+        },
+        "semantic_confirmed": {
+          "type": "integer"
+        },
+        "actual_change_groups": {
+          "type": "integer"
+        },
+        "retained_candidates": {
+          "type": "integer"
+        },
+        "added_lines": {
+          "type": "integer"
+        },
+        "deleted_lines": {
+          "type": "integer"
+        },
+        "characters_before": {
+          "type": "integer"
+        },
+        "characters_after": {
+          "type": "integer"
+        }
+      }
+    },
+    "unresolved_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "final_candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "blocked",
+        "invalidated"
+      ]
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t16-author-delivery.schema.json",
+  "title": "AINovel t16-author-delivery",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T16_作者交付修改对照重读二次扶正与学习合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "delivery_id",
+    "project_id",
+    "volume_id",
+    "artifacts",
+    "audit_summary",
+    "prerequisites",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "delivery_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "volume_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pre_audit_volume",
+        "ai_verified_candidate",
+        "author_edit_copy",
+        "chapter_index",
+        "txt_export",
+        "coverage_card",
+        "source_map"
+      ],
+      "properties": {
+        "pre_audit_volume": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "read_only"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            },
+            "read_only": {
+              "type": "boolean"
+            }
+          }
+        },
+        "ai_verified_candidate": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "read_only"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            },
+            "read_only": {
+              "type": "boolean"
+            }
+          }
+        },
+        "author_edit_copy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "base_sha256",
+            "writable"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "base_sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            },
+            "writable": {
+              "type": "boolean"
+            }
+          }
+        },
+        "chapter_index": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            }
+          }
+        },
+        "txt_export": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            }
+          }
+        },
+        "coverage_card": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            }
+          }
+        },
+        "source_map": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[A-Fa-f0-9]{64}$"
+            }
+          }
+        }
+      }
+    },
+    "audit_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chapters",
+        "actual_change_groups",
+        "retained_candidates",
+        "unresolved_count"
+      ],
+      "properties": {
+        "chapters": {
+          "type": "integer"
+        },
+        "actual_change_groups": {
+          "type": "integer"
+        },
+        "retained_candidates": {
+          "type": "integer"
+        },
+        "unresolved_count": {
+          "type": "integer"
+        }
+      }
+    },
+    "prerequisites": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "all_c_valid",
+        "index_valid",
+        "txt_valid",
+        "sha_manifest_valid"
+      ],
+      "properties": {
+        "all_c_valid": {
+          "type": "boolean"
+        },
+        "index_valid": {
+          "type": "boolean"
+        },
+        "txt_valid": {
+          "type": "boolean"
+        },
+        "sha_manifest_valid": {
+          "type": "boolean"
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "blocked",
+        "ready_for_author",
+        "invalidated",
+        "completed"
+      ]
+    }
+  }
+}

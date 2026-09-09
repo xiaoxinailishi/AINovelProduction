@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: DESIGN-COMPETENCE-000001
+library: design
+version: 1.2.0
+status: accepted
+title: 分开职位关系知识与专长维度
+purpose:
+  problem: 把某领域突出或地位较高自动推成对其他领域和人物的全面替代
+  expected_effect: 待评测预期：人物可互补而不成为同一强者的替身，身份与行动能力在长篇中保持边界
+applicability:
+  stages:
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 群像组织或能力体系把职位关系知识专长混成单一排名
+  - 有授权行为但执行者的知识来源实践能力或请示撤换边界仍需核对
+  exclude_when:
+  - 当前任务所需权限知识来源与实践专长均已分别验证且未变化
+  - 本场不涉及任何跨维度推断或能力替代
+actions:
+  positive:
+  - 设计时分开身份关系、管辖权限、信息来源和当前可用专长；用同一具体任务检验各角色能做什么、不能做什么，再确定协作或分歧；正文通过行动差异显示，不要求读者记完整等级表，也不按职位赋予全知。
+  - 用工作物、下属行为和待决事项展示权力；让主角说明为何选此人、交出哪些职责以及自己因此能做什么。
+  forbidden:
+  - 用单一高低排名覆盖不同能力维度
+  - 让职位自动产生未知知识
+  - 把来源个案的专名数值或危险操作直接写成跨项目规则
+  overuse_guard:
+  - 不为平均戏份强迫人人第一，不将人物缩成职业槽；只用本作已确认的权限和能力体系，当前资格已经分别验证时正常执行，不重复列全表。
+  - 送礼亲缘恐惧和不受约束的执法权不能自然化为胜任证据；群众整齐服从或自恋笑点不替代真实反馈与责任。
+signals:
+  positive:
+  - 每项判断能指向具体资格知识或实践证据
+  - 不同人物保留不可替代贡献
+  risk_candidates:
+  - 最高职位总能解决一切
+  - 亲属关系被当作专业资格
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 职位、关系、知识和实践专长是不同维度，任何一项突出都不自动意味着全面胜任。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“分开职位关系知识与专长维度”用于对应任务。此前样例观察仅作参考：行政决定、专业判断和亲缘关系分开，已验证的小任务正常独立完成，未知成因不由身份填补。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: A9AE8BA652D14BA0E99BAD79599B79873EB46413E03A82DD90BCB2C4300681AF
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: A9AE8BA652D14BA0E99BAD79599B79873EB46413E03A82DD90BCB2C4300681AF
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

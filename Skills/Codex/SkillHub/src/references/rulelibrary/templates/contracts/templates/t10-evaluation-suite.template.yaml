@@ -1,0 +1,23 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T10_评测晋升与发布合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+suite_id: ''
+feature_ids: []
+baseline_pack:
+  id: ''
+  sha256: ''
+candidate_pack:
+  id: ''
+  sha256: ''
+model_profiles: []
+cases: []
+metrics:
+  semantic: []
+  mechanical: []
+results: []
+decision:
+  status: ''
+  evidence_class: ''
+  runtime_model_invoked: false
+  reviewer: ''
+  rationale: ''

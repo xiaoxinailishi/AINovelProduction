@@ -1,0 +1,36 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T05_场景章节与卷交接合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+handoff_id: ''
+level: ''
+from:
+  object_id: ''
+  path: ''
+  sha256: ''
+to:
+  object_id: ''
+  expected_entry_sha256: null
+original_text_anchors: []
+final_state:
+  time: ''
+  location: ''
+  pov: ''
+  characters: []
+  objects_resources: []
+knowledge_ledger_delta:
+  revealed_facts: []
+  private_facts: []
+  mistaken_beliefs: []
+unresolved:
+  actions: []
+  questions: []
+  conflicts: []
+  promises: []
+  foreshadowing: []
+next_object_contract:
+  must_continue: []
+  must_not_assume: []
+  may_delay: []
+  forbidden_reveal: []
+created_by: main_writer_ai
+created_at: ''

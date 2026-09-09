@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.ainovel.invalid/schemas/product-pack.schema.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "pack_id",
+    "product_id",
+    "library",
+    "features",
+    "compiled_at",
+    "source_manifest_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "pack_id": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "library": {
+      "type": "string"
+    },
+    "features": {
+      "type": "array"
+    },
+    "compiled_at": {
+      "type": "string"
+    },
+    "source_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[A-F0-9]{64}$"
+    },
+    "preset": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

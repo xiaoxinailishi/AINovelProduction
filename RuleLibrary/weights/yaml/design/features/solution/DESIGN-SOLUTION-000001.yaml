@@ -1,0 +1,81 @@
+schema_version: '1.0'
+id: DESIGN-SOLUTION-000001
+library: design
+version: 1.2.0
+status: accepted
+title: 分开识别方法与处置能力
+purpose:
+  problem: 查明对象来历或解除方法后，能力资源和执行资格门槛被自动清除。
+  expected_effect: 知识进展能积累并参与下一选择，实际处置仍受已建立条件约束，不因找到答案就跳过执行，也不凭空新增门槛。
+applicability:
+  stages:
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 对象识别或方法知识与执行能力资源资格是分别取得的条件，当前至少一项仍缺或容易被另一项代替
+  exclude_when:
+  - 项目已确立知识本身就是充分条件且本案满足该规则
+  - 当前方法与全部执行条件均已分别验证且无新变化
+actions:
+  positive:
+  - 分别标明方法从何获得、谁具备执行能力及当前尚缺哪项；获得一项时只更新该项，让人物按已有信息选择补足、协作或撤退；出口不得把发现方法直接记为完成解除。
+  - 分开已经知道什么与已经具备什么办法；行动依赖本作成立的工具、关系或条件。若项目已验证知识或真名本身就是充分条件，则按既定条件生效，不另造障碍。
+  forbidden:
+  - 发现答案即自动解决尚缺执行条件的任务
+  - 能力增长自动补回失传信息
+  overuse_guard:
+  - 不对所有物品强制设置双门槛，不把完整条件表塞入正文；当前方法与执行条件均已满足就执行并结算。
+  - 不为拖长故事反复新增门槛；只有可追溯新事实才能改变原有条件，不照搬来源作品的具体力量体系和处置桥段。
+signals:
+  positive:
+  - 知识和执行条件分别登记
+  - 最终处置能指向所需资源资格或协作
+  risk_candidates:
+  - 调查完成瞬间障碍消失
+  - 解法没有执行主体
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.58
+  max_injections_per_task: 1
+evidence:
+  public_summary: 知道对象或方法与具备实际制服、修复、收回或解除能力是独立条件。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“分开识别方法与处置能力”用于对应任务。此前样例观察仅作参考：方法知识与设备资格分开，已足够的条件正常执行，急时撤离不等修复，迁移后权限保持。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 0BFA8F9DC17E6F014EF8917872F8CC43E5E235402F25655ACE3D76D327B316C3
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: 0BFA8F9DC17E6F014EF8917872F8CC43E5E235402F25655ACE3D76D327B316C3
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

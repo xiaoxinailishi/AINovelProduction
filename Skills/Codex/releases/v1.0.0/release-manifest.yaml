@@ -1,0 +1,45 @@
+schema_version: '1.0'
+release_id: ainovel-novel-codex-v1.0.0
+version: 1.0.0
+status: development_release_candidate
+built_at: '2026-09-08T12:29:05Z'
+time_policy: deterministic_product_source_epoch
+archive_count: 2
+archives:
+- filename: ainovel-production-codex-plugin-v1.0.0.zip
+  product_id: novel-production
+  artifact_type: codex-personal-plugin
+  target: Codex PersonalPlugin
+  source_root: NovelProduction/Skills/Codex/PersonalPlugin/src
+  source_tree_sha256: 629309A98BE5A539F190500CB8C52C9A42C3B7CC6B018ECCBDB9E88B988FCBD0
+  package_manifest_sha256: A91ADCAB12A9A620DC4143B60A4819101D9A05AC85C8AB7F97860939A9A787A2
+  archive_sha256: EBDB0BBAB5A492E00BCF8B6DDC4354D34CED5F354D60B7624949BFC8858069EB
+  archive_bytes: 409596
+  source_files: 212
+  archive_files: 213
+  source_bytes: 930064
+  root_policy: plugin-files-at-archive-root
+  directory_entries: 0
+  utf8_nfc: passed
+  path_and_privacy: passed
+  clean_extraction: passed
+  deterministic_rebuild: passed
+- filename: ainovel-production-skillhub-v1.0.0.zip
+  product_id: novel-production
+  artifact_type: codex-skillhub
+  target: Codex SkillHub
+  source_root: NovelProduction/Skills/Codex/SkillHub/src
+  source_tree_sha256: D729DC397F753B2E835EB72BB125B491C83242C751D8A76AA54AE594322FA0C3
+  package_manifest_sha256: 9B8BCB182A3555BDFFB3D897B51850ECFF5642B57D3770EA749C411B282DDF8F
+  archive_sha256: 7B25000B3EA16D9245721ED930E17A3065818FF4AC4BAFC70ACB35E7722A0F68
+  archive_bytes: 397596
+  source_files: 211
+  archive_files: 212
+  source_bytes: 928699
+  root_policy: skill-files-at-archive-root
+  directory_entries: 0
+  utf8_nfc: passed
+  path_and_privacy: passed
+  clean_extraction: passed
+  deterministic_rebuild: passed
+evidence_boundary: archives, manifests, hashes, path safety and clean extraction only; not runtime, model, semantic quality, author acceptance or formal release

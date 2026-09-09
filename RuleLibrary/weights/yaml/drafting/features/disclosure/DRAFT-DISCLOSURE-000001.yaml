@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: DRAFT-DISCLOSURE-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 从共同调节进入可撤回的脆弱披露
+purpose:
+  problem: 脆弱信息靠连续追问逼出，支持者抢先解释或立即用自己的秘密交换，披露者没有控制权
+  expected_effect: 待评测预期：大段前史成为当前关系发生的事件，亲密感来自可观察的安全与选择，而非作者宣布两人突然互信
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 人物长期处于威胁或控制关系中，彼此已有多次可见照护但尚未交换核心秘密；当下暂时安全，不存在必须优先 报警、撤离、急救或保护儿童的即时危险，披露者仍拥有停止和选择细节的能力
+  exclude_when:
+  - 强制取证场景不承诺亲密安全
+  - 信息已公开且不再脆弱
+actions:
+  positive:
+  - 当前安全且已存在照护关系时，先共同完成一个不以套取秘密为目的的低风险日常动作，让放松或自然笑声真实发生；没有这种反应也不强加。
+  - 支持者保持在场、不设置诱导问题，让持密者决定是否开始、说多少及何时停；沉默意味着此刻不推进披露，不推定同意也不宣布永久拒绝。
+  - 听完先确认听见与边界，接收者可选择补充自己的相关信息但不欠对等秘密；新认识若进入共同下一步，须保留替代、退出与风险检查，任一人撤回便重新安排。
+  forbidden:
+  - 把照护作为取密交换
+  - 强迫对等自曝
+  - 把沉默当继续许可
+  - 一次倾诉后信任永久化
+  - 当场仍有危险却先追求亲密披露
+  overuse_guard:
+  - 共同调节可以不发生披露，披露也可不互惠；一场交流不等于治愈，规则与评测回执不写进正文
+signals:
+  positive:
+  - 共同低风险行动与在场支持先于自主披露
+  - 持密者控制范围停顿且沉默被尊重
+  - 下一行动有真实可撤回选择
+  risk_candidates:
+  - 照护者连续逼问
+  - 无新关系选择只有抒情总结
+  - 撤回被当背叛
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 脆弱披露可从低风险共同调节开始，允许沉默和自主开启，并把新信任落成可撤回的共同选择。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“从共同调节进入可撤回的脆弱披露”用于对应任务。此前样例观察仅作参考：许可可撤回且真实改变整理范围，日常照料不交换秘密，公开核实和极地同事协作均保持边界。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: DF86B4B7A58B44E16E8622E9172AF4F203888999E063A826B9B0C5AB5C36FE1E
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: DF86B4B7A58B44E16E8622E9172AF4F203888999E063A826B9B0C5AB5C36FE1E
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

@@ -1,0 +1,35 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T14_运行快照依赖失效恢复与Outbox合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+run_id: ''
+task_type: ''
+object:
+  type: ''
+  id: ''
+  input_sha256: ''
+dependencies:
+  author_decisions: []
+  truth_objects: []
+  source_texts: []
+rules_snapshot:
+  manifest_sha256: ''
+  rules: []
+weight_packs: []
+model_profile:
+  id: ''
+  sha256: ''
+execution_pack:
+  id: ''
+  sha256: ''
+runtime_binding:
+  id: ''
+  sha256: ''
+  mode: ''
+call_intent:
+  id: ''
+  request_fingerprint: ''
+output_contract:
+  schema: ''
+  version: ''
+created_at: ''
+status: ''

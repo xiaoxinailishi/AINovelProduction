@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t12-article-assembly.schema.json",
+  "title": "AINovel t12-article-assembly",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T12_五万字文章优化项目分段合成与全文核验合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "assembly_id",
+    "source_sha256",
+    "segment_outputs",
+    "candidate_path",
+    "candidate_sha256",
+    "seam_checks",
+    "full_read",
+    "author_decision"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "assembly_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "segment_outputs": {
+      "type": "array",
+      "items": {}
+    },
+    "candidate_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "candidate_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "seam_checks": {
+      "type": "array",
+      "items": {}
+    },
+    "full_read": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title_to_last_character",
+        "pronouns",
+        "terminology",
+        "continuity",
+        "repetition_and_clustering",
+        "voice",
+        "unresolved_count"
+      ],
+      "properties": {
+        "title_to_last_character": {
+          "type": "boolean"
+        },
+        "pronouns": {
+          "type": "string",
+          "minLength": 1
+        },
+        "terminology": {
+          "type": "string",
+          "minLength": 1
+        },
+        "continuity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repetition_and_clustering": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unresolved_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "author_decision": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T17_模型运行路由调用尝试与Codex_app-server合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+run_id: ''
+execution_pack:
+  id: ''
+  sha256: ''
+runtime_profile:
+  id: ''
+  sha256: ''
+runtime_mode: ''
+provider:
+  id: ''
+  model_id: ''
+  capability_profile_sha256: ''
+transport: ''
+process:
+  instance_id: ''
+  pid_hash: ''
+agent:
+  thread_id: ''
+  turn_id: ''
+  thread_scope: ''
+formal_write_policy: ''
+created_at: ''
+binding_sha256: ''

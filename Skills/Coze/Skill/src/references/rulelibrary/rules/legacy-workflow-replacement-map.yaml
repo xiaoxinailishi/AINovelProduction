@@ -1,0 +1,23 @@
+schema_version: '1.0'
+map_id: LEGACY-WORKFLOW-REPLACEMENT-MAP
+status: active
+policy:
+  legacy_files_required: false
+  rule: 旧11/17/19/20文件名仅作迁移别名；新项目和安装包必须读取下列现行资产，不得因缺少旧文件名而阻断，也不得只删链接后声称承接完成。
+replacements:
+- legacy_path: 00_项目入口/11_逐卷章纲正文工作流与验收.md
+  responsibility: 逐卷阶段、输入输出、作者闸门与恢复顺序
+  current_assets: [flow/phase-map.yaml, flow/README.md, rules/current/13_AI执行编排作者介入与运行恢复规则.md, templates/writing/07_当前卷执行入口模板.md]
+  acceptance: [phase-map每阶段具备phase_id、rules、contracts和author_gate, W写后链明确为08→15→预检→PZ2→SHA→周易→下游]
+- legacy_path: 00_项目入口/17_正文防复发错误与机械人工审计清单.md
+  responsibility: 写前预防、机械候选、语义判定与失效回退
+  current_assets: [rules/current/08_语言去AI腔与动态标题规则.md, rules/current/12_正文可读性人物声纹与世界内语言校验.md, rules/current/14_正文成稿后程序判断式中文专项核验规则.md, rules/current/15_中文口语语用与信息动作顺序校验规则.md, templates/audit/00_句子触发规则代码表.md, templates/audit/03_全规则覆盖与章卷核验卡模板.md, templates/audit/16_程序判断式中文三阶段专项核验模板.md, templates/audit/17_中文口语语用与信息动作顺序核验记录模板.md]
+  acceptance: [机械候选不得代填语义通过, 15和14只登记并退回08不直接改文]
+- legacy_path: 00_项目入口/19_逐句核验与卷终复核硬规则.md
+  responsibility: W/C逐句核验、全卷连续性与卷终交付
+  current_assets: [templates/audit/01_工作单元逐句核验表模板.md, templates/audit/02_正式章逐句核验表模板.md, templates/audit/04_全卷连续性与规则总核验表模板.md, templates/audit/08_卷终交付核验卡模板.md, rules/current/09_版本存证TXT与索引同步规则.md]
+  acceptance: [W和C分别生成证据且C不得继承W通过, 作者改前改后和可选润色候选身份分开]
+- legacy_path: 00_项目入口/20_全卷正文生产流程图与文档核验卡执行手册.md
+  responsibility: 全流程阶段表、每阶段必读输入、输出证据与失效链
+  current_assets: [flow/phase-map.yaml, rules/governance/responsibility-matrix.yaml, rules/governance/relations.yaml, templates/audit/README_核验模板索引.md, templates/audit/03_全规则覆盖与章卷核验卡模板.md]
+  acceptance: [phase-map阶段与覆盖卡阶段逐项对应, current_text失效从RULE-08重新起跑, PZ3退回改W后重做W链全卷连续稿连续性与PZ3]

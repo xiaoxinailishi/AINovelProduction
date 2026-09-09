@@ -1,0 +1,13 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T15_W与C及全卷组装连续性覆盖来源合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+assembly_id: ''
+volume_id: ''
+source_ws: []
+five_w_reviews: []
+order_validation: ''
+continuous_manuscript:
+  path: ''
+  sha256: ''
+  character_count: 0
+status: ''

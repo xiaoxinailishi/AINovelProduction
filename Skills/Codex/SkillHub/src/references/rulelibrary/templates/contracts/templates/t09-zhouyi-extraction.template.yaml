@@ -1,0 +1,28 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T09_周易全文提取与三库映射合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+extraction_id: ''
+source:
+  source_id: ''
+  sha256: ''
+  unit: ''
+  location: ''
+reading_status:
+  context_read: false
+  old_rule_consulted_before_extraction: false
+concept:
+  original_summary: ''
+  relation_or_change: ''
+  precondition: ''
+  limit: ''
+modern_narrative_translation:
+  design_candidate: ''
+  drafting_candidate: ''
+  audit_candidate: ''
+misuse_risks: []
+counterexamples: []
+candidate_ids: []
+analyst:
+  model: ''
+  task_id: ''
+  at: ''

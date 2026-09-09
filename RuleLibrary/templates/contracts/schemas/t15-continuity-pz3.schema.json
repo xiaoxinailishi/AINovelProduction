@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t15-continuity-pz3.schema.json",
+  "title": "AINovel t15-continuity-pz3",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T15_W与C及全卷组装连续性覆盖来源合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "check_id",
+    "input_sha256",
+    "dimensions",
+    "pz3",
+    "downstream_result"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "check_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "time",
+        "location_presence",
+        "body_resources",
+        "knowledge_belief",
+        "relationships",
+        "objects_institutions",
+        "promises_foreshadowing"
+      ],
+      "properties": {
+        "time": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "issues"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "minLength": 1
+            },
+            "issues": {
+              "type": "array",
+              "items": {}
+            }
+          }
+        },
+        "location_presence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "issues"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "minLength": 1
+            },
+            "issues": {
+              "type": "array",
+              "items": {}
+            }
+          }
+        },
+        "body_resources": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "issues"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "minLength": 1
+            },
+            "issues": {
+              "type": "array",
+              "items": {}
+            }
+          }
+        },
+        "knowledge_belief": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "issues"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "minLength": 1
+            },
+            "issues": {
+              "type": "array",
+              "items": {}
+            }
+          }
+        },
+        "relationships": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "issues"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "minLength": 1
+            },
+            "issues": {
+              "type": "array",
+              "items": {}
+            }
+          }
+        },
+        "objects_institutions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "issues"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "minLength": 1
+            },
+            "issues": {
+              "type": "array",
+              "items": {}
+            }
+          }
+        },
+        "promises_foreshadowing": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "result",
+            "issues"
+          ],
+          "properties": {
+            "result": {
+              "type": "string",
+              "minLength": 1
+            },
+            "issues": {
+              "type": "array",
+              "items": {}
+            }
+          }
+        }
+      }
+    },
+    "pz3": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rule_14_sha256",
+        "clusters",
+        "retained",
+        "unresolved_count",
+        "output_sha256"
+      ],
+      "properties": {
+        "rule_14_sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "clusters": {
+          "type": "array",
+          "items": {}
+        },
+        "retained": {
+          "type": "array",
+          "items": {}
+        },
+        "unresolved_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "output_sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "downstream_result": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ]
+    }
+  }
+}

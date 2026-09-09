@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t17-runtime-event.schema.json",
+  "title": "AINovel t17-runtime-event",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T17_模型运行路由调用尝试与Codex_app-server合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "run_id",
+    "call_id",
+    "attempt_no",
+    "sequence",
+    "runtime_mode",
+    "source_event_type",
+    "canonical_event_type",
+    "summary",
+    "usage",
+    "created_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "call_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attempt_no": {
+      "type": "integer"
+    },
+    "sequence": {
+      "type": "integer"
+    },
+    "runtime_mode": {
+      "type": "string",
+      "enum": [
+        "DIRECT_PROVIDER",
+        "CODEX_APP_SERVER"
+      ]
+    },
+    "source_event_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_event_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {}
+    },
+    "usage": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {}
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    }
+  }
+}
