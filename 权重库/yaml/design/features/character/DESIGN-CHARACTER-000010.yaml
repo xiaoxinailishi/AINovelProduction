@@ -1,0 +1,81 @@
+schema_version: '1.0'
+id: DESIGN-CHARACTER-000010
+library: design
+version: 1.0.2
+status: accepted
+title: 为共享载体的多主体维护换控状态
+purpose:
+  problem: 共享同一载体的主体只按强弱区分，换控后自动获得全知且身体关系责任无残留
+  expected_effect: 待评测预期：多主体冲突可回查，换控持续约束行动，不退化为随时救场的万能灵魂设定
+applicability:
+  stages:
+  - character_design
+  - system_design
+  - continuity_update
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 项目明确包含附身、共享身体、多重意识、寄存灵魂或人机协同控制，且主体冲突持续影响人物选择；不用于解释现实心理、脑损伤、精神健康或所谓灵感来源
+  exclude_when:
+  - 单一主体只有情绪状态变化
+  - 多主体不共享任何行动载体
+actions:
+  positive:
+  - 建立“主体—信息入口—载体权限—可用能力—抑制条件—移交触发—退出或恢复—责任”矩阵；逐场标记当前控制者及其他主体能否感知、说话或否决；先以低风险任务验证权限差分，换控时写出触发、即时成本和残留；涉及他者身体时登记知情、拒绝、撤回、紧急例外和事后责任，并同步更新身份与关系状态
+  forbidden:
+  - 换控即获得作者知识
+  - 忽略载体依赖和抑制关系
+  overuse_guard:
+  - 矩阵过密会把人物写成系统表；不能用高等灵性抹杀原主体、把心理困境污名化为邪恶意识， 或将来源的元神、识神、脑信息能量和修炼说法当现实知识
+signals:
+  positive:
+  - 来源信息入口控制功能抑制移交触发和残留分别记录
+  - 换控有信号并改变选项
+  risk_candidates:
+  - 主体只有口吻差异
+  - 每次换控重置身体与责任
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 共享载体的多主体须分开来源、信息入口、控制功能、抑制与移交后的状态残留。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 沿用已完成的本卡机制审读，保留“为共享载体的多主体维护换控状态”用于对应任务。此前样例观察仅作参考：六类的移交同意、控制功能和非全知感知有实际作用，既有残留不随意清零；概括用词已在盲审阶段作为非阻断备注。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 4EA7F310068B5511CBA412A36F085280EB2D2D2951381239331EB8C56DA9BEE1
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 4EA7F310068B5511CBA412A36F085280EB2D2D2951381239331EB8C56DA9BEE1
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

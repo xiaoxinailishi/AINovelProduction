@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/evaluation-run.schema.json",
+  "title": "AINovel evaluation-run",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T10_评测晋升与发布合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "evaluation_run_id",
+    "suite",
+    "feature_versions",
+    "model_profile",
+    "case_results",
+    "token_usage",
+    "started_at",
+    "completed_at",
+    "result",
+    "reviewer_rationale"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "evaluation_run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "suite": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "feature_versions": {
+      "type": "array",
+      "items": {}
+    },
+    "model_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      }
+    },
+    "case_results": {
+      "type": "array",
+      "items": {}
+    },
+    "token_usage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "input",
+        "output"
+      ],
+      "properties": {
+        "input": {
+          "type": "integer"
+        },
+        "output": {
+          "type": "integer"
+        }
+      }
+    },
+    "started_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "completed_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "pass",
+        "fail",
+        "blocked"
+      ]
+    },
+    "reviewer_rationale": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

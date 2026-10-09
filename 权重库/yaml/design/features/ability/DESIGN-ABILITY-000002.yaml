@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: DESIGN-ABILITY-000002
+library: design
+version: 1.0.2
+status: accepted
+title: 分开拥有召唤控制与服从状态
+purpose:
+  problem: 拥有或召唤能力被自动等同于稳定控制，对象意志和压力泄漏不产生风险
+  expected_effect: 待评测预期：情绪与行动产生可见联系，能力变化有来由而非作者随时加减；待评测预期：协作关系能产生实际选择，外援不是随叫随到的万能按钮
+applicability:
+  stages:
+  - ability_design
+  - character_design
+  - system_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 项目已确认某种能力的控制条件会受特定压力影响，当前场景满足相应触发条件
+  - 场景借助外部生物、盟友或具有意志的协作者，效果依赖对方后续行动
+  exclude_when:
+  - 能力合同已明确无独立对象且绝对可控
+  - 偶发失控不进入持续机制
+actions:
+  positive:
+  - 写中读取当前控制状态与已经建立的触发边界，用具体异常及人物应对体现影响；后续场景保留异常造成的实际变化；不能为了转折临时发明失控，也不能把情绪强弱直接当万能力量等级
+  - 写前区分到场条件、既有约定和控制边界；写中根据对象的目标与约束决定配合、拒绝或偏离；出口同时结算行动结果和仍在场的协作者，不能成功召来后把其当没有意志的工具，也不能控制失效后将其凭空删除
+  forbidden:
+  - 召唤即默认服从
+  - 失控只在作者需要时发生
+  overuse_guard:
+  - 不让每次情绪起伏都触发灾难，不把现实焦虑者描写成天然危险；不传播仪式、血祭或伤害方法
+  - 不强迫每次召唤都背叛；已确认可靠的契约应有稳定作用，具体种类和作品名称不复制
+signals:
+  positive:
+  - 拥有调用控制和对象意愿分别记录
+  - 压力或恶意通过已建立机制改变环境
+  risk_candidates:
+  - 控制从不失败
+  - 对象没有任何自主条件
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.58
+  max_injections_per_task: 1
+evidence:
+  public_summary: 能力的拥有、召唤、稳定控制和对象服从是不同状态，须分别验证。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 保留拥有、到场、控制与对象意志的差分机制。旧样例的标线、柜门和签章错误属于该次事实遵循问题，不据此删除能力设计方法；本版按已设世界条件使用。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 8F8B601C4B4BEBF3B6DFAF8409A92BE11A1E6056213AF79A8BA539E467007327
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: fail
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 8F8B601C4B4BEBF3B6DFAF8409A92BE11A1E6056213AF79A8BA539E467007327
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

@@ -1,0 +1,81 @@
+schema_version: '1.0'
+id: DESIGN-OPENING-000004
+library: design
+version: 1.0.2
+status: accepted
+title: 按核心变化选择叙事起点
+purpose:
+  problem: 叙事被迫从人物或世界最早阶段开始，导致长期铺垫却未进入核心变化
+  expected_effect: 待评测预期：开头聚焦真正要讲的故事，同时维持既有经历的可信度
+applicability:
+  stages:
+  - opening_design
+  - premise_design
+  - timeline_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 设计母纲或审查开头时，要决定从哪个阶段进入人物和世界
+  exclude_when:
+  - 最早阶段本身就是不可替代变化
+  - 线性成长的每阶段均承担核心因果
+actions:
+  positive:
+  - 根据本书承诺选择入口，提供理解当前目标所需的身份、能力和关系；较早经历只在影响当前选择时补充；不因缺少从零训练的章节就判为成长缺失，也不因从高阶开始就允许人物无来源地增加所有能力
+  forbidden:
+  - 只因惯例从童年或低阶开始
+  - 跳到高阶却省略必要理解锚点
+  overuse_guard:
+  - 不以作品名单证明哪种入口必然成功，不强迫省略作者有意展开的早期故事；被省略的历史不能与后文有效设定冲突
+signals:
+  positive:
+  - 起点尽早进入核心承诺且保留理解所需基线
+  - 前史可按后续需要调用
+  risk_candidates:
+  - 开篇长期无选择变化
+  - 起点选择只为炫耀
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 叙事起点不必等于最早经历，应选择最能启动核心变化且仍可理解的位置。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 沿用已完成的本卡机制审读，保留“按核心变化选择叙事起点”用于对应任务。此前样例观察仅作参考：入口由核心承诺决定，已定训练资格和老年旅程不丢；童年本是主题时保留，不用灾难或天赋救场。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 1F446F4354AA900578B5F78E34CA8B5AAA5E4B0775D38E433FCA0DB06C422EB4
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 1F446F4354AA900578B5F78E34CA8B5AAA5E4B0775D38E433FCA0DB06C422EB4
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

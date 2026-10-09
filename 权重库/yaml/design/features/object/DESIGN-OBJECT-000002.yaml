@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: DESIGN-OBJECT-000002
+library: design
+version: 1.3.1
+status: accepted
+title: 让遗物价值在竞争解释中显影
+purpose:
+  problem: 含混物件由单一权威直接定值，或竞争解释无证据成本地无限延伸，权利与制度决定因此失去依据。
+  expected_effect: 多方解释都有可查迹象与利益位置，有限验证能改变权利判断而不抹去此前误判的真实成本。
+applicability:
+  stages:
+  - object_design
+  - mystery_design
+  - institution_design
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 同一物件有至少两种可由迹象支持的解释，各解释会改变某方权利资源或关系
+  exclude_when:
+  - 物件用途和权属已经公开稳定且无争议
+  - 物件不影响任何权利资源关系
+actions:
+  positive:
+  - 从可见迹象建立竞争解释和各自缺口，区分持物者、知情者、认领者以及每种解释的得失位置。
+  - 让保管、查验、使用、传播或归属中的一项具体行动使解释发生碰撞；人物可协商、隐瞒、抢夺或拒绝，但这些行为须来自本作动机与条件，不能因持有物件就由旁白赋予一切权利。
+  - 用新痕迹、比对、他人反应或行动后果支持或削弱相应解释；人物可以误信，叙述层不因此自动认证。保留错误决定造成的关系与制度后果；没有新作用时停止追加解释。
+  forbidden:
+  - 高等级名称或单方解释自动成为世界真值
+  - 强制每个主角都撒谎或每个专家都犯错
+  - 新解释自动抹除旧决定造成的成本
+  overuse_guard:
+  - 普通定位工具不强造争夺；权属不明可以正是故事问题，不要求先完成许可手续才允许写冲突。
+signals:
+  positive:
+  - 解释证据受益者和制度后果能逐项对应
+  - 有限核验实际影响判断且保留异议成本与停止边界
+  risk_candidates:
+  - 误判没有成本
+  - 新解释抹除旧制度后果
+  - 无新证据仍把普通工具神秘化
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 含混遗物的价值与身份应由规则异常、争夺成本和多方证据逐步显影，并让不同解释产生制度后果。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 已保留遗物多方解释、利益位置和后果，允许剧情中的隐瞒、抢夺或拒绝；去掉全部取用必须事先获准的额外限制，不把实物占有自动认证为全部权利。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 0CDC08363D09DA8CCA3E02CD9BB6F56CBDC55136B7629A140C9FDF2B61BE2916
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.3.0
+      reviewed_candidate_sha256: 6139F763EC26C704BD821A029439D9013BA2535C4E3806BE2BEC4C9706FEBBFE
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

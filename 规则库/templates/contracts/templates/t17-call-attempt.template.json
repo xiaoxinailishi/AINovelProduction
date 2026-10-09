@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "record_type": "CALL_ATTEMPT",
+  "call_id": "",
+  "attempt_no": 0,
+  "provider_request_id": "",
+  "thread_id": "",
+  "turn_id": "",
+  "status": "",
+  "received_event_count": 0,
+  "known_usage": {},
+  "billing_status": "",
+  "started_at": "",
+  "ended_at": "",
+  "error_class": "",
+  "retry_decision": ""
+}

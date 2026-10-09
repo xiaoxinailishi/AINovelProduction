@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "change_id": "",
+  "audit_run_id": "",
+  "rule_id": "",
+  "location": {
+    "start_line": 0,
+    "end_line": 0
+  },
+  "candidate_type": "",
+  "semantic_judgment": "",
+  "action": "",
+  "before_sha256": "",
+  "after_sha256": "",
+  "reason": "",
+  "group_key": "",
+  "model": "",
+  "at": ""
+}

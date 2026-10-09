@@ -1,0 +1,80 @@
+schema_version: '1.0'
+id: AUDIT-PADDING-000001
+library: audit
+version: 1.0.2
+status: accepted
+title: 以无状态变化识别叙事注水
+purpose:
+  problem: 文本体积增加却不改变目标选择关系信息空间资源或情绪状态
+  expected_effect: 正文更紧实但不被压成摘要，人物的必要犹豫和语言习惯仍能留下
+applicability:
+  stages:
+  - post_draft_audit
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - W写中停检、W成稿专项、整卷聚集核验或五万字文章优化
+  exclude_when:
+  - 重复产生节奏仪式或记忆效应且可见
+  - 静止本身是明确代价
+actions:
+  positive:
+  - 标记高相似、循环和低变化区，核对目标、选择、关系、信息、空间、资源、情绪及节奏功能后给出候选压缩建议
+  - 输出必须包含具体文本位置、可回查证据、影响层级、置信边界和明确退回目标；只给修复候选，不直接改文
+  forbidden:
+  - 审计器直接改写正文、补造事实、替作者作内容裁决或宣布通过
+  - 复述可执行的伤害、规避、操控或违法步骤
+  overuse_guard:
+  - 只核作品和项目已经承诺的范围；证据不足标待核，不用来源个案替代项目真值
+  - 把每句都要求推进情节会摧毁氛围、关系和余韵；状态变化包括细微理解与情感位置
+signals:
+  positive:
+  - 能围绕“以无状态变化识别叙事注水”给出正文位置、证据链、影响层级和退回目标
+  - 明确区分文本事实、人物推断、未知和作者裁决权限
+  risk_candidates:
+  - 只有结论或评分，没有可回查证据
+  - 审计器直接执行修改，或以来源个案替代项目事实
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 注水的核心证据是文本增加而人物目标、选择、关系、信息、空间、资源或情绪均不变化。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - text_audit
+    rationale: 沿用已完成的本卡机制审读，保留“以无状态变化识别叙事注水”用于对应任务。此前样例观察仅作参考：六类均能定位实际状态增量并保留仪式情感和审计建议权限，原匿名双方的建议精度备注不构成阻断。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 7FC0A315ADFF1F67600708684E8AC46D1CCF6D6A332D8AC8D7DE3FC742A1F001
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 7FC0A315ADFF1F67600708684E8AC46D1CCF6D6A332D8AC8D7DE3FC742A1F001
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

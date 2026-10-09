@@ -1,0 +1,19 @@
+schema_version: '1.0'
+manifest_id: NOVEL-PRODUCTION-COMPILED-MANIFEST
+version: 1.0.0-dev
+compiled_at: '2026-09-08T12:29:05Z'
+time_policy: deterministic_source_epoch
+source_manifest_sha256: 10EB0E65AFBDE4DFDB9627D25E8A4DDF5CE27B7AE60C8BEE5D8D433CCB2847A2
+formal_statuses:
+- accepted
+- stable
+feature_counts:
+  design: 34
+  drafting: 20
+  audit: 1
+feature_total: 55
+outputs:
+- weights/compiled/design.jsonl
+- weights/compiled/drafting.jsonl
+- weights/compiled/audit.jsonl
+- weights/compiled/product-pack.jsonl

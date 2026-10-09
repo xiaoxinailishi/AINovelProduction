@@ -1,0 +1,42 @@
+schema_version: '1.0'
+product_id: novel-production
+version: 1.0.0-dev
+status: development_snapshot
+built_at: '2026-09-08T12:29:05Z'
+time_policy: deterministic_source_epoch
+builder: BuildAndRelease/scripts/Build-ProductRuleLibrary.ps1
+suite_version: 1.0.0-dev
+weights_version: 1.0.0
+shared_core_version: 1.0.0-dev
+source_manifest_sha256: 10EB0E65AFBDE4DFDB9627D25E8A4DDF5CE27B7AE60C8BEE5D8D433CCB2847A2
+compatibility:
+  required_contract_families:
+  - T03
+  - T04
+  - T05
+  - T06
+  - T07
+  - T08
+  - T09
+  - T10
+  - T11
+  - T12
+  - T13
+  - T14
+  - T15
+  - T16
+  - T17
+  minimum_runtime_capabilities:
+  - utf8_and_unicode_nfc
+  - sha256
+  - yaml_json_jsonl
+  - atomic_file_or_directory_replace
+  - author_gate_state
+  - invalidation_and_resume
+edit_policy: GENERATED_READ_ONLY
+candidate_selection:
+  path: candidate-workspace-selection.yaml
+  sha256: 209F3358F646FB6F539A53BE7877131C02B26DDB3712939B860C6DBD964D38DA
+  workspace_id: RC-LIGHT-20260908-01
+  identity: review_candidate
+  publish_status: not_published

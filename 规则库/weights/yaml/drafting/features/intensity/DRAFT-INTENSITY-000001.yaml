@@ -1,0 +1,81 @@
+schema_version: '1.0'
+id: DRAFT-INTENSITY-000001
+library: drafting
+version: 1.2.1
+status: accepted
+title: 用低强度基线与重点升强组织语言
+purpose:
+  problem: 全篇持续华丽或高音量，真正的状态、关系或理解转折失去语言对比
+  expected_effect: 关键句因前后语言差值获得力度，故事仍清楚推进，读者不会被持续炫技磨钝
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 正文修辞密度过高而推进变慢，或全文过于平直，使真正转折与普通信息没有语言差值
+  exclude_when:
+  - 诗性文本已明确以持续高密度为形式合同
+  - 极短高潮段没有建立基线空间
+actions:
+  positive:
+  - 先让主体动作和场景位置清楚，再在作品需要的情绪、理解、关系或事件重点处，选择符合POV语域的节奏、句式、意象或词义反差，使前后语言强度有层次。
+  - 朗读并试删重点句，比较清晰度、声线、情感、意象与节奏是否受损；确属空泛堆砌才降级。需要突出重点时压低相邻非关键处，不因剧情事实未变就删除文学表达。
+  forbidden:
+  - 以更大形容词替代具体表达
+  - 无视作者已选风格，机械要求每句升强或全篇降调
+  - 把检查步骤和规则清单写进正文
+  overuse_guard:
+  - 直白、安静与持续诗性均可成立；本机制只提供强度对比方法，不规定一段只能一个高点，也不要求每个意象推动事件。
+signals:
+  positive:
+  - 重点与普通信息有可感语言差值
+  - 表达符合人物声线并服务清晰度情感意象或节奏
+  risk_candidates:
+  - 删去修辞后各项阅读体验均无损且只减少堆砌
+  - 最高强度过早耗尽或相邻句无意争抢重点
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 语言以清晰低强度为基线，只在有因果的状态、关系或理解转折处单点升强。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 已保留语言强度对比与朗读删除测试，改为比较声线、情感、意象和节奏，不再按人物选择或剧情未变就降低文学表达；适用于全文润色的重点调整。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 7C53AFF771F5D3DE4C89AE9507AC3006C5BD63DAD6560C71121A3FAE587B6906
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: CDB75E5B47E83606C577975685E0FD6EC7360821B2904EC096A15A25B46DCAA1
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

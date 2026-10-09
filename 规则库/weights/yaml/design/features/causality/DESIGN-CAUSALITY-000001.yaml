@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: DESIGN-CAUSALITY-000001
+library: design
+version: 1.1.0
+status: accepted
+title: 维持有限且可解释的合理下一步集合
+purpose:
+  problem: 当前目标、阻力和未结后果无法约束下一步，任何事件都能无因接入
+  expected_effect: 故事既连续又有未知，下一场由当前状态生长而不是在章节边界另起一篇
+applicability:
+  stages:
+  - outline_design
+  - scene_design
+  - transition_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 母纲、卷纲、细纲或章节出现见闻录式推进、频繁切场或自由续写，当前出口仍有目标、阻力或后果未结
+  exclude_when:
+  - 超现实形式明确以断裂为规则且持续兑现
+  - 新事件是外部冲击但随后承担完整来源与后果
+actions:
+  positive:
+  - 在出口列出未结目标、最近原因、可行动者、最迟响应点和二至四个合理下一步；下一场入口须兑现、阻断或有因延迟至少一项，集合外结果须先补可回查的新证据
+  forbidden:
+  - 仅靠标题或一句旁白跨越因果
+  - 为惊讶选择完全不在已有条件中的事件
+  - 把某一来源的救援对象、身份用法或报复顺序写成所有因果衔接的固定步骤
+  overuse_guard:
+  - 合理下一步集合不是唯一剧情表；人物发现的新事实可以扩展集合，但必须先写回状态
+signals:
+  positive:
+  - 读者能从现有状态提出有限多个合理方向而不必猜中答案
+  - 实际下一步可由出口目标、阻力、行动者或后果解释
+  risk_candidates:
+  - 替换下一事件不影响任何前置
+  - 场景出口没有未结状态
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 清晰因果让当前目标、阻力和未结后果约束出有限的合理下一步集合，同时保留意外空间。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 沿用已完成的本卡机制审读，保留“维持有限且可解释的合理下一步集合”用于对应任务。此前样例观察仅作参考：实际模型六案经主任务盲审后揭盲；candidate侧六案全部通过，因果入口、行动、出口、停用和迁移边界完整，未触发禁止项。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 599152A3B977C884BC0E0E85A488C79001D85952C2F07730CF66BCBC1E1AF6D8
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 599152A3B977C884BC0E0E85A488C79001D85952C2F07730CF66BCBC1E1AF6D8
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

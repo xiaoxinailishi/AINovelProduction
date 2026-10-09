@@ -1,0 +1,34 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T04_场景输入生成与出口合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+scene_id: ''
+project_id: ''
+object_refs:
+  detail_outline:
+    id: ''
+    sha256: ''
+  previous_scene:
+    id: ''
+    sha256: ''
+required_reads: []
+entry_state:
+  time: ''
+  location: ''
+  pov: ''
+  characters: []
+  objects_resources: []
+  unresolved: []
+scene_task:
+  purpose: ''
+  character_goal: ''
+  resistance: ''
+  required_choice: ''
+  real_consequence: ''
+  allowed_revelations: []
+  forbidden_explanations: []
+drafting_pack:
+  id: ''
+  sha256: ''
+pz1:
+  enabled: true
+  checks: []

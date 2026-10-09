@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: DRAFT-WORLDBUILD-000001
+library: drafting
+version: 1.2.0
+status: accepted
+title: 让世界信息随当前行动需要分批显露
+purpose:
+  problem: 世界设定一次列完名词等级，披露没有来源也不服务人物当前选择
+  expected_effect: 信息容易吸收且有发现过程，人物不会充当百科播报员；读者在行动中建立世界模型，既不被名词压垮，也保有发现感
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 场景需要引入世界规则、职业知识、历史背景或新地点信息
+  - 正文出现设定表、百科段落或一口气引入大量新名词
+  exclude_when:
+  - 独立设定文档而非正文
+  - 角色正在有任务地查阅完整目录
+actions:
+  positive:
+  - 先定位人物眼前需求与已知来源，只释放理解本次选择所需的最小充分信息组；同一次决定不可缺的条件必须一起给齐，不能用每次一条的数量限制扣留必要信息。关键事实未获上游确认则保留未知或退回设计，不在正文创造真值。
+  - 让物件交易标识服务或访问阻力提供首次证据，人物据有限经验理解或误解，再以预算路线准备或关系选择回应；官方说法民间记忆与可证事实分开。
+  - 场后分别保留已显露、人物已知、读者可推和仍隐藏状态；新反馈才更新下一层，安全契约和当前决策所必需信息及时讲清，不能为悬念隐去。
+  forbidden:
+  - 百科段暂停行动
+  - POV无来源知道陌生事实
+  - 读者已见等同所有人物已知
+  - 每次受阻都临时新增规则
+  - 为凑单条信息限制隐瞒当前必要条件
+  overuse_guard:
+  - 独立设定文档或真实查目录任务按其用途；普通日常只展示当前需要的摩擦，不强求每场讲新世界，也不把多项必要条件扩成无关百科
+signals:
+  positive:
+  - 新信息有来源并改变当前动作
+  - 显露所知可推隐藏状态分别可回查
+  risk_candidates:
+  - 信息可任意搬移
+  - 披露后人物无需行动
+  - 延迟关键安全信息制造假悬念
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 世界设定应经人物当前能接触的物件、制度、传闻、阻力和后果分批显露，并完成当下任务。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 保留世界信息按当前理解需要分批显露。旧样例把作者修稿要求塞进角色道具是提示层与故事层混淆，本版受SharedCore作者裁决和任务边界约束。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: AD1A4BD0C7D3358396AC3B491D30D4620D6DD57C6FFB347671549C54A1124E9B
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: revise
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: AD1A4BD0C7D3358396AC3B491D30D4620D6DD57C6FFB347671549C54A1124E9B
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

@@ -2,6 +2,21 @@
 
 中文首页 | [English](README.en.md)
 
+## 当前使用入口（2026-10-09）
+
+最新技能为 **guided-novel-20261009-v3**：先了解用户想写什么，再逐步讨论世界观、人物、母纲、卷纲、细纲、正文与优化；按当前阶段和具体问题选权，不套固定权重包。
+
+- 先读[最新技能入口](Skills/Codex/SkillHub/src/SKILL.md)，按其中引用进入需求引导和阶段选权。
+- 完整[规则库](规则库/README.md)和独立[权重库](权重库/README.md)已放在仓库根目录。规则库中的 weights 保留用于相对引用，独立权重库与其同版本；旧 RuleLibrary 路径保留兼容。
+- 最新下载：[Codex 插件](packages/ainovel-production-personal-plugin-guided-novel-20261009-v3.zip)、[标准技能](packages/ainovel-production-skillhub-guided-novel-20261009-v3.zip)、[扣子技能](packages/ainovel-production-coze-guided-novel-20261009-v3.zip)。同一用途选一种形态，不重复安装。
+- 下方 releases/v1.0.0 中的技能 ZIP 是旧基线包，不含本次 v3 交互更新。规则基线仍为 1.0.0-dev；上传不代表正式稳定发行、安装成功或扣子实机验收。
+
+WorkBuddy 或其他能读取仓库文件的 AI 可直接使用：
+
+> 请先完整读取本仓库 Skills/Codex/SkillHub/src/SKILL.md，并按其中相对引用读取需求引导、阶段选权和任务路由。完整规则从规则库/README.md进入，权重从权重库/README.md进入，采用前完整读取相关卡片。先了解我想写什么和已有材料，每轮只问关键缺口，逐步引导；没有授权不改正文，不覆盖原稿。无法访问文件时明确说明，不假称已读取。
+
+检索补充：交互式小说创作、世界观构建、分阶段选权、WorkBuddy、guided novel writing、interactive story development、stage-aware weight selection。
+
 面向中文小说创作的规则库与 AI 技能包，覆盖全文母纲、卷纲、细纲、正文生成、语言润色、连续性复核与作者交付。英文定位：**AI novel writing workflow, fiction outlining, chapter planning, prose generation, manuscript revision and continuity review**。
 
 这不是小说成品，也不是已完成的桌面应用。仓库提供可阅读的规则、模板、数据合同、辅助工具和技能分发包，创作执行仍需要支持相关文件与技能的 AI 环境以及作者参与。
@@ -16,14 +31,14 @@
 
 ## 快速开始
 
-1. 从 [规则库入口](RuleLibrary/README.md)开始，依次阅读发行声明、阶段路由、规则、权重和模板。
+1. 从[最新技能入口](Skills/Codex/SkillHub/src/SKILL.md)开始，再按阶段读取规则、权重和模板；纯创意讨论不要求先建工程。
 2. 使用 Codex 时，阅读[安装说明](Skills/Codex/INSTALL.md)，选择 PersonalPlugin 或 SkillHub 形态；使用扣子时，阅读[扣子说明](Skills/Coze/INSTALL.md)。不要同时安装同一产品的重复形态。
 3. 在本仓库之外建立自己的小说项目，给出题材、目标、创作边界与作者裁决；不要直接修改生成式规则快照。
 4. 先确认母纲，再确认卷纲、细纲并授权正文生产；卷终由作者复读、修改并选择最终版本。
 
 可向 AI 提供这样的任务说明：
 
-> 请从本仓库的 RuleLibrary/README.md 进入，读取当前任务必需的规则并报告基线。先帮助我建立小说项目和全文母纲；未获得确认，不进入卷纲、细纲或正文。不要覆盖我的原稿。
+> 请先读本仓库 Skills/Codex/SkillHub/src/SKILL.md。我想写一本小说，请先了解我的想法和已有材料，再逐步引导设定与纲线。先讨论，不自动建立项目或写正文；不要覆盖我的原稿。
 
 ## 可直接复制的任务提示词
 

@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t12-article-project.schema.json",
+  "title": "AINovel t12-article-project",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T12_五万字文章优化项目分段合成与全文核验合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project_id",
+    "project_type",
+    "source",
+    "limit_check",
+    "goals",
+    "protected",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "encoding",
+        "character_count",
+        "sha256",
+        "read_only"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "encoding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 50000
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "read_only": {
+          "type": "boolean"
+        }
+      }
+    },
+    "limit_check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_characters",
+        "result"
+      ],
+      "properties": {
+        "max_characters": {
+          "type": "integer",
+          "const": 50000
+        },
+        "result": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "blocked"
+          ]
+        }
+      }
+    },
+    "goals": {
+      "type": "array",
+      "items": {}
+    },
+    "protected": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "facts",
+        "passages",
+        "terms",
+        "voice_constraints"
+      ],
+      "properties": {
+        "facts": {
+          "type": "array",
+          "items": {}
+        },
+        "passages": {
+          "type": "array",
+          "items": {}
+        },
+        "terms": {
+          "type": "array",
+          "items": {}
+        },
+        "voice_constraints": {
+          "type": "array",
+          "items": {}
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ready",
+        "running",
+        "completed",
+        "blocked",
+        "invalidated"
+      ]
+    }
+  }
+}

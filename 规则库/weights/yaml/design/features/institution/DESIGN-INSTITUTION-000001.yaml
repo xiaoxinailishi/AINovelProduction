@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: DESIGN-INSTITUTION-000001
+library: design
+version: 1.2.0
+status: accepted
+title: 分开规范承诺批准执行与实际效果
+purpose:
+  problem: 计划获批或规范颁布即被写成收益实现和全员遵守，跳过资源阻力与行为差
+  expected_effect: 待评测预期：宏观设计落到人的生活与选择上，故事不再靠计划书式结论推进；待评测预期：制度有真实生活层次，角色不成为规则口号的复读者
+applicability:
+  stages:
+  - institution_design
+  - policy_design
+  - consequence_design
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 影响多人生活的方案已提出获批或开始执行，但覆盖收益或成本仍待确认
+  - 组织公开规范被用于推断其成员行为及奖惩
+  exclude_when:
+  - 叙述明确只报告制度文本而不主张执行或效果
+  - 当前所声称的执行覆盖实际效果及受影响者成本均有独立证据且无新变化
+  - 本场不涉及制度承诺到行为效果的推断
+actions:
+  positive:
+  - 写前分开记录目标收益、成立条件、执行者和可能承担成本者；写中用实际行动与可见反馈验证，保留支持、反对与执行落差各自的理由；出口只更新已经发生的效果，承诺未兑现则仍是待办或争议，不由旁白直接担保成功。
+  - 在设计中区分提倡者、执行条件和实际遵循程度；正文用人物行动及组织反应呈现差别，不只引用一条准则就断定全员忠诚或全员伪善；是否被处罚、被赞扬或被忽略，要由项目关系与具体情境支持。
+  forbidden:
+  - 把制度文本的目标当既成事实
+  - 用群体美德标签推断所有成员
+  - 把来源个案专名数值或危险操作直接写成跨项目规则
+  overuse_guard:
+  - 不把所有方案都写成失败，不将反对者一律坏人化，不把失败归为单一人品；只在当前证据覆盖的人员时段和区域内报告效果。
+  - 不把理想一律当骗局，也不把重复宣示当必定未执行的证据；借用现实或历史资料须有核验依据，不能让未确认概括覆盖本作事实。
+signals:
+  positive:
+  - 承诺批准执行覆盖和效果各有证据
+  - 受影响者与资源变化可见
+  risk_candidates:
+  - 制度一宣布社会立即统一变化
+  - 失败只能归因个体道德
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.58
+  max_injections_per_task: 1
+evidence:
+  public_summary: 制度须区分承诺、获准、执行覆盖与实际效果，并由受影响者资源和阻力验证。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 保留承诺、批准、执行与效果的区别。旧开门时长推断记录为样例错误；机制本身正用于避免把计划当结果，不要求重跑才能使用。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 4BD471417989EAB3DCA500862AA53759DBAEF16A1338DBD2DCEC0B1C9A3738EF
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: revise
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: 4BD471417989EAB3DCA500862AA53759DBAEF16A1338DBD2DCEC0B1C9A3738EF
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

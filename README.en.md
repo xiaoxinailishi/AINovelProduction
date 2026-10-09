@@ -2,6 +2,21 @@
 
 [中文首页](README.md) | English
 
+## Current entry points (2026-10-09)
+
+The latest skill is **guided-novel-20261009-v3**. It starts with the user's ideas and existing materials, then guides worldbuilding, characters, whole-book and volume outlines, scene plans, prose and revision. Writing weights are selected for the current stage and actual problem, not as a fixed bundle.
+
+- Read the [current skill](Skills/Codex/SkillHub/src/SKILL.md) first, including its task-specific interaction and stage-selection references.
+- The root now contains a complete [rule library](规则库/README.md) and separate [weight library](权重库/README.md). Embedded weights and the old RuleLibrary path remain for compatibility; these are matching snapshots, not competing rules.
+- Current downloads: [Codex plugin](packages/ainovel-production-personal-plugin-guided-novel-20261009-v3.zip), [standard skill](packages/ainovel-production-skillhub-guided-novel-20261009-v3.zip), [Coze skill](packages/ainovel-production-coze-guided-novel-20261009-v3.zip). Choose one form per product.
+- Skill ZIPs under releases/v1.0.0 are legacy baseline packages without the v3 interaction update. The rule baseline remains 1.0.0-dev. Uploading does not establish stable release status, installation success or live Coze validation.
+
+Copy-ready instruction for WorkBuddy or another AI with access to these files:
+
+> Read Skills/Codex/SkillHub/src/SKILL.md completely, then follow its relative references for interaction, stage selection and routing. Use 规则库/README.md for the full rules and 权重库/README.md for weights; read relevant cards completely before adoption. Ask about my story idea and existing materials, address only important gaps, and guide me step by step. Do not edit prose without authorization or overwrite originals. If files are inaccessible, say so rather than claiming they were read.
+
+Additional discovery terms: guided novel writing, interactive story development, worldbuilding, stage-aware weight selection, WorkBuddy.
+
 A Chinese-language fiction workflow distributed as a rule library and AI skill packages. It covers whole-book outlines, volume outlines, detailed scene plans, prose generation, language revision, continuity review, and author handoff.
 
 This is not a finished novel or a completed desktop application. It provides rules, templates, data contracts, helper tools, and skill packages. Execution requires a compatible AI environment and author participation. This page is translated; the underlying library is primarily Chinese.
@@ -16,14 +31,14 @@ This is not a finished novel or a completed desktop application. It provides rul
 
 ## Getting started
 
-1. Start with the [rule-library entry point](RuleLibrary/README.md) and follow its reading order.
+1. Start with the [current skill](Skills/Codex/SkillHub/src/SKILL.md), then read rules and weights for the task. Exploratory discussion does not require project initialization.
 2. For Codex, read the [installation notes](Skills/Codex/INSTALL.md) and choose PersonalPlugin or SkillHub. For Coze, read the [Coze notes](Skills/Coze/INSTALL.md). Avoid installing duplicate forms of the same product.
 3. Create your novel project outside this repository. Supply your genre, objectives, constraints, and author decisions. Do not edit the generated rule snapshot directly.
 4. Confirm the whole-book outline, volume outline, and detailed plan before authorizing prose production. Review and select the final version at the volume handoff.
 
 Example instruction:
 
-> Start from RuleLibrary/README.md, read the materials required for this task, and report the current baseline. Help me initialize a novel project and a whole-book outline only. Do not proceed to volume outlines, detailed plans, or prose without confirmation. Never overwrite my original manuscript.
+> Read Skills/Codex/SkillHub/src/SKILL.md first. I want to write a novel: ask about my ideas and existing materials, then guide me through setting and outlining. Discuss first; do not initialize a project or draft prose automatically. Never overwrite my original manuscript.
 
 ## Copy-ready task prompts
 

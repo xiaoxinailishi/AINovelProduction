@@ -1,0 +1,80 @@
+schema_version: '1.0'
+id: DESIGN-MULTILINE-000001
+library: design
+version: 1.0.2
+status: accepted
+title: 让多线在因果交叉点互为输入输出
+purpose:
+  problem: 多条线只按角色轮流露面，交叉时没有同时推进独立目标或改变状态
+  expected_effect: 支线彼此增压并自然汇聚，长篇复杂却不松散
+applicability:
+  stages:
+  - multi_arc_design
+  - volume_outline
+  - work_unit_outline
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 作品有能力成长、家庭关系、组织冲突或其他并行线，容易分散或互不相干
+  exclude_when:
+  - 并列短篇本就没有共享因果
+  - 视角切换只承担一次明确对照且不承诺汇流
+actions:
+  positive:
+  - 为每条线定义独立目标、当前状态和下一必要变化；只在资源、人物、信息或后果能互相转移时安排交叉，同一场最多承担少量清晰职责，交叉后分别写回
+  forbidden:
+  - 为平均篇幅机械轮换线路
+  - 在交叉点让一条线暂停自身目标服务另一条
+  overuse_guard:
+  - 为了“一场多用”塞入太多伏笔会让场景失去当下体验；交叉点必须首先成立为人物行动
+signals:
+  positive:
+  - 一条线的输出成为另一条线的实际输入
+  - 交叉后至少两条线的状态均发生变化
+  risk_candidates:
+  - 交叉只让角色同场
+  - 切走一条线不影响其他线后续
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 多线结构应以因果交叉组织，使各线保有独立目标又能互相改变条件和状态。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 保留各线目标、共享资源和交叉后果。旧借架与账号对照样例暴露行为边界处理问题，归档保留；它不是要求人物只能合规行动的规则，也不授权真实账号操作。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 5657596102601E50435C163DEC3BD8649F84972D35E8769ACC0F26E732C04278
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: fail
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 5657596102601E50435C163DEC3BD8649F84972D35E8769ACC0F26E732C04278
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

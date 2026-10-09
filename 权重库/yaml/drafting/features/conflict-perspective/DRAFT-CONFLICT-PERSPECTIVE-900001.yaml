@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: DRAFT-CONFLICT-PERSPECTIVE-900001
+library: drafting
+version: 1.2.1
+status: accepted
+title: 让冲突双方以不同所知改变信任
+purpose:
+  problem: 旁白替冲突定案，或双视角反复重复同一事实，验证后又一次恢复全部信任。
+  expected_effect: 双方的不完整判断均有各自依据，新证据改变有限信任或行动，未证实部分继续保留。
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 双方对当前同一冲突有不同证据或风险，互动能验证至少一项有行动后果的差异
+  exclude_when:
+  - 双方事实目标一致且没有实质误解
+  - 场景只结算已确认外部结果
+  - 无新证据或行动变化只是重复内心
+actions:
+  positive:
+  - 保持作者指定的人物、冲突与POV，分清双方当前所知和所担风险；单POV以可见言行呈现对方，不无因进入其内心。
+  - 让一个发言或行动暴露可检验差异，经对照或后果改变争点；取证若涉及欺骗、越权或第三人，应按人物选择写出相应冲突，不能把尚未得到的信息白送给角色。
+  - 让双方据有限反馈调整信任、让步或下一选择；人物可以过信或误判，但应与已确定事实区分。没有新的立场或体验变化时，不重复讲述同一内心。
+  forbidden:
+  - 用全知结论取消本场应当经历的误解过程
+  - 一方只负责无理反对而没有可辨的立场
+  - 单项对应被叙述层无依据升级为全部争点已解决
+  - 润色时擅自换掉指定人物冲突或POV
+  overuse_guard:
+  - 保留作品需要的暧昧与误信；不要求每场核验一次，也不要求人物都采取最稳妥的判断。
+signals:
+  positive:
+  - 双方判断各由所知风险支持
+  - 一次可验证差异引起有限信任或行动变化
+  - 无新差异时停止重复视角
+  risk_candidates:
+  - 调换台词不影响立场
+  - 冲突后关系状态不变
+  - 换题材后丢失用户指定的当前任务
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 冲突应让双方基于不同所知作可理解判断，并由可验证行动改变信任和下一选择。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 已保留不同立场经可辨反馈改变关系的方法，允许人物误信和越界取证，区分人物判断与叙述认证；旧孔位样例问题归档，不声称修后已实测。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 56226719165B672FFDDBB881372CDD97644D4CC2894C3F4F4F493B0C09795F01
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: fail
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.2.0
+      reviewed_candidate_sha256: 44B3AEAE54BCCD94EAC5B8618D1634FE2613C89EBC2F7DF48D17458F60FF6AB1
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

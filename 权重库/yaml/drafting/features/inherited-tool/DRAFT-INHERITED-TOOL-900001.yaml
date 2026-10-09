@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: DRAFT-INHERITED-TOOL-900001
+library: drafting
+version: 1.1.1
+status: accepted
+title: 用小任务验证继承工具与身份差
+purpose:
+  problem: 继承工具或权限就自动全会，或为反复证明知识差把每次普通操作扩写成新的身份谜局。
+  expected_effect: 一次低风险任务证明有限能力，未知功能和身份差仍受证据约束，人物据真实反馈决定下一步或停止试探。
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 人物获得前任留下的工具权限或身份线索，存在尚未掌握且会影响当前小任务的功能或知识差
+  exclude_when:
+  - 人物已有可回查长期训练且本次功能已熟练掌握
+  - 工具功能公开且无身份知识差
+  - 当前重复操作没有新增差异需要验证
+actions:
+  positive:
+  - 点明前任留下的工具及人物已知用途，通过一个当前小任务展示会用和不会用；不把任意陌生设备都写成继承谜题。
+  - 用迟疑、误差或痕迹反馈界定有限能力，令其影响体验、操作或判断；未见新差异时正常使用，不另造谜局。
+  - 保留本次成功部分与未知功能、旧主人线索；继续试探或停止由人物目标、风险和现有条件决定，越界试用要留下相应因果，不由系统标签白送身份。
+  forbidden:
+  - 继承即全知全能
+  - 旁白一次讲完所有未知功能
+  - 为证明身份差篡改工具规则
+  - 每次操作都强加死亡或身份弹窗
+  overuse_guard:
+  - 普通熟练操作无需重演教程或验证；不把有限试用机制扩大为全部情节只能低风险合规行动。
+signals:
+  positive:
+  - 继承前提已知功能操作反馈及未知边界可分别指出
+  - 一次反馈确实改变下一选择或身份判断
+  - 完成本次任务便停止探索且保留真实风险
+  risk_candidates:
+  - 无学习反馈便掌握全部
+  - 失败不改变后续
+  - 每次重复操作都扩成新的身份谜局
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 继承工具应通过低风险小任务显出人物会用与不会用的边界，并让知识差进入下一行动。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 已保留继承工具的会用/不会用差分和有限试用反馈；停止或冒险交由人物目标与剧情条件决定，不强制后续只能预约获准验证。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 1F4692BF8921E5F0D3F6B995F32925376935E27E57D2EBDD3DE94E7C493D24E1
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 0B0C1CE4EB2AE0B93E0DB25BF65BC5D77AA5076BFAAFD9DFAD43A8F4A3A00141
+      freshness_for_current_target: stale_for_current
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

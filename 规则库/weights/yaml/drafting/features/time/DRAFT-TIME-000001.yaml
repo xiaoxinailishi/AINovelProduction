@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: DRAFT-TIME-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 用事件时钟与体验时钟控制时间伸缩
+purpose:
+  problem: 主观展开和客观耗时混为一谈，回忆等待或慢镜破坏并行动作与截止条件
+  expected_effect: 读者既能感到瞬间被拉长或岁月被掠过，又不会失去事件先后、现实期限和人物为何此刻行动的可信度
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 数秒事件需要被充分体验、长时段需要压缩，或等待、专注、恐惧、回忆等主观感受与客观耗时明显不一致
+  exclude_when:
+  - 文本只记录无主观展开的时间表
+  - 瞬间场景不涉及伸缩
+actions:
+  positive:
+  - 写前固定物理起止、不可移动因果节点、场外并行动作与截止条件，再选择哪些瞬间因感知等待记忆或决策展开，体验展开不能暂停外界。
+  - 展开由当下刺激触发并改变判断或情绪；跨较长时间时选择少量前后可比的身体环境关系资源或未结任务标记，把成功损耗停滞交错，每项只写必要差异。
+  - 用一个当前物件动作消息或任务结束伸缩，对齐实际耗时与主观体验，保留期限后果和下一入口；重复行动完成后仍结算份额疲劳与责任，不用换时态冒充伸缩。
+  forbidden:
+  - 慢镜使外部时钟停摆
+  - 压缩遗漏不可逆截止后果
+  - 只报年月当状态变化
+  - 瞬间完成物理不可能动作
+  overuse_guard:
+  - 只有当前需要的段落伸缩，持续慢镜和持续概述都可停用；告别降速可保留有前史的物件，不固定要求任何具体标记
+signals:
+  positive:
+  - 事件起止并行与截止保持一致
+  - 体验展开或压缩有刺激和状态功能
+  - 出口能对齐两条时钟
+  risk_candidates:
+  - 同一时段任务不可能完成
+  - 叙述需要使期限消失
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 事件时钟约束物理顺序与耗时，体验时钟决定主观展开与压缩，两者必须同时成立。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 保留客观时钟与主观体验的伸缩方法。旧退款重复风险按样例归档；正文改写维护原稿事件账，不为该例改造整张卡。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 331326C8FF5B5B1703E7313ECF4D3538AFC8647F7D681129E1ABACC4A4F34880
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: revise
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 331326C8FF5B5B1703E7313ECF4D3538AFC8647F7D681129E1ABACC4A4F34880
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

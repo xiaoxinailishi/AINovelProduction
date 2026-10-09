@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: DRAFT-SURPRISE-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 从既有可行解空间选择较不显眼结果
+purpose:
+  problem: 意外依赖事后新增设定或任意反转，无法由世界规则人物欲求资源和线索回看推导
+  expected_effect: 转折新鲜却可回看，人物不是作者操纵的惊奇机关
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 细纲或场景需要转折、解法、反应或结局，且第一方案过于直白
+  exclude_when:
+  - 纯随机事件是作品已建立的核心规则
+  - 结果无意承担因果惊奇
+actions:
+  positive:
+  - 先在后台寻找至多三条不同且符合当前规则资源动机的路径；若确有三条就并列比较，不足三条如实记录，只有一条时优先自然兑现而不补设凑数。
+  - 逐条核谁为何会选、读者此前能看到的证据、时间空间是否可行及代价承担者，选择非默认但证据足够的一条；没有足够依据就放弃本次惊奇。
+  - 发生后回收已有痕迹，必要时让不同人物比较误判链并据结果重谈边界；状态损耗与未解问题继续，不用事后全知解释取消成本。
+  forbidden:
+  - 揭晓才补关键能力规则
+  - 为反转篡改动机
+  - 为凑路径数量制造当前不可能的解
+  - 复制来源危险操作
+  overuse_guard:
+  - 日常段可以用最直接路径，随机主题按已建立合同；不把每个出口都设计成翻盘
+signals:
+  positive:
+  - 结果在既有可行解空间内但非最显眼路径
+  - 回看时规则欲求资源线索足以支撑
+  risk_candidates:
+  - 只有作者知道答案
+  - 任何结果都能事后说圆
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 意外应从既有规则、欲求、资源和线索构成的可行解空间中选择较不显眼的一条。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“从既有可行解空间选择较不显眼结果”用于对应任务。此前样例观察仅作参考：选择来自既有可行路径与欲求，唯一可行时不造第三解，搬椅和工抵费保留代价；时间单位及非必要备用架措辞不作整卡失效。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 97A7526EDD104CBFF05F1F7F2E3D69DD50252061FE995D218716AB9C45E45A61
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 97A7526EDD104CBFF05F1F7F2E3D69DD50252061FE995D218716AB9C45E45A61
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

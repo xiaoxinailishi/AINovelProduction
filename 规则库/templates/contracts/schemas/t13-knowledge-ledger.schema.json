@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ainovel.local/schema/t13-knowledge-ledger.schema.json",
+  "title": "AINovel t13-knowledge-ledger",
+  "$comment": "Generated from DesignDocuments/Current/02_模板合同/T13_项目真值状态与知识台账合同.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "fact_id",
+    "truth_status",
+    "content",
+    "source",
+    "known_by",
+    "hidden_from",
+    "first_reader_reveal",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "fact_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "truth_status": {
+      "type": "string",
+      "enum": [
+        "confirmed",
+        "disputed",
+        "false_in_world",
+        "author_reserved"
+      ]
+    },
+    "content": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "object_id",
+        "sha256",
+        "location"
+      ],
+      "properties": {
+        "object_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "known_by": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "character_id",
+          "learned_at",
+          "source_character",
+          "certainty"
+        ],
+        "properties": {
+          "character_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "learned_at": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+          },
+          "source_character": {
+            "type": "string",
+            "minLength": 1
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "known",
+              "believed",
+              "suspected",
+              "mistaken",
+              "forgotten"
+            ]
+          }
+        }
+      }
+    },
+    "hidden_from": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "first_reader_reveal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "object_id",
+        "location"
+      ],
+      "properties": {
+        "object_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "invalidated",
+        "retired"
+      ]
+    }
+  }
+}

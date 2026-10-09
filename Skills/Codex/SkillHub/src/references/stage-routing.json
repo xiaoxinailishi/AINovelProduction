@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "purpose": "候选发现映射，不是自动采用、评分或生产授权",
+  "routes": [
+    {"user_stage": "需求探索", "production_phase": null, "libraries": ["design"], "card_stages": ["premise_design", "feasibility_review", "reference_analysis"], "boundary": "纯讨论，不建项目、不写正文"},
+    {"user_stage": "世界观与人物设定", "production_phase": null, "libraries": ["design"], "card_stages": ["world_design", "character_design", "relationship_design", "character_arc", "ability_design", "system_design", "cast_design", "institution_design", "resource_design", "economy_design", "naming", "pov_design"], "boundary": "设计候选；获准项目化后按project_init和mother_outline承接，不新增正式阶段ID"},
+    {"user_stage": "全文母纲", "production_phase": "mother_outline", "libraries": ["design"], "card_stages": ["premise_design", "outline_design", "character_arc", "conflict_design", "progression_design", "mystery_design", "clue_design", "opening_design", "multi_arc_design"], "boundary": "母纲方向确认，不越级写细纲或正文"},
+    {"user_stage": "年表与跨卷台账", "production_phase": "timeline_and_cross_volume_ledgers", "libraries": ["design"], "card_stages": ["timeline_design", "continuity_update", "multi_arc_design", "consequence_design"], "boundary": "核对各时点状态，不将未来知情倒灌"},
+    {"user_stage": "卷纲", "production_phase": "volume_outline", "libraries": ["design"], "card_stages": ["volume_outline", "outline_design", "rolling_outline", "multi_arc_design", "production_planning", "consequence_design"], "boundary": "卷入口、不可逆结果和下一卷接口；卷纲确认"},
+    {"user_stage": "章节与场景细纲", "production_phase": "work_unit_outline", "libraries": ["design"], "card_stages": ["work_unit_outline", "scene_design", "transition_design", "information_design", "dialogue_design", "pov_design", "causal_audit"], "boundary": "细纲确认并获写作授权；drafting仅可另行参考可写性，不算启用为正文任务"},
+    {"user_stage": "正文创作", "production_phase": "scene_prewrite_and_drafting", "libraries": ["drafting"], "card_stages": ["scene_drafting"], "boundary": "设计卡只作已确认设计约束；发现需改设计先回对应层级"},
+    {"user_stage": "既有正文优化", "production_phase": null, "libraries": ["drafting", "design", "audit"], "card_stages": ["scene_drafting", "revision", "scene_design", "dialogue_design", "information_design", "post_draft_audit"], "boundary": "先识别W、C或独立候选及改动授权；审计只建议，设计调整不得改写未授权剧情"},
+    {"user_stage": "改后复核", "production_phase": null, "libraries": ["audit"], "card_stages": ["post_draft_audit"], "boundary": "W对应w_post_draft，C对应c_restructure，全卷对应volume_continuity_and_pz3；按对象规则复核，审计卡不替代硬规则"}
+  ]
+}

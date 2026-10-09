@@ -1,0 +1,18 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T12_五万字文章优化项目分段合成与全文核验合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+assembly_id: ''
+source_sha256: ''
+segment_outputs: []
+candidate_path: ''
+candidate_sha256: ''
+seam_checks: []
+full_read:
+  title_to_last_character: false
+  pronouns: ''
+  terminology: ''
+  continuity: ''
+  repetition_and_clustering: ''
+  voice: ''
+  unresolved_count: 0
+author_decision: null

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: DESIGN-CONFLICT-CONVERGENCE-900001
+library: design
+version: 1.1.0
+status: accepted
+title: 用不可兼得选择汇聚冲突并留下反作用
+purpose:
+  problem: 多条冲突只是并排，或作者为逼迫选择临时删去可行方案，随后又违背资源规则达成两全。
+  expected_effect: 真实共享限制使各方选择互相改变，取舍遵守既有资源与规则，解决后的损失和权利主张可追踪。
+applicability:
+  stages:
+  - outline_design
+  - scene_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 至少两方目标确实争用同一已知资源或规则出口，核完容量时限和替代方案后仍不能同时保全
+  exclude_when:
+  - 现有资源或协作已能满足全部目标
+  - 各线可独立完成且互不改变
+  - 选择及代价已在上游结算
+actions:
+  positive:
+  - 先核各方要保全之物、已有容量时限和允许操作；逐一检查可行替代方案，若可兼得就停止不可兼得机制，转为协作或普通调度。
+  - 仅在剩余冲突真实时按已知规则作一次可见选择；不得拆分明确不可切换的资源，不得临时增加唯一通道或禁令逼回二选一。
+  - 写回资源归属、关系或责任变化，保留受损方的索赔或反制条件；分配落定即停止重复选择，只有可追溯的新事实才能重开。
+  forbidden:
+  - 自动指定必须救谁
+  - 无证据增设瓶颈剥夺合理替代
+  - 用违反已声明容量或不可切换规则的折中消除冲突
+  - 公开身份无条件免除后果
+  - 资源被夺必然立刻转成复仇
+  overuse_guard:
+  - 资源充足时明示可以全部完成并改写协作代价，不制造临时故障检疫或唯一通道保留冲突；既定不可切换资源始终不可分时复用
+signals:
+  positive:
+  - 不可兼得能回指已有容量时限或规则且替代方案已检
+  - 同一选择改变至少两方状态且后果遵守原规则
+  - 资源充足时机制明确停用
+  risk_candidates:
+  - 临时增加新瓶颈
+  - 先说不可切换随后分时两用
+  - 危机结束资源关系责任全部复原
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 多方冲突应由共享资源或规则压到不可兼得的选择上，并在解决后保留可追踪的利益反作用。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“用不可兼得选择汇聚冲突并留下反作用”用于对应任务。此前样例观察仅作参考：补齐必要事实的v3六类候选输出均保留真实共享限制、充分资源停用、不可分时、规则取舍与受损方后续主张；本档案可接受，不外推未知题干或所有模型。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 784185FECF36A896006DC1799458A692C82F018D7D2409380DBEA5379E583B8F
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 784185FECF36A896006DC1799458A692C82F018D7D2409380DBEA5379E583B8F
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

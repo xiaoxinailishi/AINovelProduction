@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: DRAFT-EXPLANATION-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 按结果原因目标与路径分层说明
+purpose:
+  problem: 面向不懂复杂体系的角色一次倒完名词，定义、要求和示范混在一起，听者无法采取行动
+  expected_effect: 待评测预期：读者先获得动机和可感问题，再接触抽象术语；说明最终回到选择与验证，减少世界观讲义感
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 场景需要解释一套会改变人物选择的因果或训练体系；受众能识别眼前结果，却不了解原因、目标与路径， 解释者只有有限资格而非全知免证权
+  exclude_when:
+  - 受众已具备相同专业背景
+  - 独立参考文档允许完整说明
+actions:
+  positive:
+  - 从听者能辨认的结果或眼前受阻动作开始，只给理解本次问题所需的原因；以一个对照说明目标状态为何值得行动，再给当前可执行路径。
+  - 分开定义是什么、要求做什么、何种已有经历或现场结果可示范；每一项带来新信息，听者能复述、试用、拒绝或提出疑问，反馈立即改变一个决定。
+  - 不同说者只补各自可知的一段；有威慑或利益偏向时标明来源与不确定性，新信息丢失前置锚点就退回补一条事实，足够行动便停讲。
+  forbidden:
+  - 先讲术语树再给问题
+  - 定义替代操作要求
+  - 解释者有地位便全知免证
+  - 用重复压制异议
+  - 当场编造新规则补桥
+  overuse_guard:
+  - 已有共同理解只短确认；只消费锁定设定，不将来源教义历史或专业断言自动当世界真值
+signals:
+  positive:
+  - 可辨结果原因目标路径层次清楚
+  - 定义请求示范分别增加信息
+  - 反馈实际改变行动且说明有停止点
+  risk_candidates:
+  - 说明后仍不知道下一步
+  - 示范无可核依据
+  - 角色只惊叹不反馈
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 面向新手的说明应按可辨结果、隐藏原因、目标状态和行动路径递进，并区分定义、要求与示范。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 保留结果、原因、目标和路径的说明层次。旧相纸即时显影属于示例事实错误，不构成本机制的必要步骤；润色不得为演示补造专业事实。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 488D99F9F9DC866A716865E5A4F2F5A29C14FAC716043D54AACCF510BF8A0E92
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: revise
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 488D99F9F9DC866A716865E5A4F2F5A29C14FAC716043D54AACCF510BF8A0E92
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

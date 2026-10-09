@@ -1,0 +1,79 @@
+schema_version: '1.0'
+id: DESIGN-PLANNING-000001
+library: design
+version: 1.0.3
+status: accepted
+title: 在滚动窗口耗尽前准备下一段
+purpose:
+  problem: 当前段写完才临时寻找下一段，长期写作在高潮后断粮或无因转向
+  expected_effect: 待评测预期：章节出口有可承接的下一步，减少无来由新设定和临时支线
+applicability:
+  stages:
+  - rolling_outline
+  - production_planning
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 超长篇按多个局部故事逐步生产，同时已有作者确认的上层设计
+  exclude_when:
+  - 一次性短文本无需滚动窗口
+  - 作者明确采用即兴且仍维护出口状态
+actions:
+  positive:
+  - 写当前段时维护后续候选问题及其依赖，按已批准母纲、卷纲和细纲审计流程准备近期内容；当前正文改变状态后同步后续方案，不把滚动规划当作抛弃总纲的许可
+  forbidden:
+  - 提前写死全部细节
+  - 等窗口耗尽才检查下一目标
+  overuse_guard:
+  - 不无限超前细化所有章节，不新增作者逐场审批；未来方案仍是可修订设计，不冒充已发生正文
+signals:
+  positive:
+  - 当前段尚在执行时已有下一段目标和接口
+  - 新计划读取当前实际结果
+  risk_candidates:
+  - 高潮后停摆
+  - 下一段与现状无关
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 近期计划应在当前滚动窗口耗尽前准备，并在实际结果出现后校准接口。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“在滚动窗口耗尽前准备下一段”用于对应任务。此前样例观察仅作参考：下一窗口提前有接口而非预写全部，当前运输场地和人员拒绝改变计划，短篇与准备阶段边界均保留。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 8CE93FD7F271505552F13E3F7C8DF733BDBFB3A15504DF54C35CA3C7FB29B5DC
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 8CE93FD7F271505552F13E3F7C8DF733BDBFB3A15504DF54C35CA3C7FB29B5DC
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

@@ -1,0 +1,81 @@
+schema_version: '1.0'
+id: DESIGN-MOTIVATION-000001
+library: design
+version: 1.0.2
+status: accepted
+title: 同时验证行动的长期资格与当前触发
+purpose:
+  problem: 背景能解释人物通常会做什么，却解释不了为何此刻行动，或现场刺激存在但人物没有行动资格
+  expected_effect: 故事进展像人物争取得来，因果可回查，偶然也不会替人物解决核心问题
+applicability:
+  stages:
+  - character_design
+  - scene_design
+  - causal_audit
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 细纲或正文出现人物突然会、突然去、恰好遇见或作者为了情节让其行动
+  exclude_when:
+  - 反射或不可控事件不需要完整动机链
+  - 资格信息按视角有意延后但已留可见证据
+actions:
+  positive:
+  - 为关键行动列出能力来源、既有欲求、刚发生的刺激、可选路径、选择理由与代价；缺一则补前置证据或换行动；将帮助主角的巧合改成其主动搜寻、试错或关系投入所得
+  forbidden:
+  - 只用作者需要解释行动时机
+  - 让关键结果无搜寻无付出自动落到人物手中
+  overuse_guard:
+  - 所有偶然都删除会失真；偶然可以制造麻烦或机会，但关键解决必须依靠选择
+signals:
+  positive:
+  - 背景和现场刺激分别可见
+  - 行动时机及方法都符合人物可知信息
+  risk_candidates:
+  - 同一背景可解释任何相反行动
+  - 触发事件对人物目标没有实际影响
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 关键行动须同时具备长期资格和当前触发，线索与结果优先由主动搜寻和付出取得。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    - fulltext_structure_diagnosis
+    rationale: 保留长期动机与此刻触发的双层检查。午休铃样例的时序失误不改写本卡机制；作者允许的偶然与人物违规选择仍由作品决定。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: BA6C9EDE954EAF63C75B34DB724F148BB80F15EE57F069A80A8F45826F51EF54
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: fail
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: BA6C9EDE954EAF63C75B34DB724F148BB80F15EE57F069A80A8F45826F51EF54
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

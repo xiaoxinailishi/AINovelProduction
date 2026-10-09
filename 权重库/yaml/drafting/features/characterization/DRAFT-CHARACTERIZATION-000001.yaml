@@ -1,0 +1,90 @@
+schema_version: '1.0'
+id: DRAFT-CHARACTERIZATION-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 用跨情境选择与差异反应刻画人物
+purpose:
+  problem: 性格由标签口癖外貌或固定动作宣布，人物在不同信息风险和关系下仍机械重复同一反应
+  expected_effect: 人物声纹与价值观在行动中可辨，配角不再只是功能性绿叶；人物既可辨认又不像固定程序，变化也能回溯到经历；人物可辨认、有烟火气且能变化，读者从行动自行理解而非接受作者结论；读者能认出同一个人，又能看到环境怎样改变其表现
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 场景至少有两个目标不完全相同的角色，并存在需要选择的具体压力
+  - 人物跨场景、跨章出现，需要保持声纹又允许成长、伪装和矛盾
+  - 人物卡已有标签，但正文人物同声、扁平或只靠口头禅区分
+  - 人物卡已有核心欲望、弱点、习惯或语言倾向，准备生成多个场景
+  exclude_when:
+  - 一次性路人只承担明确功能
+  - 特征尚处首次建立而未声称稳定
+actions:
+  positive:
+  - 先分别读取稳定价值与最近目标、恐惧、所知、关系压力和选择；同场人物各有不可互换的私人目的，身体和资源也限制能兑现的话。
+  - 对照同一人物在正常、受压、误解或付出代价时的已确认表现，当前只激活真正触发的一种；同一压力下让不同人物注意、拒绝、愿付和选择不同，并实际承担后果。
+  - 新事实或累计代价出现时，先写如何获知再写选择改变；短时愤怒不自动改写长期忠诚，听懂道理不自动消除习惯，只有足够经历或明确决定才更新长期立场。
+  - 命中混合声誉或言行反差时，把说法、行动和不能互相抵销的善行伤害并排供读者判断；角色保留拒绝代言、有限让步或履行旧约的选择，不由旁白判其本质。
+  forbidden:
+  - 性格标签自动触发行为
+  - 配角只反射主角
+  - 一次反应永久定义人格
+  - 无新条件便任意翻转立场
+  - 把核验表写入正文
+  overuse_guard:
+  - 跨情境对照在设计后台完成，当前只写有功能的变体；不强迫每场证明同一特征，也不因变化就认定崩人设
+signals:
+  positive:
+  - 同场差异来自各自目的所知与代价
+  - 跨场表现既可辨又随新条件变化
+  - 短时情绪长期立场与养成反应没有被混写
+  risk_candidates:
+  - 只换措辞不换决策
+  - 口癖代替价值选择
+  - 所有过往善恶互相冲销
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 人物由跨情境的重复价值选择和同一情境下的差异反应显形，并让配角以自身目标改变局面。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“用跨情境选择与差异反应刻画人物”用于对应任务。此前样例观察仅作参考：同场各自主张时间身体与任务代价可辨，路人和安静段不强贴人格，旧善行不抵消伤害。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 4CF5A15030F7ECA2C0AF16928EFEF21B92B2254E48D85D3E2694EA9E5F56250F
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 4CF5A15030F7ECA2C0AF16928EFEF21B92B2254E48D85D3E2694EA9E5F56250F
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

@@ -1,59 +1,54 @@
 ---
 name: ainovel-production
-description: "在Coze中按显式输入输出合同指导完整小说生产；适用于母纲、卷纲、W细纲、正文、连续性核验、C重组与作者交付，不声称执行本地文件、SHA或脚本事务。"
+description: "通过自适应沟通引导小说创意、设定、大纲、细纲、创作与优化；正式执行使用显式输入输出合同，不声称执行未经工具验证的本地事务。"
 required_skills: []
 ---
-# AI小说完整生产（Coze能力降级版）
+# AI小说完整生产：沟通、设计、创作与优化
 
-本技能只在消息中执行语义分析与候选生成。除非当前Coze工作流提供了可核验工具结果，否则本技能不假定能够访问本地文件系统、计算SHA、执行脚本、验证Schema、调用外部模型网关或提交原子事务。
+先识别用户要做的事，不把所有请求都变成正式生产。主AI负责创意、文学判断和复读；工具只辅助检索、版本与机械检查。
 
-## 必读
+## 先接住用户
 
-先完整读取 [引用入口](references/REFERENCE_MAP.md)，再按阶段图选择唯一当前阶段。规则和合同负责判定，不能把聊天回复当成本地事务回执。
+- 用户只有“想写小说”：先读[需求引导](references/interaction.md)，询问从零构思还是已有材料，以及想写的类型或一个最想写的点；不直接交大纲，不要求先建工程。
+- 用户已给设定、大纲、正文或明确任务：先读指定材料，归纳已确定、未决和冲突，只问影响下一步的缺口，不重复开场访谈。
+- 每轮通常1—3个关键问题；没想好时给少量不同方向供讨论。AI建议不是作者决定，沉默不是确认。
+- 需求沟通可在任何阶段发生；正式放行仍按原母纲、卷纲、细纲授权和卷终作者确认等闸门。事实可查则先查，已授权且不改变故事承诺的局部处理自行完成，不反复询问同一个问题。
 
-## 必需输入合同
+## 按请求进入当前阶段
 
-调用方必须显式提供：
+涉及方法选择时读[阶段选权](references/stage-selection.md)和[任务映射](references/stage-routing.json)。世界设定、母纲、卷纲、细纲以设计库发现候选；正文以成文库为主；优化先诊断再选择；复核结合硬规则和适用审计卡。它们不是固定必选包。
 
-- `project_entry_and_current_state`
-- `author_authorization_and_pending_decisions`
-- `current_object_content_and_object_id`
-- `externally_computed_source_sha256_and_rulelibrary_fingerprint`
-- `completed_stage_receipts_and_invalidation_events`
-- `requested_output_object_and_delivery_format`
+只选权、只诊断不改文；只讨论设定不启动正文。新作选择依据是用户目标、已确认设计和待解决的设计问题，不编不存在的正文引句。既有稿优化或续接先读[优化与恢复](references/revision.md)。
 
-缺少影响安全或阶段判断的输入时，输出 `status: blocked`、`missing_inputs`、`required_external_actions`，不得猜测、补造SHA或继续下游。
+采用前完整读取实质候选卡，核阶段、触发、排除、依赖冲突、过量风险及作用范围；允许零新增，不固定卡数、不造匹配分、不让用户手工挑卡。已有有效选择直接复用，发生实质变化只复核受影响部分。简要向用户解释方法用途，详细依据留在授权的任务记录中。
 
-## 输出合同
+## 正式执行入口
 
-每次响应都明确给出：
+明确进入生产、核验或文件任务后，按[引用入口](references/REFERENCE_MAP.md)读取发行身份、现行阶段、职责、规则、合同和项目授权。没有项目而用户仅在探索时留在沟通层；获准创建时才初始化项目。必需证据缺失只阻断依赖它的正式步骤，不将探索讨论一并阻断。
 
-- `status_and_current_phase`
-- `read_receipt_and_applied_rule_contract_ids`
-- `candidate_content_or_design_object`
-- `findings_fixes_and_unresolved_items`
-- `required_author_decision_or_external_transaction`
-- `earliest_invalidation_point_and_next_allowed_action`
+保留既有生产顺序：设计确认后逐场写W并执行PZ1；W成稿执行08修改→15独立复核→篇幅/章界/密度预检→14号PZ2→候选SHA→周易及下游核验；全卷连续性和PZ3完成后才按自然章界重组C。C重新核验，不继承W结论。优化候选不能冒称完成未执行的正式流程，也不能自行降低作者明确要求的验收层级。
 
-建议使用以下顶层结构：`product_id`、`status`、`phase_id`、`read_receipt`、`inputs_used`、`candidate`、`findings`、`unresolved_items`、`required_author_decision`、`required_external_actions`、`evidence_boundary`。候选内容与事务声明必须分开。
+## 状态、保护与交付
 
-## 语义执行
+复用项目现行状态记录当前阶段、已确认决定、未决问题、授权范围和下一步；无项目时只作聊天小结，不另建第二套真值。讨论偏好不自动改写冻结设定。
 
-1. 按阶段图选择当前唯一阶段，读取该阶段全部规则和合同；条件权重只从聚合产品包按适用条件选取。
-2. 设计先于正文：母纲、年表/跨卷台账、卷纲和W细纲分别保留对象身份与作者闸门，不越级生成下游对象。
-3. 正文按W逐场执行；每场做PZ1，W成稿严格执行08修改→15独立复核→篇幅/章界/密度预检→14号PZ2→候选SHA→周易及下游核验。
-4. 全部W闭环后先合成全卷连续稿并做连续性与PZ3，再按自然章界重组C；C改文必须从最早失效点重跑。
-5. 正式源、作者修改稿与AI润色候选相互分离；只有作者二次确认才扶正，且同步索引、TXT、关系与证据。
+保护原稿、正式稿和规则权重，改文只写授权的独立候选；未经作者二次确认不扶正。变化后定位最早失效点，重做受影响的复核，不只替换SHA。暂停立即停止新工作，按授权保存真实检查点；恢复核对最新决定和实际版本，不照旧目标自动开工。
 
-作者闸门：只在母纲、卷纲、W细纲以及卷终作者修改、候选复读和二次扶正等阶段图标记的闸门询问作者；自动规则修复与复核不逐条新增审批。
+交付区分选择完成、候选完成、机械检查、主AI全文复读、实际模型运行及作者确认。未做或待裁决如实说明；文件存在、零命中或耗时长均不能证明文学效果。
+
+
+## 环境能力边界
+
+本Coze技能采用显式输入输出合同，不假定能够访问本地文件系统。
+
+### 必需输入合同
+
+探索讨论只需用户意图和已提供材料；正式执行才要求当前对象、授权、现行规则与必要证据。没有可核验工具时，不声称读写本地文件、计算SHA或运行脚本。需要本地事务时列出 required_external_actions；正式任务缺少必要输入则返回 status: blocked 和 missing_inputs，不把无项目的创意讨论阻断。已提供的内容可作消息内语义讨论，未知指纹如实标未知，不伪造核验。
+
+### 输出合同
+
+探索用自然对话给出当前理解、关键问题和下一步；正式执行明确 status、phase_id、inputs_used、candidate、findings、unresolved_items、required_author_decision、required_external_actions 和 evidence_boundary。未知值如实说明，不能编造版本或把提问包装成事务回执。
 
 ## 禁止伪装完成
 
-没有相应可核验证据时，禁止声称：
-
-- 已读取、写入、移动或原子替换用户本地文件
-- 已自行计算或核对未由外部提供的SHA256
-- 已运行脚本、Schema验证器、真实模型网关或Outbox事务
-- 在作者未确认时已把候选扶正为正式对象
-
-需要本地事务时，把动作写入 `required_external_actions`，等待调用方回传结果后才能继续。机械通过不等于全文语义复读，候选生成不等于作者采用。
+没有相应可核验证据时，未经工具验证不得声称本地事务完成；未经作者确认不得扶正。

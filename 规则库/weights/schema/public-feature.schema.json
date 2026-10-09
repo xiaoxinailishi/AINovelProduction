@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.ainovel.invalid/schemas/public-feature.schema.json",
+  "title": "Public product feature snapshot",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "library",
+    "version",
+    "status",
+    "title",
+    "purpose",
+    "applicability",
+    "signals",
+    "actions",
+    "relations",
+    "scoring",
+    "evidence",
+    "evaluation",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "library": {
+      "enum": [
+        "design",
+        "drafting",
+        "audit"
+      ]
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "accepted",
+        "stable"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "object"
+    },
+    "applicability": {
+      "type": "object"
+    },
+    "signals": {
+      "type": "object"
+    },
+    "actions": {
+      "type": "object"
+    },
+    "relations": {
+      "type": "object"
+    },
+    "scoring": {
+      "type": "object"
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "public_summary"
+      ],
+      "properties": {
+        "public_summary": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "evaluation": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

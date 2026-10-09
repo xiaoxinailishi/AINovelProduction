@@ -1,0 +1,209 @@
+schema_version: '1.0'
+matrix_id: SHAREDCORE-RULE-RESPONSIBILITY-MATRIX
+version: 1.0.0-dev
+adjudicated_at: '2026-09-06T22:47:10+08:00'
+actor: main_ai
+manifest: SharedCore/rules/manifest.yaml
+policies:
+  primary_responsibility: exactly_one_unique_primary_per_active_rule
+  automatic_rule_author_gate: false
+  corpus_scope: R01语料抽样只限制权重研究来源，不缩减通用硬规则。
+  repair_boundary: 在08/15/14写后规则链中，RULE-08负责实际改文；RULE-15只独立复核并退回RULE-08。
+  programmatic_chinese_boundary: RULE-14只独立执行PZ2/PZ3；PZ1由RULE-12在写中预防。
+  orchestration_boundary: RULE-13负责编排与恢复，不增加逐规则作者闸门。
+rules:
+- rule_id: RULE-01
+  source_path: SharedCore/rules/current/01_作者裁决与规则优先级.md
+  primary_responsibility: author_authority_and_rule_priority
+  responsibility_summary: 固定作者最高裁决、任务范围、冲突优先级与未经授权不得越层的边界。
+  stages: [project_init, author_decision, all_execution]
+  embedded_prevention: []
+  author_gate: false
+  requires: []
+  produces: [authority_and_scope_decision]
+  downstream_consumers: [NovelProduction, ArticleOptimization50K, execution_orchestrator]
+  invalidates: [active_task_scope, downstream_rule_decisions, product_run_snapshot]
+  overlaps_with: []
+  status: active
+- rule_id: RULE-02
+  source_path: SharedCore/rules/current/02_事实设定与证据分层.md
+  primary_responsibility: fact_setting_and_evidence_truth
+  responsibility_summary: 维护作品内事实与作品外证据两条真值轴，并约束事实变更传播。
+  stages: [research, design, drafting, audit]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01]
+  produces: [fact_and_evidence_classification]
+  downstream_consumers: [truth_ledger, NovelProduction, ArticleOptimization50K]
+  invalidates: [fact_dependent_outlines, fact_dependent_drafts, fact_dependent_audits]
+  overlaps_with: [RULE-05:professional_evidence_specialization]
+  status: active
+- rule_id: RULE-03
+  source_path: SharedCore/rules/current/03_人物关系声线与权限.md
+  primary_responsibility: character_relationship_voice_and_permission
+  responsibility_summary: 约束人物关系、称呼、声线、知情与行动权限的角色级基线。
+  stages: [character_design, outline, drafting, audit]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01, RULE-02]
+  produces: [character_relationship_voice_permission_baseline]
+  downstream_consumers: [character_ledger, scene_execution_pack, dialogue_audit]
+  invalidates: [character_dependent_outlines, character_dependent_drafts, voice_evidence]
+  overlaps_with: [RULE-07:scene_state_specialization, RULE-12:readability_voice_verification]
+  status: active
+- rule_id: RULE-04
+  source_path: SharedCore/rules/current/04_情节因果伏笔与跨卷任务.md
+  primary_responsibility: plot_causality_foreshadowing_and_cross_volume_debt
+  responsibility_summary: 维护行动因果、伏笔兑现、开放问题与跨卷债务的剧情级连续链。
+  stages: [mother_outline, volume_outline, work_unit_outline, drafting, volume_close]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01, RULE-02, RULE-03]
+  produces: [plot_causality_and_debt_ledger]
+  downstream_consumers: [NovelProduction, outline_validator, continuity_audit]
+  invalidates: [dependent_outlines, dependent_work_units, cross_volume_handoff]
+  overlaps_with: [RULE-07:scene_continuity_specialization]
+  status: active
+- rule_id: RULE-05
+  source_path: SharedCore/rules/current/05_专业内容技术制度与安全.md
+  primary_responsibility: professional_system_safety_and_reality_constraints
+  responsibility_summary: 对专业、技术、制度、医疗、战争等内容实施来源、现实约束与安全边界。
+  stages: [research, design, task_card, drafting, audit]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01, RULE-02]
+  produces: [professional_constraint_and_safety_record]
+  downstream_consumers: [research_cards, scene_execution_pack, safety_audit]
+  invalidates: [professional_claims, technical_scenes, safety_acceptance]
+  overlaps_with: [RULE-02:evidence_truth_owner, RULE-06:optional_capability_boundary]
+  status: active
+- rule_id: RULE-06
+  source_path: SharedCore/rules/current/06_可选能力系统与AI边界.md
+  primary_responsibility: optional_capability_and_ai_boundary
+  responsibility_summary: 约束可选超常能力、系统提示与AI调用的启用条件、能力代价和不可越界项。
+  stages: [project_init, design, task_card, drafting]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01, RULE-02, RULE-05]
+  produces: [optional_capability_boundary_record]
+  downstream_consumers: [NovelProduction, capability_cards, model_execution_pack]
+  invalidates: [capability_dependent_design, capability_dependent_scenes, model_call_plan]
+  overlaps_with: [RULE-05:safety_and_reality_owner, RULE-13:execution_owner]
+  status: active
+- rule_id: RULE-07
+  source_path: SharedCore/rules/current/07_时空在场身体知情连续性规则.md
+  primary_responsibility: spatiotemporal_presence_body_knowledge_continuity
+  responsibility_summary: 维护时间、地点、在场、身体、物件、知情与动作状态的连续可追踪性。
+  stages: [outline, scene_drafting, work_unit_audit, volume_continuity]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-02, RULE-03, RULE-04]
+  produces: [continuity_state_and_violation_record]
+  downstream_consumers: [scene_execution_pack, continuity_ledger, volume_audit]
+  invalidates: [affected_scene_outputs, downstream_continuity_evidence, volume_assembly]
+  overlaps_with: [RULE-03:character_baseline_owner, RULE-04:plot_debt_owner, RULE-15:reader_information_order_only]
+  status: active
+- rule_id: RULE-08
+  source_path: SharedCore/rules/current/08_语言去AI腔与动态标题规则.md
+  primary_responsibility: text_revision_de_ai_title_and_density
+  responsibility_summary: 在08/15/14写后规则链中负责实际语言修改、双词典校订、必要密度调整和正文后动态标题处理。
+  stages: [prewrite, scene_drafting, w_post_draft_repair, c_restructure_repair]
+  embedded_prevention: [dual_dictionary_prewrite_and_inwriting]
+  author_gate: false
+  requires: [RULE-02, RULE-03, RULE-04, RULE-05, RULE-07, RULE-12]
+  produces: [revised_text, rule_08_change_batch, dynamic_title_candidates]
+  downstream_consumers: [RULE-15, precheck, RULE-14, NovelProduction, ArticleOptimization50K]
+  invalidates: [RULE-15:evidence, precheck:evidence, RULE-14:pz2_evidence, yijing_evidence, downstream_text_audits]
+  overlaps_with: [RULE-12:independent_readability_evidence, RULE-15:auditor_returns_findings_to_rule_08]
+  status: active
+- rule_id: RULE-09
+  source_path: SharedCore/rules/current/09_版本存证TXT与索引同步规则.md
+  primary_responsibility: version_provenance_txt_and_business_links
+  responsibility_summary: 维护版本存证、派生TXT、SHA、索引和业务关联的提交与追溯一致性。
+  stages: [candidate_lock, formalization, delivery, recovery]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01, RULE-02]
+  produces: [version_provenance_record, derived_txt, relationship_index]
+  downstream_consumers: [file_commit_coordinator, author_delivery, release_audit]
+  invalidates: [derived_txt, indexes, relationship_checks, delivery_manifest]
+  overlaps_with: [RULE-13:runtime_recovery_owner]
+  status: active
+- rule_id: RULE-10
+  source_path: SharedCore/rules/current/10_周易思维三阶段强制复核规则.md
+  primary_responsibility: yijing_three_stage_enforcement
+  responsibility_summary: 强制周易思维在纲前、正文后和卷终三个阶段真实执行并留证。
+  stages: [outline_yijing, post_draft_yijing, volume_end_yijing]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01, RULE-02, RULE-04, RULE-11]
+  produces: [three_stage_yijing_review_record]
+  downstream_consumers: [NovelProduction, outline_gate, postdraft_gate, volume_close_gate]
+  invalidates: [dependent_outline_approval, postdraft_audit_chain, volume_close_acceptance]
+  overlaps_with: [RULE-11:question_and_reference_provider]
+  status: active
+- rule_id: RULE-11
+  source_path: SharedCore/rules/current/11_周易思维小说复核库.md
+  primary_responsibility: yijing_review_question_and_reference_library
+  responsibility_summary: 提供周易复核的问题框架、参考材料与解释边界，不拥有三阶段执行放行权。
+  stages: [outline_yijing, post_draft_yijing, volume_end_yijing]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01, RULE-02]
+  produces: [yijing_review_questions_and_references]
+  downstream_consumers: [RULE-10, NovelProduction, yijing_review_cards]
+  invalidates: [RULE-10:future_review_inputs, yijing_prompt_snapshot]
+  overlaps_with: [RULE-10:enforcement_owner]
+  status: active
+- rule_id: RULE-12
+  source_path: SharedCore/rules/current/12_正文可读性人物声纹与世界内语言校验.md
+  primary_responsibility: readability_voice_world_language_and_pz1_prevention
+  responsibility_summary: 负责写前写中可读性、人物声纹、世界内语言以及程序判断式中文PZ1预防提示。
+  stages: [prewrite, scene_drafting_pz1, postdraft_readability_audit, adjacent_chapter_review]
+  embedded_prevention: [scene_drafting_pz1]
+  author_gate: false
+  requires: [RULE-02, RULE-03, RULE-05, RULE-07]
+  produces: [pz1_prevention_evidence, readability_voice_world_language_evidence]
+  downstream_consumers: [scene_execution_pack, RULE-08, RULE-14, postdraft_audit]
+  invalidates: [scene_prompt_pack, readability_evidence, voice_evidence, world_language_evidence]
+  overlaps_with: [RULE-03:character_baseline_owner, RULE-08:repair_executor, RULE-14:pz2_pz3_only]
+  status: active
+- rule_id: RULE-13
+  source_path: SharedCore/rules/current/13_AI执行编排作者介入与运行恢复规则.md
+  primary_responsibility: execution_orchestration_author_intervention_and_recovery
+  responsibility_summary: 编排阶段、作者介入点、上下文检查点、失败恢复与继续边界，不代替任何语义规则。
+  stages: [all_execution, pause_resume, failure_recovery]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-01, RULE-09]
+  produces: [execution_state, checkpoint, resume_receipt]
+  downstream_consumers: [execution_orchestrator, recovery_engine, user_interface]
+  invalidates: [active_execution_pack, stale_resume_receipt, downstream_run_state]
+  overlaps_with: [RULE-01:author_authority_owner, RULE-09:file_provenance_owner]
+  status: active
+- rule_id: RULE-14
+  source_path: SharedCore/rules/current/14_正文成稿后程序判断式中文专项核验规则.md
+  primary_responsibility: independent_programmatic_chinese_pz2_pz3_audit
+  responsibility_summary: 独立执行W成稿PZ2和全卷连续稿PZ3，只登记并退回，不承担写中PZ1或直接改文。
+  stages: [w_post_draft_pz2, volume_post_continuity_pz3]
+  embedded_prevention: [RULE-12:scene_drafting_pz1]
+  author_gate: false
+  requires: [RULE-12, RULE-08, RULE-15, precheck, RULE-07:volume_continuity]
+  produces: [pz2_audit_record, pz3_audit_record]
+  downstream_consumers: [candidate_sha_lock, yijing_review, volume_restructure, NovelProduction, ArticleOptimization50K]
+  invalidates: [candidate_sha_lock, yijing_evidence, downstream_text_audits, volume_restructure_evidence]
+  overlaps_with: [RULE-12:pz1_owner, RULE-15:pragmatics_auditor, RULE-08:repair_executor]
+  status: active
+- rule_id: RULE-15
+  source_path: SharedCore/rules/current/15_中文口语语用与信息动作顺序校验规则.md
+  primary_responsibility: independent_chinese_pragmatics_information_action_review
+  responsibility_summary: 在08改文后独立复核中文语用及读者信息动作顺序，只登记问题并退回08，不直接改文。
+  stages: [w_post_rule_08_review, c_post_rule_08_review]
+  embedded_prevention: []
+  author_gate: false
+  requires: [RULE-03, RULE-07, RULE-08, RULE-12]
+  produces: [rule_15_review_record, return_to_rule_08_findings]
+  downstream_consumers: [RULE-08, precheck, RULE-14, NovelProduction, ArticleOptimization50K]
+  invalidates: [precheck:evidence, RULE-14:pz2_evidence, candidate_sha_lock, yijing_evidence, downstream_text_audits]
+  overlaps_with: [RULE-08:repair_executor, RULE-07:state_continuity_owner, RULE-12:readability_voice_owner]
+  status: active

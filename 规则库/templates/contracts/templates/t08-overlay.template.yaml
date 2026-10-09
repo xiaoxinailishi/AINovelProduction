@@ -1,0 +1,12 @@
+# SOURCE_CONTRACT: DesignDocuments/Current/02_模板合同/T08_作者学习个人项目覆盖与三方合并合同.md
+# TEMPLATE_ONLY: copy to a runtime object, then fill all required values; never edit this source in place.
+schema_version: '1.0'
+overlay_id: ''
+scope: ''
+base_feature_id: ''
+base_version: ''
+operation: ''
+patch: {}
+rationale: ''
+author_decision_id: ''
+evaluation_ids: []

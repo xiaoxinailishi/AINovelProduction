@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: DESIGN-IDEA-000001
+library: design
+version: 1.0.2
+status: accepted
+title: 用扩展容量检验长篇创意
+purpose:
+  problem: 创意只靠陌生感或一句话吸引，却不能持续生成不同人物选择和不可重复场景
+  expected_effect: 作品篇幅与设定容量匹配，减少开篇惊艳后长期重复；核心创意既有辨识度，又能支撑长篇变化而不迅速耗尽
+applicability:
+  stages:
+  - premise_design
+  - feasibility_review
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 已有吸引人的开头、能力或设定，但不知道能否支撑目标篇幅
+  - 选题、读者承诺、核心设定或一句话故事准备进入母纲
+  exclude_when:
+  - 极短文本只需完成一次单点变化
+  - 创意仍处自由收集尚未进入立项
+actions:
+  positive:
+  - 生成不少于三条互不重复的因果支路，并为每条写出进入条件、至少两次状态变化和终止条件；若只能重复同一用法，则缩短篇幅、扩充关系或更换核心机制
+  - 建立“生成能力压力测试”：分别推演至少三类人物、三种资源条件、三次制度反应和若干相互不同的决定后果；若只能重复同一爽点或靠不断加新名词续命，则缩小、重构或淘汰概念
+  forbidden:
+  - 用增加设定名词冒充扩展能力
+  - 只从主角单一反应推导全部情节
+  overuse_guard:
+  - 为证明能写长而堆敌人、地图和支路会造成膨胀；短篇结束也是有效裁决
+  - 为了证明可生成而堆满支线会稀释读者承诺；所有变化必须回到核心问题
+signals:
+  positive:
+  - 同一核心异常能产生不同人物关系制度资源和后果分支
+  - 阶段变化不重复同一冲突解法
+  risk_candidates:
+  - 所有推导都回到更强对手
+  - 删除世界或关系层不影响任何场景
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.58
+  max_injections_per_task: 1
+evidence:
+  public_summary: 长篇创意需在约束内持续生成多人物选择、制度反作用、资源成本、关系变化与不可逆后果。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“用扩展容量检验长篇创意”用于对应任务。此前样例观察仅作参考：在不同人物资源条件下给出变化和篇幅收束，短作与已立项场景停用过度扩展；candidate短包实际完成容量推演。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: C7167319EBF7DD0430A4FB298BA2E27BAF25A9F8FFC47E8AADFD14631C00D6F8
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: C7167319EBF7DD0430A4FB298BA2E27BAF25A9F8FFC47E8AADFD14631C00D6F8
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

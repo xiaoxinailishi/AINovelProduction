@@ -1,0 +1,80 @@
+schema_version: '1.0'
+id: DESIGN-CONSEQUENCE-000003
+library: design
+version: 1.0.2
+status: accepted
+title: 在威胁消失后继续处置环境损害
+purpose:
+  problem: 伤害主体被消灭后，其留下的土地设施关系或制度损害也随之自动消失
+  expected_effect: 待评测预期：高潮之后仍有真实世界延续，前后场景通过后果自然连接
+applicability:
+  stages:
+  - aftermath_design
+  - consequence_design
+  - world_design
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 一个场景解决灾害源、敌手或污染源，但前文已建立伤害持续影响土地、设施或居民生活
+  exclude_when:
+  - 损害明确依赖主体持续作用且已验证可逆
+  - 场景只结算主体未宣称整体恢复
+actions:
+  positive:
+  - 场景出口分开主体是否消失与损害是否恢复，保留仍受影响的人、地点和后续任务；下一场承接修复、绕行、迁移或用途调整中实际选定的行动，不能靠胜利总结直接清空后果
+  forbidden:
+  - 用击败施害者替代修复
+  - 忽略受影响者和替代用途
+  overuse_guard:
+  - 不把每次胜利都变成冗长善后流程；恢复能力若已在项目设定中成立可以生效，但须保留其适用条件和实际结果
+signals:
+  positive:
+  - 残留损害有状态和处置主体
+  - 修复改用或放弃产生后续成本
+  risk_candidates:
+  - 下一场环境完全复原
+  - 胜负取消全部外部性
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 威胁主体消失不等于遗留环境损害消失，后果仍需修复、改用或承担。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - outline_design
+    rationale: 沿用已完成的本卡机制审读，保留“在威胁消失后继续处置环境损害”用于对应任务。此前样例观察仅作参考：关停不抹损害，修复和居民选择有主体；已完尾项不重开，日常收尾与临时安排不被过度解释为无权。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 66CDF86970F48329F29287D7D570747493E7227EAFBD88A5A16BB4F9AEE52652
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.0.1
+      reviewed_candidate_sha256: 66CDF86970F48329F29287D7D570747493E7227EAFBD88A5A16BB4F9AEE52652
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D

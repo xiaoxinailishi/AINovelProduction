@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: DRAFT-TENSE-000001
+library: drafting
+version: 1.1.0
+status: accepted
+title: 用时间轨迹因果距离与声音选择时态
+purpose:
+  problem: 以为现在时自动紧迫、过去时自动疏远，动作逐项直播却不连接人物过去判断与后果
+  expected_effect: 时间线和人物命运连续，语言节奏服务体验而非流行格式
+applicability:
+  stages:
+  - scene_drafting
+  genres:
+  - '*'
+  scene_types:
+  - '*'
+  pov:
+  - '*'
+  include_when:
+  - 确定正文叙述时态，或检查场景出现时态漂移和只有可视动作没有人物体验
+  exclude_when:
+  - 固定格式记录必须使用指定时态
+  - 极短标题不形成时间轨迹
+actions:
+  positive:
+  - 使用项目已有基础叙述时点与允许切换触发，先确定叙述者站在事件当时还是事后；中文以时间锚点、体貌和声音体现，不机械套英语词形。
+  - 当前动作须承接人物已有记忆、预期、判断或后果，不能只逐项直播；切到回忆或当场意识必须有可感入口并确实改变信息距离。
+  - 段落出口恢复原时点或明确新基线，核对经历先后与叙述声音；不为显得紧迫任意切换，必要记录留在正文之外。
+  forbidden:
+  - 现在时自动等于紧迫
+  - 同一轨迹无理由漂移
+  - 只换时态而无时间关系变化
+  - 后来知识混入当时人物
+  overuse_guard:
+  - 有明确功能的多时间层可以保留，不用强制统一抹掉回忆与预期
+signals:
+  positive:
+  - 时态维持经历顺序因果距离和叙述声音
+  - 展开动作同时连接判断与后果
+  - 能在当前POV内定位与“用时间轨迹因果距离与声音选择时态”对应的动作、反馈和出口状态变化
+  risk_candidates:
+  - 只剩逐项直播
+  - 时态变化不改变任何时间关系
+  - 规则被写成正文中的检查清单，或删除该写法后人物选择和场后状态完全不变
+relations:
+  requires: []
+  compatible_with: []
+  conflicts_with: []
+  supersedes: []
+scoring:
+  base_weight: 0.6
+  confidence: 0.5
+  max_injections_per_task: 1
+evidence:
+  public_summary: 时态应服务人物经历的时间轨迹、因果距离和叙述声音，不自带紧迫或疏远效果。
+evaluation:
+  suite_ids: []
+  last_result:
+    status: usable_for_named_task
+    method: main_ai_light_review
+    evidence_class: main_ai_light_review
+    decision: usable_for_named_task
+    tasks:
+    - scene_drafting
+    - fulltext_polish
+    rationale: 沿用已完成的本卡机制审读，保留“用时间轨迹因果距离与声音选择时态”用于对应任务。此前样例观察仅作参考：回顾层与日记即时层有入口，当年认知不混后来真相，固定记录保持原样，迁移日志时序可辨。
+    limitations:
+    - 仅表示本版指定任务可选用，不承诺所有模型、题材和场景有效；权重服从作者目标、原稿保护项和适用条件。
+    - 既有模型结果按原版本归档；当前字节变化时不继承旧pass。未重新逐篇核对原始文章，不声称已证明来源忠实性。
+    source_fidelity: current_candidate_only_no_original_reread_claim
+    runtime_model_invoked: false
+    target_sha256: 89DAFF2D17440D56EFBEC81178896DA200EF288F9F1B3EEE5C425B303FBAB46F
+    decision_plan_sha256: 98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
+    historical_model_decision:
+      decision: pass
+      evidence_class: actual_model_generation
+      runtime_model_invoked: true
+      reviewed_candidate_version: 1.1.0
+      reviewed_candidate_sha256: 89DAFF2D17440D56EFBEC81178896DA200EF288F9F1B3EEE5C425B303FBAB46F
+      freshness_for_current_target: matches_current_but_not_selection_basis
+      used_as_current_evidence: false
+provenance:
+  created_by: main_ai
+  created_at: '2026-09-08T12:29:05Z'
+  source_commit: review_candidate_usage@98FFDD50DCB6D77F929509D0D49346A7B2AA81A07EDCD7D24BDE23B7659B699D
